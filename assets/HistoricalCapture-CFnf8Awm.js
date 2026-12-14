@@ -1,4 +1,4 @@
-import{j as a,r as j}from"./index-DHGiPyW4.js";import{P as A,r as E,c as M}from"./Folder-OYl8px_B.js";import{n as N}from"./yearbook-DqgxE2kL.js";const f=N,R=`E:\\大学\\2011-05_社团夜拍\\${f}`,i="E:\\大学\\社团\\活动室门口.jpg",H="C:\\Users\\大勇\\Pictures\\屏幕截图",I="排查记事.txt",P="note.c5.note",k=`换台机器看看。
+import{j as a,r as j}from"./index-CXyrAb2L.js";import{P as A,r as E,c as M}from"./Folder-DQxJWkwe.js";import{n as N}from"./yearbook-Kqp95rXK.js";const f=N,R=`E:\\大学\\2011-05_社团夜拍\\${f}`,i="E:\\大学\\社团\\活动室门口.jpg",H="C:\\Users\\大勇\\Pictures\\屏幕截图",I="排查记事.txt",P="note.c5.note",k=`换台机器看看。
 先看本地照片，再接硬盘。`;function _(e){const t=e[`${P}.saved`];if(typeof t=="string")return t;if(!e["c5.crashed"])return k;const c=[1,2].filter(o=>e[`c4.capture${o}`]&&e[`c4.received${o}`]).length,s=c?`大勇那年截的${c===2?"两":"一"}张图在“2012排查”里，留着。
 `:"",n=e["c5.rebootAt78"]?"等它再亮起来，还是七十八。":"幸好盘已经拔下来了。";return`${k}
 
