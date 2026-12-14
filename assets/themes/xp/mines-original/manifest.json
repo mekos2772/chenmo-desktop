@@ -1,0 +1,797 @@
+{
+  "source": "Microsoft Windows XP SP3 original winmine.exe PE static artwork; extracted as data only.",
+  "assets": [
+    {
+      "runtimePath": "themes/xp/mines-original/tile-covered.png",
+      "sha256": "b35545d1afe1ea8757106023bfe8afebfabdb99ee3018a2b52be9dbacb23aa87",
+      "bytes": 154,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-covered",
+      "indexZeroBasedTopDown": 0
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-flag.png",
+      "sha256": "0379b7e7935ce5f82da040c18673d56094523a780a634b3c668532a4d30ccfc9",
+      "bytes": 190,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        16,
+        16,
+        32
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-flag",
+      "indexZeroBasedTopDown": 1
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-question.png",
+      "sha256": "3d435c0edef1e95344e84919037b367c36e7eae2163bbe70afa0efd344ff9bfb",
+      "bytes": 191,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        32,
+        16,
+        48
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-question",
+      "indexZeroBasedTopDown": 2
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-mine-exploded.png",
+      "sha256": "efee35d0594391676736fb913daf19b0abcf6f527e5a932a66254dcf5984e4b1",
+      "bytes": 197,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        48,
+        16,
+        64
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-mine-exploded",
+      "indexZeroBasedTopDown": 3
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-mine-wrong-flag.png",
+      "sha256": "10a3c1f561b7bc1d8186addbb51272532195ba0a200f27a28a11f6b6f6f160a7",
+      "bytes": 219,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        64,
+        16,
+        80
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-mine-wrong-flag",
+      "indexZeroBasedTopDown": 4
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-mine.png",
+      "sha256": "30c8a9ee75b54dc35cab16e168852e8d3dfb38bb5200a62617dd1e4f21f9e3fe",
+      "bytes": 189,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        80,
+        16,
+        96
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-mine",
+      "indexZeroBasedTopDown": 5
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-question-pressed.png",
+      "sha256": "d90b692dd8c1cfc15d91845ddc3c0bd71694b7f5bf4ac578be2942d54bd4ad3b",
+      "bytes": 173,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        96,
+        16,
+        112
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-question-pressed",
+      "indexZeroBasedTopDown": 6
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-8.png",
+      "sha256": "ac0fb7af8ce99db178e70c447abff21b43d0655de80d761488e2bc3cbcbe6b1b",
+      "bytes": 186,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        112,
+        16,
+        128
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-8",
+      "indexZeroBasedTopDown": 7
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-7.png",
+      "sha256": "9ce347ca26622fb8170fdf45fcedda8f3aaf19217ca57bf2d8fdf080a8828b2c",
+      "bytes": 177,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        128,
+        16,
+        144
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-7",
+      "indexZeroBasedTopDown": 8
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-6.png",
+      "sha256": "3eacbca82c23947beb34e20dc8165de488bebd0f72186671116ec0f6d254a97b",
+      "bytes": 181,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        144,
+        16,
+        160
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-6",
+      "indexZeroBasedTopDown": 9
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-5.png",
+      "sha256": "8b4aafd42d77ed3f8ac491b465014805cf4e4227069158b31750fe1459bf9a41",
+      "bytes": 179,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        160,
+        16,
+        176
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-5",
+      "indexZeroBasedTopDown": 10
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-4.png",
+      "sha256": "f319e1cd8eac0bc9cfb0d69ffa0365f9508088c9f065b9da66147fc67d46d549",
+      "bytes": 174,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        176,
+        16,
+        192
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-4",
+      "indexZeroBasedTopDown": 11
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-3.png",
+      "sha256": "5bc359357703793247e80e421b8f3678db8a2e29ac51c02a703b3266e5d92cc4",
+      "bytes": 178,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        192,
+        16,
+        208
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-3",
+      "indexZeroBasedTopDown": 12
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-2.png",
+      "sha256": "0e9dcd33a846ad30e5d6e2df0dbb09d0bb489e0f297555aa21c4501bf782af2c",
+      "bytes": 191,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        208,
+        16,
+        224
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-2",
+      "indexZeroBasedTopDown": 13
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-1.png",
+      "sha256": "ad5f66479d29758c6e3d7edf6fc92d6297905a3272838c066bd0e443e1dd3f15",
+      "bytes": 170,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        224,
+        16,
+        240
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-1",
+      "indexZeroBasedTopDown": 14
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/tile-blank.png",
+      "sha256": "569d50afc0d8779398c560e1f7e64058ceea174d6d4a8de8a817850edd588f98",
+      "bytes": 139,
+      "width": 16,
+      "height": 16,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        410,
+        1033
+      ],
+      "resourceSha256": "74ef286c9c4b8a988d32b17f63774ff19d6217f9d69fd2b99515f7f7a52b62df",
+      "crop": [
+        0,
+        240,
+        16,
+        256
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "tile-blank",
+      "indexZeroBasedTopDown": 15
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-blank.png",
+      "sha256": "e9a6630d8a8896c520b91cde5cf832558b3b636726ee39118daa26e329d4a1ae",
+      "bytes": 187,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        0,
+        13,
+        23
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-blank",
+      "indexZeroBasedTopDown": 0
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-minus.png",
+      "sha256": "343e0f2a98679ccca000786c9657e1375e57670b1c00ea3be138a2c70d7cf510",
+      "bytes": 173,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        23,
+        13,
+        46
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-minus",
+      "indexZeroBasedTopDown": 1
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-9.png",
+      "sha256": "9d2fa11c8210c1647ccf97468dd1afec86ec8a729b0bbdf7c25cfeadc1e86572",
+      "bytes": 209,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        46,
+        13,
+        69
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-9",
+      "indexZeroBasedTopDown": 2
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-8.png",
+      "sha256": "1b3bf9d98a4ac9a33ab3fb87eb736e0865f3f96243abd5fec45cbe8b1f6127f5",
+      "bytes": 195,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        69,
+        13,
+        92
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-8",
+      "indexZeroBasedTopDown": 3
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-7.png",
+      "sha256": "80bdb3bdcbc69771fdd192542d66b6bd1788da29ddf31968062b6395b2ca56ca",
+      "bytes": 197,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        92,
+        13,
+        115
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-7",
+      "indexZeroBasedTopDown": 4
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-6.png",
+      "sha256": "afbecc3adac305fc766e3e0389750c2743015a8eae560e4cd08215b1bea95f8f",
+      "bytes": 207,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        115,
+        13,
+        138
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-6",
+      "indexZeroBasedTopDown": 5
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-5.png",
+      "sha256": "a55a57ee9a5240440692592ea53998c475d779ed12ed01d06f8fa22b3aa698d4",
+      "bytes": 215,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        138,
+        13,
+        161
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-5",
+      "indexZeroBasedTopDown": 6
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-4.png",
+      "sha256": "6fcd41c513da9d044410a33b3d2e008a49bf92976e249b0400cf760bf0a072d7",
+      "bytes": 206,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        161,
+        13,
+        184
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-4",
+      "indexZeroBasedTopDown": 7
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-3.png",
+      "sha256": "d7f7d672e9709e995bcbbb517a464aca41c7c5c99ae15973ab32ae05c7cd904e",
+      "bytes": 204,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        184,
+        13,
+        207
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-3",
+      "indexZeroBasedTopDown": 8
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-2.png",
+      "sha256": "503a87fd19f4ce0bbc6200690086c098d64320936f02e9d2a1f5da17c2f32656",
+      "bytes": 215,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        207,
+        13,
+        230
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-2",
+      "indexZeroBasedTopDown": 9
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-1.png",
+      "sha256": "7a6b0ea11ac05e23d561348fee1ef5eb37ecb5871a126f6b5f6d0380b0c234ca",
+      "bytes": 185,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        230,
+        13,
+        253
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-1",
+      "indexZeroBasedTopDown": 10
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/digit-0.png",
+      "sha256": "ef650f22a0df7968f9d9eb5c3f6ac96c1b550ffd5ca9e8e324b302c99cdb597a",
+      "bytes": 200,
+      "width": 13,
+      "height": 23,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        420,
+        1033
+      ],
+      "resourceSha256": "3c7e4b856fa4497d162adb9f717d8d0a760a3fec28d5328c4f4ad22a52bc9087",
+      "crop": [
+        0,
+        253,
+        13,
+        276
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "digit-0",
+      "indexZeroBasedTopDown": 11
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/face-pressed.png",
+      "sha256": "da274d039ea9cc215e50aade63f4fb7cbf3387cd93694eb1d92387aedc0b4c7d",
+      "bytes": 258,
+      "width": 24,
+      "height": 24,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        430,
+        1033
+      ],
+      "resourceSha256": "ac6c04d16861e7869a48a558e7191128ae6679a137d4e9196dca43972f86495f",
+      "crop": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "face-pressed",
+      "indexZeroBasedTopDown": 0
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/face-won.png",
+      "sha256": "8a035aa296afbf0fbf385c12a92994bce4a31f9a6d5089a8b1bca1bd54425d6d",
+      "bytes": 281,
+      "width": 24,
+      "height": 24,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        430,
+        1033
+      ],
+      "resourceSha256": "ac6c04d16861e7869a48a558e7191128ae6679a137d4e9196dca43972f86495f",
+      "crop": [
+        0,
+        24,
+        24,
+        48
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "face-won",
+      "indexZeroBasedTopDown": 1
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/face-lost.png",
+      "sha256": "1d8daeb20edbbf3cb88c9043f2815fd350c7cfaf565fc4d780827e71ff830c79",
+      "bytes": 275,
+      "width": 24,
+      "height": 24,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        430,
+        1033
+      ],
+      "resourceSha256": "ac6c04d16861e7869a48a558e7191128ae6679a137d4e9196dca43972f86495f",
+      "crop": [
+        0,
+        48,
+        24,
+        72
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "face-lost",
+      "indexZeroBasedTopDown": 2
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/face-surprised.png",
+      "sha256": "de3ca422b57ce2c1a49c1e46fb37a74892dbdec05a4b4f7f3894bc1c0515e45f",
+      "bytes": 279,
+      "width": 24,
+      "height": 24,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        430,
+        1033
+      ],
+      "resourceSha256": "ac6c04d16861e7869a48a558e7191128ae6679a137d4e9196dca43972f86495f",
+      "crop": [
+        0,
+        72,
+        24,
+        96
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "face-surprised",
+      "indexZeroBasedTopDown": 3
+    },
+    {
+      "runtimePath": "themes/xp/mines-original/face-normal.png",
+      "sha256": "82bbd5963e1a50f21baf28d5c281cbb0e767e98d9f448f4a4dcde8bd417c083e",
+      "bytes": 267,
+      "width": 24,
+      "height": 24,
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        2,
+        430,
+        1033
+      ],
+      "resourceSha256": "ac6c04d16861e7869a48a558e7191128ae6679a137d4e9196dca43972f86495f",
+      "crop": [
+        0,
+        96,
+        24,
+        120
+      ],
+      "derivation": "Decode original XP winmine.exe 4bpp RT_BITMAP DIB using its authored palette; crop the complete native vertical frame at top-left coordinates, including original cell/button background and borders; lossless PNG with no scaling, recoloring, color key, or redrawing.",
+      "name": "face-normal",
+      "indexZeroBasedTopDown": 4
+    }
+  ]
+}

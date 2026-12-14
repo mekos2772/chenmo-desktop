@@ -1,0 +1,1787 @@
+{
+  "description": "Original XP application bitmaps; static PE extraction, lossless PNG encoding, no redrawing or resampling.",
+  "sources": {
+    "shimgvw": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "url": "https://archive.org/download/en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974_202206/en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974.iso",
+      "bytes": 438272,
+      "sha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b"
+    },
+    "sndrec32": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "url": "https://raw.githubusercontent.com/MNLierman/Classic-Windows-Apps/main/sndrec32.exe",
+      "bytes": 131584,
+      "sha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007"
+    },
+    "wmploc": {
+      "path": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "url": "https://am.net/lib/TOOLS/Microsoft/MPlayer/9.0/MPSetupXP.exe",
+      "bytes": 2940928,
+      "sha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "container": {
+        "path": "artifacts/xp-authentic-assets/media-source/MPSetupXP.exe",
+        "bytes": 10135688,
+        "sha256": "0aed8d93a2e4f56934b3c1797dff9144eaceab9e9207148d73d08ed1ba29ce7b",
+        "embeddedCabOffset": 60328,
+        "embeddedCabBytes": 10067061,
+        "derivation": "Carve MSCF CAB bytes; bsdtar extracts wmploc.DLL without executing the installer."
+      }
+    },
+    "wmplayer": {
+      "path": "artifacts/xp-authentic-assets/media-source/wmplayer.exe",
+      "url": "https://am.net/lib/TOOLS/Microsoft/MPlayer/9.0/MPSetupXP.exe",
+      "bytes": 73728,
+      "sha256": "dca3f6019af8d57ff7f90027158fb42be158dae4439d07be9a6f78d9a326103c"
+    }
+  },
+  "assets": [
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-previous.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-previous.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 588,
+      "sha256": "c8ccc75bb430facce840d93ff793ad78a7576570ead05869706dde3dc799be45",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "crop": [
+          0,
+          0,
+          16,
+          16
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-next.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-next.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 576,
+      "sha256": "c87151b4c1d5b64d3c0d016db8ce0aa1776c8f827235ea254a03d81d426af864",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "crop": [
+          16,
+          0,
+          32,
+          16
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-zoom-in.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-zoom-in.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 608,
+      "sha256": "9132ad7d0eefd46dcd53e46a3e4ae24018a884727152e3f4994617ff22cf4806",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "crop": [
+          32,
+          0,
+          48,
+          16
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-zoom-out.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-zoom-out.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 584,
+      "sha256": "e1b28c1a7b46286c69de76fb61d1794f816eebf8864a3e6f091bf78fd1e9a19f",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "crop": [
+          48,
+          0,
+          64,
+          16
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-fit.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-fit.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 333,
+      "sha256": "dc59748e41512bd25b3c5e4a2de39fa4adc1cc2cbb85e8dbaa8b1d8321d19132",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "crop": [
+          80,
+          0,
+          96,
+          16
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-rotate.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-rotate.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 266,
+      "sha256": "051a5d2863abd27a6323cdc493cb58ae0bb9f0c9bc2c2ce6fdda2b5486db1623",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "crop": [
+          176,
+          0,
+          192,
+          16
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-toolbar-original.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-toolbar-original.png",
+      "width": 432,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 8278,
+      "sha256": "3f21bc044fca19d5a188b10ae9efd39868c386212006cad22c23153c1559d72f",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 105,
+      "languageId": 1033,
+      "resourceBytes": 27688,
+      "resourceSha256": "c81ce1e67132502d013201197d667636a76377616ca19469a0dc7865896b1109",
+      "derivation": {
+        "decode": "BGRA bottom-up with original alpha",
+        "scale": 1,
+        "purpose": "complete original strip for source verification"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-start.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-start.png",
+      "width": 25,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 151,
+      "sha256": "a47fc1f841475edfc6f64669ce6f6fa4cca4fbb79e065753befde152973f106e",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 501,
+      "languageId": 1033,
+      "resourceBytes": 1192,
+      "resourceSha256": "42c3fa44ca5726b6e14220bb850bab0ad9e6d411c4854223de456f61d99fd6ae",
+      "derivation": {
+        "decode": "4bpp DIB",
+        "colorKey": "#c0c0c0",
+        "crop": [
+          0,
+          0,
+          25,
+          17
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-end.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-end.png",
+      "width": 25,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 164,
+      "sha256": "9c5c37a226414d500ee1ec17fcdc5e7576391763306dde20e029b6eb455f6e9e",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 501,
+      "languageId": 1033,
+      "resourceBytes": 1192,
+      "resourceSha256": "42c3fa44ca5726b6e14220bb850bab0ad9e6d411c4854223de456f61d99fd6ae",
+      "derivation": {
+        "decode": "4bpp DIB",
+        "colorKey": "#c0c0c0",
+        "crop": [
+          25,
+          0,
+          50,
+          17
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-play.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-play.png",
+      "width": 25,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 150,
+      "sha256": "19c4ff2d3127d889901579eb7d4eb49a9af0c0a98ebf256bfab96778e8de0255",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 501,
+      "languageId": 1033,
+      "resourceBytes": 1192,
+      "resourceSha256": "42c3fa44ca5726b6e14220bb850bab0ad9e6d411c4854223de456f61d99fd6ae",
+      "derivation": {
+        "decode": "4bpp DIB",
+        "colorKey": "#c0c0c0",
+        "crop": [
+          50,
+          0,
+          75,
+          17
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-stop.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-stop.png",
+      "width": 25,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 115,
+      "sha256": "57a00f01b6bbe9bc15373c0d0fdbd0e85622507226b4e7d87ffc21368c158614",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 501,
+      "languageId": 1033,
+      "resourceBytes": 1192,
+      "resourceSha256": "42c3fa44ca5726b6e14220bb850bab0ad9e6d411c4854223de456f61d99fd6ae",
+      "derivation": {
+        "decode": "4bpp DIB",
+        "colorKey": "#c0c0c0",
+        "crop": [
+          75,
+          0,
+          100,
+          17
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-toolbar-original.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-toolbar-original.png",
+      "width": 125,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 279,
+      "sha256": "6229331dc0d2efcb03b16f353622a7a65235988887270c18db2dde6e0ccc0856",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 501,
+      "languageId": 1033,
+      "resourceBytes": 1192,
+      "resourceSha256": "42c3fa44ca5726b6e14220bb850bab0ad9e6d411c4854223de456f61d99fd6ae",
+      "derivation": {
+        "decode": "4bpp DIB",
+        "colorKey": "#c0c0c0",
+        "scale": 1,
+        "purpose": "complete original five-cell strip, including unused Record cell"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-deck-upper.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-deck-upper.png",
+      "width": 400,
+      "height": 79,
+      "mode": "RGBA",
+      "bytes": 546,
+      "sha256": "3bd3148d0385dfbe97f1eb6a45831d327b25c79c648b6c48924f5d2a20a3021f",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1958,
+      "languageId": 1033,
+      "resourceBytes": 1538,
+      "resourceSha256": "c8c45e6df7829ed1d37a18ab384b8502f5abd6f2d6d58c2aabfb6e8b9ad77d97",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-deck-lower.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-deck-lower.png",
+      "width": 400,
+      "height": 79,
+      "mode": "RGBA",
+      "bytes": 559,
+      "sha256": "cd888eb063fda855085cf76f80075bfca866028f40379770796018237eeb2b16",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1998,
+      "languageId": 1033,
+      "resourceBytes": 2366,
+      "resourceSha256": "7f26cf4591f3bd31b190c8d21f59bf6424c8c6befa7104647c66ab5c31051d21",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-sidebar.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-sidebar.png",
+      "width": 92,
+      "height": 400,
+      "mode": "RGBA",
+      "bytes": 1056,
+      "sha256": "c5e1126bf3565eae0d4a6b8cc5e9e0c4e8338fa62a5812a42735496b1e720130",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1959,
+      "languageId": 1033,
+      "resourceBytes": 37864,
+      "resourceSha256": "d282c4680f3f0256cc7404cd2648d5be9539040eb855c52d255719964a14d57a",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-seek-track.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-seek-track.png",
+      "width": 400,
+      "height": 13,
+      "mode": "RGBA",
+      "bytes": 167,
+      "sha256": "d30523e8d399b1efb072183cab59a44d9fc3c234b821d59f10772a428a1ff393",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1881,
+      "languageId": 1033,
+      "resourceBytes": 1142,
+      "resourceSha256": "a02f5d02310eecba46be7553c113abb011ce6a20d6f50da719a1453bbda196df",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-volume-track.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-volume-track.png",
+      "width": 73,
+      "height": 18,
+      "mode": "RGBA",
+      "bytes": 463,
+      "sha256": "cf490b8c5ad2d0271b016b8ead53a1e4ab44315da7e8f37bf7810ffca8a78514",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1895,
+      "languageId": 1033,
+      "resourceBytes": 1352,
+      "resourceSha256": "dda556686a0e306975646a802235e3ec22f34b485571b001717d59bc22ec88d4",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-seek-thumb.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-seek-thumb.png",
+      "width": 25,
+      "height": 13,
+      "mode": "RGBA",
+      "bytes": 346,
+      "sha256": "ae16e4e1c9d1b627db7f68b2b3408dcae74b8f508cec80ee66582b3bd033056f",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1882,
+      "languageId": 1033,
+      "resourceBytes": 1326,
+      "resourceSha256": "5f785f23359b98038929eead10c41145e1a67548d447921dff589ee8aa3c78ff",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-seek-thumb-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-seek-thumb-hover.png",
+      "width": 25,
+      "height": 13,
+      "mode": "RGBA",
+      "bytes": 340,
+      "sha256": "0fee53862c71d0c04a1d523abc4416724878f81b6668276e07ef661c91b0ada5",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1884,
+      "languageId": 1033,
+      "resourceBytes": 1328,
+      "resourceSha256": "d1f0b158d90c35be8dd1f8342a8063c0a2bb64fcbd0f5cf1c0aa125b0e3199ae",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-seek-thumb-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-seek-thumb-down.png",
+      "width": 25,
+      "height": 13,
+      "mode": "RGBA",
+      "bytes": 344,
+      "sha256": "8fdda621c69927844e9a84f093a433857c9335c03e2c7f8aa82e48e298f82a56",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1883,
+      "languageId": 1033,
+      "resourceBytes": 1326,
+      "resourceSha256": "3faf25e6a71a3589c0194cbea492b57d2ca40b5aa0d077eca125145fb96098ca",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-volume-thumb.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-volume-thumb.png",
+      "width": 9,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 398,
+      "sha256": "b7acd9fdc65567e41bb147ce427c6220fd8f40cd21171de6a12e62e6dccbc7a7",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1885,
+      "languageId": 1033,
+      "resourceBytes": 1268,
+      "resourceSha256": "ad90544af767a10b2fb88fdc7bfa8471b687ab97d1bc77ccc6a577a596a4f3d5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-volume-thumb-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-volume-thumb-hover.png",
+      "width": 9,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 398,
+      "sha256": "720b3b800635e1186a8f1f7ae7a345abc25243e4fe4f8da57d978704aa219b5a",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1887,
+      "languageId": 1033,
+      "resourceBytes": 1268,
+      "resourceSha256": "7390a90c949edde5a72d2dbd27ccda23962bcdd6e3bef993a6190cac1ea37a92",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-volume-thumb-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-volume-thumb-down.png",
+      "width": 9,
+      "height": 17,
+      "mode": "RGBA",
+      "bytes": 399,
+      "sha256": "cc031a7e49d0df270d74998966234d2f5bf41f1715086c83e43c439a109aaf17",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1886,
+      "languageId": 1033,
+      "resourceBytes": 1268,
+      "resourceSha256": "35402eef64499b77a30782e29000d7fb70a2aa6ef14431120d77f40126ebd788",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-deck-left.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-deck-left.png",
+      "width": 258,
+      "height": 79,
+      "mode": "RGBA",
+      "bytes": 6914,
+      "sha256": "ffc8ecc04b6796ec57694ece44ed1a5b9a3b92d274f8219e345e883d9e3c374a",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1952,
+      "languageId": 1033,
+      "resourceBytes": 7512,
+      "resourceSha256": "7d68814a16efb6856e8304345f01a0e86e302ce2fd2ffc4e05587d3fb57e5bed",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          0,
+          258,
+          79
+        ],
+        "scale": 1,
+        "composition": [
+          {
+            "source": "wmploc",
+            "resourceId": 1958,
+            "resourceSha256": "c8c45e6df7829ed1d37a18ab384b8502f5abd6f2d6d58c2aabfb6e8b9ad77d97",
+            "crop": [
+              0,
+              18,
+              34,
+              34
+            ],
+            "paste": [
+              8,
+              18
+            ]
+          }
+        ],
+        "purpose": "Omit unsupported rewind and shuffle button recesses; copy the exact adjacent original seek surface, no drawn pixels."
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-deck-right.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-deck-right.png",
+      "width": 9,
+      "height": 79,
+      "mode": "RGBA",
+      "bytes": 729,
+      "sha256": "631050cd924a51e470119b997c70f211df88a814b5813d87e21807eae72a9d74",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1953,
+      "languageId": 1033,
+      "resourceBytes": 2636,
+      "resourceSha256": "a75eb49d41cdf1f69829f345aa969feeeb718d606c6bde0083a6d437da7ba454",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          48,
+          0,
+          57,
+          79
+        ],
+        "scale": 1,
+        "purpose": "Right original edge, omit unsupported color and skin-switch button recesses."
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-transport-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-transport-normal.png",
+      "width": 161,
+      "height": 52,
+      "mode": "RGBA",
+      "bytes": 6662,
+      "sha256": "de9a81529c09d9a80886b6c95d221e0c82907ea5396d5a4de0831850ec17c7c8",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1873,
+      "languageId": 1033,
+      "resourceBytes": 5218,
+      "resourceSha256": "7e8b55e1bbfa204eaaf6e9c7a29d1c099cbc0f9e9ded166c7efc22b2c6eee4f6",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1,
+        "purpose": "complete original transport strip"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-play-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-play-normal.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2451,
+      "sha256": "d145a90c6ba2f012a70ca348071ae3ab58447be8b5b52b2ee6e68eb71e3a6281",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1873,
+      "languageId": 1033,
+      "resourceBytes": 5218,
+      "resourceSha256": "7e8b55e1bbfa204eaaf6e9c7a29d1c099cbc0f9e9ded166c7efc22b2c6eee4f6",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          16,
+          36,
+          52
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-stop-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-stop-normal.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1388,
+      "sha256": "9568c32257edc9a336e2db7fb841f0d73b572ee81342ad97fc1ee9bd9d336a27",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1873,
+      "languageId": 1033,
+      "resourceBytes": 5218,
+      "resourceSha256": "7e8b55e1bbfa204eaaf6e9c7a29d1c099cbc0f9e9ded166c7efc22b2c6eee4f6",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          36,
+          22,
+          60,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-previous-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-previous-normal.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1482,
+      "sha256": "2cd4c085656f1ee84d1028f61044dda2d68097d5f3b9fe4020790d66b2ff09cb",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1873,
+      "languageId": 1033,
+      "resourceBytes": 5218,
+      "resourceSha256": "7e8b55e1bbfa204eaaf6e9c7a29d1c099cbc0f9e9ded166c7efc22b2c6eee4f6",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          74,
+          22,
+          98,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-next-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-next-normal.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1489,
+      "sha256": "0adfd5ecc0dae097f58a4014ea2acb850b53e7aa5683c958ce64101fd56e0902",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1873,
+      "languageId": 1033,
+      "resourceBytes": 5218,
+      "resourceSha256": "7e8b55e1bbfa204eaaf6e9c7a29d1c099cbc0f9e9ded166c7efc22b2c6eee4f6",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          99,
+          22,
+          123,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-mute-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-mute-normal.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1541,
+      "sha256": "5f4a5ea29aec8a6fb204fe4309eac3f2ac590d491fcdd0ff0fe4a61c1363dcce",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1873,
+      "languageId": 1033,
+      "resourceBytes": 5218,
+      "resourceSha256": "7e8b55e1bbfa204eaaf6e9c7a29d1c099cbc0f9e9ded166c7efc22b2c6eee4f6",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          137,
+          22,
+          161,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-transport-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-transport-hover.png",
+      "width": 161,
+      "height": 52,
+      "mode": "RGBA",
+      "bytes": 6299,
+      "sha256": "1601809fa42037ed7ab1b70d905920298265cde9f848cd51f6f5e22e50ed29fc",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1871,
+      "languageId": 1033,
+      "resourceBytes": 5304,
+      "resourceSha256": "fad0c6d000614e6539b72cadfcf14832271b43da231131097f30505104903ef5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1,
+        "purpose": "complete original transport strip"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-play-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-play-hover.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2430,
+      "sha256": "a68acae5f0ccf8080001f4f0ca60b4ea4cd258bf606676860d336084602b3e4d",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1871,
+      "languageId": 1033,
+      "resourceBytes": 5304,
+      "resourceSha256": "fad0c6d000614e6539b72cadfcf14832271b43da231131097f30505104903ef5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          16,
+          36,
+          52
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-stop-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-stop-hover.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1309,
+      "sha256": "4a7a99cd07fa63bb01acf131dfcd9f2bf89f2d00b3055ec4b9d82d4a9465f51d",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1871,
+      "languageId": 1033,
+      "resourceBytes": 5304,
+      "resourceSha256": "fad0c6d000614e6539b72cadfcf14832271b43da231131097f30505104903ef5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          36,
+          22,
+          60,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-previous-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-previous-hover.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1446,
+      "sha256": "55ddcdd4a6a31f21eb91bea8e74096590b4a6e153cec7abb7924af580e8d08be",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1871,
+      "languageId": 1033,
+      "resourceBytes": 5304,
+      "resourceSha256": "fad0c6d000614e6539b72cadfcf14832271b43da231131097f30505104903ef5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          74,
+          22,
+          98,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-next-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-next-hover.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1417,
+      "sha256": "ac8af8abf77592d5501eee9ade28afb772197e28861c9823a3cd1c0bebc43efe",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1871,
+      "languageId": 1033,
+      "resourceBytes": 5304,
+      "resourceSha256": "fad0c6d000614e6539b72cadfcf14832271b43da231131097f30505104903ef5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          99,
+          22,
+          123,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-mute-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-mute-hover.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1398,
+      "sha256": "3b1a62f341cab1f5e79b8c1599b7a94f179d237e53f68b40f93761cbf8a71212",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1871,
+      "languageId": 1033,
+      "resourceBytes": 5304,
+      "resourceSha256": "fad0c6d000614e6539b72cadfcf14832271b43da231131097f30505104903ef5",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          137,
+          22,
+          161,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-transport-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-transport-down.png",
+      "width": 161,
+      "height": 52,
+      "mode": "RGBA",
+      "bytes": 6650,
+      "sha256": "8517f79db10c518710340e58ac06b5377187fd704c8e3f679a84fa815f48d2d1",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1872,
+      "languageId": 1033,
+      "resourceBytes": 5228,
+      "resourceSha256": "be5d488c7b180e0be85fbdea279aa81c237515edfb272d9ee984ace1520be6cc",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1,
+        "purpose": "complete original transport strip"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-play-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-play-down.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2487,
+      "sha256": "006a911d7db44ce79f9a3ed9c0a654583e841f858b3cd4cfaf783d71ac79001b",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1872,
+      "languageId": 1033,
+      "resourceBytes": 5228,
+      "resourceSha256": "be5d488c7b180e0be85fbdea279aa81c237515edfb272d9ee984ace1520be6cc",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          16,
+          36,
+          52
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-stop-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-stop-down.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1379,
+      "sha256": "38e6df11383110902f6f32016700cf14347a60d9f5db2c317f34089e88f0d838",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1872,
+      "languageId": 1033,
+      "resourceBytes": 5228,
+      "resourceSha256": "be5d488c7b180e0be85fbdea279aa81c237515edfb272d9ee984ace1520be6cc",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          36,
+          22,
+          60,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-previous-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-previous-down.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1476,
+      "sha256": "8a4a5238be13fedf93b707bffad7bf6fc3684ed4aba7431e0a3907d4bb791e2d",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1872,
+      "languageId": 1033,
+      "resourceBytes": 5228,
+      "resourceSha256": "be5d488c7b180e0be85fbdea279aa81c237515edfb272d9ee984ace1520be6cc",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          74,
+          22,
+          98,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-next-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-next-down.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1485,
+      "sha256": "7939a8935e6382b49358c69b5b81117628a71478cb2efd9fa1f6fc3247a28803",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1872,
+      "languageId": 1033,
+      "resourceBytes": 5228,
+      "resourceSha256": "be5d488c7b180e0be85fbdea279aa81c237515edfb272d9ee984ace1520be6cc",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          99,
+          22,
+          123,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-mute-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-mute-down.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1505,
+      "sha256": "af09136c41a85043735956f39b6001cc9ae64d85177e6b888385bd7213d00db2",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1872,
+      "languageId": 1033,
+      "resourceBytes": 5228,
+      "resourceSha256": "be5d488c7b180e0be85fbdea279aa81c237515edfb272d9ee984ace1520be6cc",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          137,
+          22,
+          161,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-transport-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-transport-disabled.png",
+      "width": 161,
+      "height": 52,
+      "mode": "RGBA",
+      "bytes": 6541,
+      "sha256": "1f2075400814bec7bb704d899c9465b63a86b2a43fc5a528b220584631e0a5aa",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1870,
+      "languageId": 1033,
+      "resourceBytes": 5200,
+      "resourceSha256": "f5a7533b829f6d6f5646f53126c9fdfd62feed750bcb1e7d763013acf29e05da",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1,
+        "purpose": "complete original transport strip"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-play-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-play-disabled.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2435,
+      "sha256": "1d91d909be07c2ae31234f0a4816d82a08dfc802f7cd2804fce2fd2c70f23367",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1870,
+      "languageId": 1033,
+      "resourceBytes": 5200,
+      "resourceSha256": "f5a7533b829f6d6f5646f53126c9fdfd62feed750bcb1e7d763013acf29e05da",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          16,
+          36,
+          52
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-stop-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-stop-disabled.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1378,
+      "sha256": "5d42ffcc2fb5d976ef2579116b2296506cfcc56324a15fc30e46c205d81d61b9",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1870,
+      "languageId": 1033,
+      "resourceBytes": 5200,
+      "resourceSha256": "f5a7533b829f6d6f5646f53126c9fdfd62feed750bcb1e7d763013acf29e05da",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          36,
+          22,
+          60,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-previous-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-previous-disabled.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1448,
+      "sha256": "a84ea5a375200a1d87a492515eeaf7698c566f5d361f8d2a269a669efa615698",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1870,
+      "languageId": 1033,
+      "resourceBytes": 5200,
+      "resourceSha256": "f5a7533b829f6d6f5646f53126c9fdfd62feed750bcb1e7d763013acf29e05da",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          74,
+          22,
+          98,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-next-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-next-disabled.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1465,
+      "sha256": "32639d78c9976bfff10a3ac0cf58a79a67e46dcedb7c87b8114e253c8ff46111",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1870,
+      "languageId": 1033,
+      "resourceBytes": 5200,
+      "resourceSha256": "f5a7533b829f6d6f5646f53126c9fdfd62feed750bcb1e7d763013acf29e05da",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          99,
+          22,
+          123,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-mute-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-mute-disabled.png",
+      "width": 24,
+      "height": 24,
+      "mode": "RGBA",
+      "bytes": 1514,
+      "sha256": "6adc2a826b24915cac5dd3fd17882fc9e81e692c9cedf01260179cff557425ec",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1870,
+      "languageId": 1033,
+      "resourceBytes": 5200,
+      "resourceSha256": "f5a7533b829f6d6f5646f53126c9fdfd62feed750bcb1e7d763013acf29e05da",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          137,
+          22,
+          161,
+          46
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-pause-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-pause-normal.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2425,
+      "sha256": "96b68f2559cfab8c272e9b04ae08ccdd87ee2f7ba65424fe364c7758ba446230",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 2140,
+      "languageId": 1033,
+      "resourceBytes": 2360,
+      "resourceSha256": "6f21c3ca8c724259940b5f58701727cec9cfd73b95e146c04cd5d051cabb4051",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-pause-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-pause-hover.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2446,
+      "sha256": "8de7fa4d2fe800374e39737819896b08573efc7964934d87356e4fbaf628ba8b",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 2141,
+      "languageId": 1033,
+      "resourceBytes": 2360,
+      "resourceSha256": "dadee8095b0ab73fbd5ef9c532989cdb6778cbf6b110c3e0820cec399eed0be8",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-pause-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-pause-down.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 2503,
+      "sha256": "4fa0cdcc54ee042010920cb25ad7f6f3d19f25b19840e8e4a8dacc80fdaa56b9",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 2142,
+      "languageId": 1033,
+      "resourceBytes": 2360,
+      "resourceSha256": "c1ab3ab1ffb8fc13dcbab72ce10109c6cb949872b7650196f8bb49bf2929410a",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-pause-disabled.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-pause-disabled.png",
+      "width": 36,
+      "height": 36,
+      "mode": "RGBA",
+      "bytes": 233,
+      "sha256": "2ce69ce0a866112edc531c272e4503e328fffa263ce3d2793645ead97efa702c",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 2143,
+      "languageId": 1033,
+      "resourceBytes": 1336,
+      "resourceSha256": "efa468e1c7199a47dba6cbe534c82434a1fbd14a7a72aa634b27e4789fd94791",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-tab-normal.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-tab-normal.png",
+      "width": 80,
+      "height": 40,
+      "mode": "RGBA",
+      "bytes": 404,
+      "sha256": "d3ad4785f2c26a1ba2e8a6c26a8a6fcb88208af30384c98cb695343cf67a5992",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1986,
+      "languageId": 1033,
+      "resourceBytes": 26744,
+      "resourceSha256": "55f2bfbf24754a9ef53e0f876207a3b21e1b3a6ec4bea48efcca46c110d629f1",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          40,
+          80,
+          80
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-tab-hover.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-tab-hover.png",
+      "width": 80,
+      "height": 40,
+      "mode": "RGBA",
+      "bytes": 804,
+      "sha256": "acd86a21712a499c03e8c515e27958ed33e3ac3a43f289cc890973bee8e15913",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1984,
+      "languageId": 1033,
+      "resourceBytes": 7908,
+      "resourceSha256": "a7f7d1dabb9e92708cfc8147bfac72cec26a695c4671061881ebb2b70f3e6551",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          40,
+          80,
+          80
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-tab-down.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-tab-down.png",
+      "width": 80,
+      "height": 40,
+      "mode": "RGBA",
+      "bytes": 2636,
+      "sha256": "685ac45eff9be4241d32057aa37356a33253ef9da4e396c429e3e427546598f3",
+      "source": "wmploc",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmploc.DLL",
+      "sourceSha256": "2812113a436c3081f6a082bc6a511221e9ce9fde5859c27bbf820147921d8b0e",
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1983,
+      "languageId": 1033,
+      "resourceBytes": 26744,
+      "resourceSha256": "96a5e1001fcd9428067c0c67fbab9a982e0765f409f6c1290a3d78da943b02fb",
+      "derivation": {
+        "decode": "original DIB",
+        "colorKey": "#ff00ff",
+        "crop": [
+          0,
+          40,
+          80,
+          80
+        ],
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-app-16.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-app-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 655,
+      "sha256": "78750e19e0536ef25a41cdafdcec80fe168ea95c712440dedb800ee0385d7c6c",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_ICON",
+      "resourceId": 8,
+      "languageId": 1033,
+      "resourceBytes": 1128,
+      "resourceSha256": "7d3671019ff5cc7917ba3f46bb6f071b1eb9f43de4f4e4f1b9e3c9e29e85141f",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "10",
+        "groupResourceSha256": "0f8e66b41e930335fa661b03299b12d6e7d8f04e7e35a117cb6966b9d1258497",
+        "frameSize": 16,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-app-32.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-app-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 2130,
+      "sha256": "fc0c55f3b2cf6aaf3a7b763790ee2bbce5e0b4b0ca5d22bb40b97e9dd514bc5a",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_ICON",
+      "resourceId": 7,
+      "languageId": 1033,
+      "resourceBytes": 4264,
+      "resourceSha256": "60c4a25ba0660a4e67a8dc01244e5db4aad9e4022fe2f1460428fb66b2d576d4",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "10",
+        "groupResourceSha256": "0f8e66b41e930335fa661b03299b12d6e7d8f04e7e35a117cb6966b9d1258497",
+        "frameSize": 32,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/recorder-app-48.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/recorder-app-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 3525,
+      "sha256": "c0a1feca3c8d92b84c3e16b425761d177a761d082a8d32cd0e24540a0a8ceb57",
+      "source": "sndrec32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/sndrec32.exe",
+      "sourceSha256": "a6f625c636025c3c15a117e8c5e85e05671d5a433ba56827221351f908a44007",
+      "resourceType": "RT_ICON",
+      "resourceId": 6,
+      "languageId": 1033,
+      "resourceBytes": 9640,
+      "resourceSha256": "232ed2257d54cc320c853443a208e34838db8e41ee780cab4bf9e02fac4cceb8",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "10",
+        "groupResourceSha256": "0f8e66b41e930335fa661b03299b12d6e7d8f04e7e35a117cb6966b9d1258497",
+        "frameSize": 48,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-app-16.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-app-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 911,
+      "sha256": "32ac5c171c32ebc368da0e5b826852116c837d65d0d854021cf498e7f4ffef22",
+      "source": "wmplayer",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmplayer.exe",
+      "sourceSha256": "dca3f6019af8d57ff7f90027158fb42be158dae4439d07be9a6f78d9a326103c",
+      "resourceType": "RT_ICON",
+      "resourceId": 9,
+      "languageId": 1033,
+      "resourceBytes": 1128,
+      "resourceSha256": "599f6a5e422806e7013d1156a001681964528748d1b3e41efe91692a8f5cd9c2",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "IDR_MAINFRAME",
+        "groupResourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+        "frameSize": 16,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-app-32.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-app-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 2595,
+      "sha256": "2ea98803ee54dd810a353114dddf54b41eec253f6497e7ae1015afb43dd2a377",
+      "source": "wmplayer",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmplayer.exe",
+      "sourceSha256": "dca3f6019af8d57ff7f90027158fb42be158dae4439d07be9a6f78d9a326103c",
+      "resourceType": "RT_ICON",
+      "resourceId": 8,
+      "languageId": 1033,
+      "resourceBytes": 4264,
+      "resourceSha256": "a66dba811808771323330b4d88e5300ae43066f19d9acabab5e3d5ee9699eb2d",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "IDR_MAINFRAME",
+        "groupResourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+        "frameSize": 32,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/wmp-app-48.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/wmp-app-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 4891,
+      "sha256": "fc1be0859ecbfbd4aee7188155a31c0791f0521975aa9b9d3fa894ebf1d41ff0",
+      "source": "wmplayer",
+      "sourcePath": "artifacts/xp-authentic-assets/media-source/wmplayer.exe",
+      "sourceSha256": "dca3f6019af8d57ff7f90027158fb42be158dae4439d07be9a6f78d9a326103c",
+      "resourceType": "RT_ICON",
+      "resourceId": 7,
+      "languageId": 1033,
+      "resourceBytes": 9640,
+      "resourceSha256": "8bbf251d549ebebfdb72c5d0d67eba67992b6613b24125c833874c00ec64bd51",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "IDR_MAINFRAME",
+        "groupResourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+        "frameSize": 48,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-app-16.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-app-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 605,
+      "sha256": "a0a2246253f43eabdcab1d6b46f61b56a6e6c93c8995ea4870b98b431d54efae",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_ICON",
+      "resourceId": 4,
+      "languageId": 1033,
+      "resourceBytes": 1128,
+      "resourceSha256": "1d56e9f9638db8d2b48794d5ad82e1d759a29eca39947f04e918f623c3b73fda",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "1",
+        "groupResourceSha256": "20d95e9614527a21dbf7235261c175f6a043e09a55690007f57a6748cc92e3c1",
+        "frameSize": 16,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-app-32.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-app-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 1504,
+      "sha256": "fa2138d2c443bbd09abc302a9aa6412be893789bbc7ca6d1524071842a14feb3",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_ICON",
+      "resourceId": 3,
+      "languageId": 1033,
+      "resourceBytes": 4264,
+      "resourceSha256": "d45601fb5f8ca9123b0af92c62d12217c5a55ff8ba1b1b1a28487fec4e49e419",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "1",
+        "groupResourceSha256": "20d95e9614527a21dbf7235261c175f6a043e09a55690007f57a6748cc92e3c1",
+        "frameSize": 32,
+        "scale": 1
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/media-original/viewer-app-48.png",
+      "runtimeUrl": "/assets/themes/xp/media-original/viewer-app-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 1568,
+      "sha256": "376a263565e2f855a746a51e9499ec0e0e9f80ca9488916f1f43ab04030c377e",
+      "source": "shimgvw",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shimgvw-dl_/shimgvw.dll",
+      "sourceSha256": "ea31795afdf5032c80cbbadebd81133e6c0a8aad5a7601a9c23deb53c0e3915b",
+      "resourceType": "RT_ICON",
+      "resourceId": 3,
+      "languageId": 1033,
+      "resourceBytes": 4264,
+      "resourceSha256": "d45601fb5f8ca9123b0af92c62d12217c5a55ff8ba1b1b1a28487fec4e49e419",
+      "derivation": {
+        "decode": "native RT_ICON 32bpp BGRA bottom-up with original alpha",
+        "groupResourceId": "1",
+        "groupResourceSha256": "20d95e9614527a21dbf7235261c175f6a043e09a55690007f57a6748cc92e3c1",
+        "frameSize": 32,
+        "scale": 1,
+        "padTo": [
+          48,
+          48
+        ],
+        "paste": [
+          8,
+          8
+        ],
+        "reason": "Original viewer application group has only 16/32 native frames; preserve the 32px pixels on a 48px transparent canvas without scaling."
+      }
+    }
+  ],
+  "runtimeControls": {
+    "imageViewer": [
+      "上一张",
+      "下一张",
+      "最佳匹配",
+      "缩小",
+      "放大",
+      "旋转"
+    ],
+    "recorder": [
+      "跳到开头",
+      "跳到结尾",
+      "播放",
+      "停止",
+      "保存",
+      "另存为…"
+    ],
+    "wmp": [
+      "播放",
+      "暂停",
+      "停止",
+      "上一首",
+      "下一首",
+      "静音",
+      "播放进度",
+      "音量"
+    ],
+    "recorderExtensions": "保存 and 另存为… remain real project file actions as text buttons; sndrec32 has no original save toolbar artwork. The unsupported original Record button is omitted.",
+    "wmpPlayPause": "The original 36×36 play/pause slot switches visible DOM buttons with playback state. Both existing aria labels are preserved."
+  },
+  "wmpOriginalHitMap": {
+    "resourceId": 1869,
+    "play": [
+      3,
+      19,
+      33,
+      49
+    ],
+    "stop": [
+      38,
+      24,
+      58,
+      44
+    ],
+    "previous": [
+      76,
+      24,
+      96,
+      44
+    ],
+    "next": [
+      101,
+      24,
+      121,
+      44
+    ],
+    "mute": [
+      139,
+      24,
+      159,
+      44
+    ]
+  }
+}
