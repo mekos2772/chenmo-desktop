@@ -1,0 +1,320 @@
+/* XP media applications. Layouts use the shared 1024×768 logical stage and inherited 12px UI font. */
+.recorder-app,
+.wmp-app {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  font: inherit;
+  font-size: 12px;
+  line-height: 16px;
+  color: #111;
+}
+
+.recorder-app audio,
+.wmp-app audio { display: none; }
+
+.recorder-app button,
+.recorder-app input,
+.wmp-app button,
+.wmp-app input { font: inherit; }
+
+.recorder-app .app-menu-bar,
+.wmp-app .app-menu-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 0 0 22px;
+  height: 22px;
+  padding: 0 2px;
+  border-bottom: 1px solid #d5d2c3;
+  background: #ece9d8;
+  color: #111;
+  z-index: 6;
+}
+
+.recorder-app .app-menu-bar > button,
+.wmp-app .app-menu-bar > button {
+  height: 21px;
+  min-height: 0;
+  min-width: 0;
+  padding: 0 5px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  white-space: nowrap;
+}
+
+.recorder-app .app-menu-bar > button:hover:not(:disabled),
+.recorder-app .app-menu-bar > button[aria-expanded="true"],
+.wmp-app .app-menu-bar > button:hover:not(:disabled),
+.wmp-app .app-menu-bar > button[aria-expanded="true"] {
+  border-color: #8e9faf;
+  background: #c8d9ee;
+}
+
+.recorder-app .app-menu-bar > button:disabled,
+.wmp-app .app-menu-bar > button:disabled { color: #8b887d; }
+
+.recorder-app .app-menu-dropdown,
+.wmp-app .app-menu-dropdown {
+  position: absolute;
+  top: 21px;
+  left: 2px;
+  z-index: 20;
+  min-width: 182px;
+  padding: 2px;
+  border: 1px solid #aca899;
+  background: #fff;
+  color: #111;
+  box-shadow: 2px 2px 2px #0005, inset 1px 1px #fff;
+}
+
+.recorder-app .recorder-effects-menu { left: 106px; min-width: 195px; }
+.recorder-app .recorder-edit-menu { left: 53px; min-width: 205px; }
+.wmp-app .wmp-view-menu { left: 55px; }
+.wmp-app .wmp-play-menu { left: 108px; }
+
+.recorder-app .app-menu-dropdown button,
+.wmp-app .app-menu-dropdown button {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 22px;
+  height: 22px;
+  padding: 1px 17px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.recorder-app .app-menu-dropdown button:hover:not(:disabled),
+.recorder-app .app-menu-dropdown button:focus-visible,
+.wmp-app .app-menu-dropdown button:hover:not(:disabled),
+.wmp-app .app-menu-dropdown button:focus-visible {
+  outline: 0;
+  background: #316ac5;
+  color: #fff;
+}
+
+.recorder-app .app-menu-dropdown button:disabled,
+.wmp-app .app-menu-dropdown button:disabled { color: #888; }
+
+.recorder-app .app-menu-dropdown hr,
+.wmp-app .app-menu-dropdown hr { margin: 3px 2px; border: 0; border-top: 1px solid #d7d7d7; }
+
+/* sndrec32: a small utilitarian gray panel, not a media dashboard. */
+.recorder-app { background: #ece9d8; }
+
+.recorder-app .recorder-deck {
+  display: grid;
+  grid-template-columns: minmax(80px, 1fr) 108px;
+  align-items: stretch;
+  gap: 9px;
+  flex: 1 1 58px;
+  min-height: 48px;
+  padding: 8px 10px 0;
+}
+
+.recorder-app .recorder-wave {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 38px;
+  overflow: hidden;
+  border: 2px solid;
+  border-color: #808080 #fff #fff #808080;
+  background: #000;
+}
+
+.recorder-app .wave-line { position: absolute; inset: 0; display: block; }
+
+.recorder-app .recorder-readouts {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.recorder-app .recorder-meter {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px;
+  min-width: 0;
+  text-align: left;
+}
+
+.recorder-app .recorder-meter-label { flex: none; font-size: 12px; color: #111; }
+.recorder-app .recorder-lcd {
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.recorder-app .recorder-slider-wrap { flex: 0 0 26px; padding: 2px 12px 0; }
+.recorder-app .recorder-seek { display: block; width: 100%; height: 21px; margin: 0; padding: 0; }
+.recorder-app .recorder-ticks { height: 4px; margin: 0 5px; background: repeating-linear-gradient(90deg, #777 0 1px, transparent 1px 16px); opacity: 1; }
+
+.recorder-app .recorder-controls {
+  display: flex;
+  flex: 0 0 31px;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 2px 10px 6px;
+}
+.recorder-app .recorder-controls button {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  height: 23px;
+  min-height: 23px;
+  padding: 2px;
+}
+.recorder-app .recorder-controls .recorder-transport { width: 31px; min-width: 31px; }
+.recorder-app .recorder-controls .recorder-save { width: 43px; }
+.recorder-app .recorder-controls .recorder-save-as { width: 67px; }
+.recorder-app .recorder-controls button:disabled .xp-media-asset { opacity: .4; }
+.recorder-app .recorder-control-divider { width: 1px; height: 19px; margin: 0 4px; border-left: 1px solid #aca899; border-right: 1px solid #fff; }
+.recorder-app .recorder-status {
+  display: flex;
+  flex: 0 0 18px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 5px;
+  border-top: 1px solid #c5c2b4;
+  color: #555348;
+}
+.recorder-app .recorder-dirty-flag { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: inherit; }
+.recorder-app .recorder-status > span:last-child { flex: none; }
+.recorder-app .recorder-subtitles { flex: 0 0 auto; max-height: 34px; margin: 0; padding: 2px 6px; overflow: auto; border: 0; border-top: 1px solid #c5c2b4; background: #ffffe1; color: #111; font: inherit; user-select: text; }
+.recorder-app .asset-missing { position: absolute; left: 1px; right: 1px; bottom: 0; z-index: 2; padding: 1px 5px; color: #565342; background: #ffffe1; font: inherit; }
+
+/* Windows Media Player 9: original wmploc.dll MainAppSkin art at native size. */
+.wmp-app { background: #c8d3e7; }
+.wmp-app .wmp-menubar { flex-basis: 22px; background: #ece9d8; }
+.wmp-app .wmp-main { display: flex; flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; }
+.wmp-app .wmp-tabs {
+  display: flex; flex-direction: column; align-items: stretch;
+  flex: 0 0 84px; width: 84px; gap: 0; padding: 6px 0 4px 4px; border: 0;
+  background: #cad7ec url('/assets/themes/xp/media-original/wmp-sidebar.png') left top / 92px 100% no-repeat;
+  color: #18304d;
+}
+.wmp-app .wmp-navigation-mark { height: 45px; padding-left: 9px; }
+.wmp-app .wmp-tabs .wmp-tab {
+  display: block; width: 80px; min-height: 40px; height: 40px; padding: 4px 6px;
+  border: 0; border-radius: 0; box-shadow: none;
+  background: transparent url('/assets/themes/xp/media-original/wmp-tab-normal.png') left top / 80px 40px no-repeat;
+  color: #18304d; font: inherit; font-weight: normal; text-align: left; white-space: nowrap;
+}
+.wmp-app .wmp-tabs .wmp-tab:hover { background-image: url('/assets/themes/xp/media-original/wmp-tab-hover.png'); }
+.wmp-app .wmp-tabs .wmp-tab.active { background-image: url('/assets/themes/xp/media-original/wmp-tab-down.png'); color: #102544; font-weight: bold; }
+.wmp-app .wmp-navigation-caption { margin-top: auto; padding: 10px 4px 3px; color: #506683; line-height: 16px; }
+.wmp-app .wmp-stage-col { display: flex; flex: 1 1 auto; flex-direction: column; min-width: 0; min-height: 0; border-right: 1px solid #8799b1; background: #000; }
+.wmp-app .wmp-page-heading { display: flex; justify-content: space-between; gap: 8px; flex: 0 0 25px; align-items: center; padding: 3px 8px; border-bottom: 1px solid #8799b1; background: #d3dced; color: #17304d; font-weight: bold; }
+.wmp-app .wmp-page-heading > span { overflow: hidden; color: #465d7a; font-weight: normal; white-space: nowrap; }
+.wmp-app .wmp-visualizer { display: flex; flex: 1 1 auto; flex-direction: column; align-items: center; justify-content: center; min-height: 0; gap: 7px; padding: 13px; background: #000; color: #c4d4ec; }
+.wmp-app .wmp-player-emblem { display: grid; place-items: center; width: 66px; height: 58px; }
+.wmp-app .wmp-player-wordmark { font: 14px/19px var(--xp-font); color: #e8efff; text-align: center; }
+.wmp-app .wmp-viz-bars { display: none; }
+.wmp-app .wmp-track { max-width: 100%; margin-top: 11px; overflow: hidden; color: #c8d7f0; font: inherit; text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.wmp-app .wmp-time-lcd { color: #8ea6cf; font: inherit; font-variant-numeric: tabular-nums; }
+.wmp-app .wmp-attribution { display: flex; flex: 0 0 auto; flex-direction: column; gap: 0; margin: 0; padding: 4px 7px; border-top: 1px solid #38485f; background: #090e16; color: #afbfd9; font: inherit; line-height: 15px; overflow-wrap: anywhere; }
+.wmp-app .wmp-attribution a { color: #b5d8ff; }
+.wmp-app .asset-missing { flex: 0 0 auto; padding: 3px 7px; background: #ffffe1; color: #555; font: inherit; }
+.wmp-app .wmp-playlist-pane { display: flex; flex: 0 0 174px; flex-direction: column; width: 174px; min-width: 0; min-height: 0; background: #edf2fa; }
+.wmp-app .wmp-playlist-pane > header { flex: 0 0 25px; padding: 4px 7px; border-bottom: 1px solid #8799b1; background: #d3dced; color: #17375e; font: inherit; font-weight: bold; }
+.wmp-app .wmp-playlist { flex: 1 1 auto; min-height: 0; overflow: auto; background: #fff; }
+.wmp-app .wmp-playlist button { display: flex; align-items: center; gap: 4px; width: 100%; min-height: 23px; padding: 2px 5px; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: #1c3456; font: inherit; text-align: left; }
+.wmp-app .wmp-playlist button > img { flex: none; }
+.wmp-app .wmp-playlist button > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wmp-app .wmp-playlist button.selected { background: #316ac5; color: #fff; }
+.wmp-app .wmp-playlist button:hover:not(.selected) { background: #e0e8f5; }
+.wmp-app .wmp-track-number { width: 15px; flex: none; color: #7d899d; text-align: right; }
+.wmp-app .wmp-playlist button.selected .wmp-track-number { color: #fff; }
+.wmp-app .wmp-playlist-pane > footer { flex: 0 0 19px; padding: 1px 6px; border-top: 1px solid #a4b9d4; background: #d6e1f0; color: #354e71; }
+.wmp-app .wmp-library { flex: 1 1 auto; min-height: 0; overflow: auto; background: #fff; color: #13233a; }
+.wmp-app .wmp-library-heading { display: grid; grid-template-columns: minmax(0, 1fr) 82px; height: 23px; border-bottom: 1px solid #9eb3d0; background: #e7edf6; }
+.wmp-app .wmp-library-heading > span { padding: 3px 6px; border-right: 1px solid #b4c2d6; }
+.wmp-app .wmp-library-row { display: grid; grid-template-columns: minmax(0, 1fr) 82px; width: 100%; min-height: 25px; padding: 2px 0; border: 0; border-bottom: 1px solid #edf0f5; border-radius: 0; background: #fff; color: #182d4b; box-shadow: none; text-align: left; }
+.wmp-app .wmp-library-row > span { display: flex; align-items: center; gap: 5px; min-width: 0; padding: 1px 6px; }
+.wmp-app .wmp-library-row > span > img { flex: none; }
+.wmp-app .wmp-library-row > span > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wmp-app .wmp-library-row.selected { background: #dbe7f8; }
+.wmp-app .wmp-library-row:hover { background: #e8eff9; }
+.wmp-app .wmp-library-empty { margin: 9px; color: #6c7685; }
+
+.wmp-app .wmp-deck {
+  position: relative; flex: 0 0 79px; height: 79px; padding: 0; border: 0;
+  background-color: #c8d3e7;
+  background-image: url('/assets/themes/xp/media-original/wmp-deck-left.png'), url('/assets/themes/xp/media-original/wmp-deck-right.png'), url('/assets/themes/xp/media-original/wmp-deck-upper.png'), url('/assets/themes/xp/media-original/wmp-deck-lower.png');
+  background-position: left top, right top, center top, center top;
+  background-size: 258px 79px, 9px 79px, 100% 79px, 100% 79px;
+  background-repeat: no-repeat;
+}
+.wmp-app .wmp-seek { position: absolute; display: block; appearance: none; left: 10px; top: 18px; width: calc(100% - 20px); height: 13px; margin: 0; padding: 0; border: 0; background: transparent; cursor: default; }
+.wmp-app .wmp-seek::-webkit-slider-runnable-track { height: 13px; border: 0; background: url('/assets/themes/xp/media-original/wmp-seek-track.png') center / 100% 13px no-repeat; box-shadow: none; }
+.wmp-app .wmp-seek::-webkit-slider-thumb { appearance: none; width: 25px; height: 13px; margin: 0; border: 0; border-radius: 0; background: url('/assets/themes/xp/media-original/wmp-seek-thumb.png') no-repeat; box-shadow: none; }
+.wmp-app .wmp-seek:hover::-webkit-slider-thumb { background-image: url('/assets/themes/xp/media-original/wmp-seek-thumb-hover.png'); }
+.wmp-app .wmp-seek:active::-webkit-slider-thumb { background-image: url('/assets/themes/xp/media-original/wmp-seek-thumb-down.png'); }
+.wmp-app .wmp-seek::-moz-range-track { height: 13px; border: 0; background: url('/assets/themes/xp/media-original/wmp-seek-track.png') center / 100% 13px no-repeat; }
+.wmp-app .wmp-seek::-moz-range-thumb { width: 25px; height: 13px; border: 0; border-radius: 0; background: url('/assets/themes/xp/media-original/wmp-seek-thumb.png') no-repeat; }
+.wmp-app .wmp-seek:disabled { opacity: .5; }
+.wmp-app .wmp-transport-row { position: absolute; left: 8px; right: 0; top: 37px; height: 36px; }
+.wmp-app .wmp-controls { position: relative; width: 161px; height: 36px; }
+.wmp-app .wmp-controls button { position: absolute; display: block; width: 24px; min-width: 24px; height: 24px; min-height: 24px; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; color: #193452; text-shadow: none; }
+.wmp-app .wmp-controls button:hover:not(:disabled), .wmp-app .wmp-controls button:active:not(:disabled) { background: transparent; box-shadow: none; filter: none; }
+.wmp-app .wmp-controls button[hidden] { display: none; }
+.wmp-app .wmp-controls .wmp-btn-orb { left: 0; top: 0; width: 36px; min-width: 36px; height: 36px; min-height: 36px; }
+.wmp-app .wmp-stop-button { left: 36px; top: 6px; }
+.wmp-app .wmp-previous-button { left: 74px; top: 6px; }
+.wmp-app .wmp-next-button { left: 99px; top: 6px; }
+.wmp-app .wmp-mute-button { left: 137px; top: 6px; }
+.wmp-app .wmp-control-divider { display: none; }
+.wmp-app .wmp-transport-time { position: absolute; display: flex; gap: 16px; left: 4px; right: 18px; top: -36px; height: 16px; overflow: hidden; color: #fff; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wmp-app .wmp-transport-time > span { overflow: hidden; text-overflow: ellipsis; }
+.wmp-app .wmp-footer { position: absolute; left: 164px; top: 8px; margin: 0; }
+.wmp-app .wmp-footer label { display: block; margin: 0; }
+.wmp-app .wmp-footer input { display: block; appearance: none; width: 73px; height: 18px; margin: 0; padding: 0; border: 0; background: transparent; }
+.wmp-app .wmp-footer input::-webkit-slider-runnable-track { height: 18px; border: 0; background: url('/assets/themes/xp/media-original/wmp-volume-track.png') no-repeat; }
+.wmp-app .wmp-footer input::-webkit-slider-thumb { appearance: none; width: 9px; height: 17px; margin: 0; border: 0; border-radius: 0; background: url('/assets/themes/xp/media-original/wmp-volume-thumb.png') no-repeat; }
+.wmp-app .wmp-footer input:hover::-webkit-slider-thumb { background-image: url('/assets/themes/xp/media-original/wmp-volume-thumb-hover.png'); }
+.wmp-app .wmp-footer input:active::-webkit-slider-thumb { background-image: url('/assets/themes/xp/media-original/wmp-volume-thumb-down.png'); }
+.wmp-app .wmp-footer input::-moz-range-track { height: 18px; border: 0; background: url('/assets/themes/xp/media-original/wmp-volume-track.png') no-repeat; }
+.wmp-app .wmp-footer input::-moz-range-thumb { width: 9px; height: 17px; border: 0; border-radius: 0; background: url('/assets/themes/xp/media-original/wmp-volume-thumb.png') no-repeat; }
+.wmp-app .wmp-statusbar { display: flex; align-items: center; gap: 12px; flex: 0 0 19px; min-width: 0; padding: 1px 6px; border-top: 1px solid #8ca8ce; background: #d8e3f1; color: #27456c; }
+.wmp-app .wmp-statusbar > span:first-child { flex: none; }
+.wmp-app .wmp-statusbar > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Native-size PNGs select the original art for each DOM button state. */
+.xp-media-asset { position: relative; display: block; flex: none; pointer-events: none; user-select: none; }
+.xp-media-asset img { position: absolute; display: block; left: 0; top: 0; max-width: none; pointer-events: none; }
+.xp-media-asset .xp-media-state { display: none; }
+.xp-media-asset .xp-media-state-normal { display: block; }
+.wmp-controls button:hover:not(:disabled) .xp-media-state-normal,
+.wmp-controls button:active:not(:disabled) .xp-media-state-normal,
+.wmp-controls button:active:not(:disabled) .xp-media-state-hover,
+.wmp-controls button:disabled .xp-media-state-normal,
+.wmp-controls button[aria-pressed="true"] .xp-media-state-normal { display: none; }
+.wmp-controls button:hover:not(:active):not(:disabled):not([aria-pressed="true"]) .xp-media-state-hover,
+.wmp-controls button:active:not(:disabled) .xp-media-state-down,
+.wmp-controls button[aria-pressed="true"]:not(:disabled) .xp-media-state-down,
+.wmp-controls button:disabled .xp-media-state-disabled { display: block; }

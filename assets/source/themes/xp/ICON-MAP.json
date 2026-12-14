@@ -1,0 +1,320 @@
+[
+ {
+  "name": "audio-cd",
+  "source": "AudioCD",
+  "sourceSha256": "264a9932824e4a6f042366e9350f7c6e67cc87574036db903db3f8ee961c9ac6",
+  "status": "ready"
+ },
+ {
+  "name": "calculator",
+  "source": "Calculator",
+  "sourceSha256": "515d89aba2f0763547fb3f28843278a7bbe286ed88b0676fefbe26d6b82d85b1",
+  "status": "ready"
+ },
+ {
+  "name": "cmd",
+  "source": "CommandPrompt",
+  "sourceSha256": "ec8898fa7a294a4c40de6678d5dcb2b0ec2df72cadbca39c9e6e36cf6ee205e0",
+  "status": "ready"
+ },
+ {
+  "name": "computer",
+  "source": "MyComputer",
+  "sourceSha256": "022f8f441be78f4ebad3c6456a2976a5e3f94df5a72177f77b4acd79b71c2318",
+  "status": "ready"
+ },
+ {
+  "name": "control-panel",
+  "source": "ControlPanel",
+  "sourceSha256": "b3fdadee727cd29f314445ec4827ecf5c84cf8690780cfe8961d177ef5a9e423",
+  "status": "ready"
+ },
+ {
+  "name": "copy",
+  "source": "Copy",
+  "sourceSha256": "bdaca4d876796acc752a3232cb15b8057708f7bb9ad80f9363dcd1b2e511e816",
+  "status": "ready"
+ },
+ {
+  "name": "delete",
+  "source": "Delete",
+  "sourceSha256": "88b6c228db9df69ecea3bc0ba964b0162bc66ba7023ecc4e06bebe5647c8a257",
+  "status": "ready"
+ },
+ {
+  "name": "dialog-information",
+  "source": "Information",
+  "sourceSha256": "e61181806b3664399b4e67adce4d5c48da69ee0ad617d3d3238390965b1b762d",
+  "status": "ready"
+ },
+ {
+  "name": "dialog-question",
+  "source": "Question",
+  "sourceSha256": "458e725091ad9e9821280cf3bd976382fb1eb1e8c8f8b26137bdead6365a4df3",
+  "status": "ready"
+ },
+ {
+  "name": "dialog-warning",
+  "source": "Alert",
+  "sourceSha256": "d178a88666e8b64e75833929619e792cae60df7e74f46aad0cea59556b724534",
+  "status": "ready"
+ },
+ {
+  "name": "doc-file",
+  "source": "GenericDocument",
+  "sourceSha256": "87803683c498ebe663b02a68cb83dbc445d5157e91c813333b6fc5c689a248a6",
+  "status": "ready"
+ },
+ {
+  "name": "documents",
+  "source": "MyDocuments",
+  "sourceSha256": "32ea5846f14a100f8306e1114a2f3367de197bd79b00ed90b23a04b0f96f1ec3",
+  "status": "ready"
+ },
+ {
+  "name": "drive",
+  "source": "LocalDisk",
+  "sourceSha256": "20cc1709cff66aeb57a68078bd11edfeb4ddf032fc2de470d8d486786388d758",
+  "status": "ready"
+ },
+ {
+  "name": "explorer",
+  "source": "Explorer",
+  "sourceSha256": "df53da7981f400b57347beee69d8cf6123438ab2efaa7282a080c4c04e58a271",
+  "status": "ready"
+ },
+ {
+  "name": "folder",
+  "source": "FolderClosed",
+  "sourceSha256": "b8bd937cdb80f19a64e537d179ee6d3923a6a671ae0e2be6d8655f79468b02df",
+  "status": "ready"
+ },
+ {
+  "name": "folder-open",
+  "source": "FolderOpened",
+  "sourceSha256": "7d31d55d92d36afba4e9bd510036f48b99bb33d2dfcb7ff4fcf8831ba4a57616",
+  "status": "ready"
+ },
+ {
+  "name": "help",
+  "source": "HelpandSupport",
+  "sourceSha256": "7e7d228139f27d9ddabc6ff70b7050db4db128c927607fbd0e721f403751dbab",
+  "status": "ready"
+ },
+ {
+  "name": "ie",
+  "source": "InternetExplorer6",
+  "sourceSha256": "b6b969e82bd0c57836f1fed34bd7bb70f9ea2d25e850cc607379f71ba26f8a1d",
+  "status": "ready"
+ },
+ {
+  "name": "image-file",
+  "source": "JPG",
+  "sourceSha256": "c27211258bbfc4ddfdd392f6a576e9aced2bc9f5ba898fcd404e839868751c5b",
+  "status": "ready"
+ },
+ {
+  "name": "logoff",
+  "source": "Logout",
+  "sourceSha256": "73cacc4990772859f9d414caa2ea326bc0100b8eb9778aebe0c2a1f17458a3ee",
+  "status": "ready"
+ },
+ {
+  "name": "messenger",
+  "source": "MSNMessenger",
+  "sourceSha256": "6a1ecd45d5873febeb43d9017243295b00a2cf0afb7a00c36b6c8fcd58661022",
+  "status": "ready"
+ },
+ {
+  "name": "minesweeper",
+  "source": "Minesweeper",
+  "sourceSha256": "cac5bc431e71f278fee93a5b2d32a87713e5760c273d989f72681d1f707b88a4",
+  "status": "ready"
+ },
+ {
+  "name": "mp3",
+  "source": "MP3player",
+  "sourceSha256": "b916ebe4ccde49980e3f7b2e3e45e804774ccdc0fa1e0894dc5e0f1180f0987a",
+  "status": "ready"
+ },
+ {
+  "name": "music",
+  "source": "MyMusic",
+  "sourceSha256": "f9089890ae9c7e2eff536182bd6a7b51d7c62ee533f1d3045e43499bac139423",
+  "status": "ready"
+ },
+ {
+  "name": "network",
+  "source": "MyNetworkPlaces",
+  "sourceSha256": "62d6752d284f1ea8e9d10e555ca51057598fe2756d2c4fe7183f5a09a70f5c63",
+  "status": "ready"
+ },
+ {
+  "name": "network-connection",
+  "source": "NetworkConnection",
+  "sourceSha256": "b0712c1df541ff9143abdc52d9d7b138d6063dca80537a7b7ee0b5baa2e47b82",
+  "status": "ready"
+ },
+ {
+  "name": "network-disconnect",
+  "source": "DisconnectNetworkDrive",
+  "sourceSha256": "980010920ceca2a5fc8239ef2e0cef37fd36b2e63b17396005de4a46552e220b",
+  "status": "ready"
+ },
+ {
+  "name": "notepad",
+  "source": "Notepad",
+  "sourceSha256": "2bb6428c90be275676255fd2a0fa5b1eef2c4508b48b1cc09a45f74166f3113a",
+  "status": "ready"
+ },
+ {
+  "name": "paint",
+  "source": "Paint",
+  "sourceSha256": "9e708ec62528dc6f15624deb1b8ac302a290cf9b63901b35ab80250e5092a6a7",
+  "status": "ready"
+ },
+ {
+  "name": "paste",
+  "source": "Paste",
+  "sourceSha256": "787db92271c4d5056f5149cf8a6b4cdf7e32020bb122caefd94f97ddb14d9f45",
+  "status": "ready"
+ },
+ {
+  "name": "pictures",
+  "source": "MyPictures",
+  "sourceSha256": "e9211e6bab296db99108558cbe33f6fc70a242de153280a638ab578688ca7685",
+  "status": "ready"
+ },
+ {
+  "name": "printers",
+  "source": "PrintersandFaxes",
+  "sourceSha256": "276dab09d5e9febb3c1898eb9bd03f2bb6d0cedaa374cae0aff81eeedc2ec6b0",
+  "status": "ready"
+ },
+ {
+  "name": "properties",
+  "source": "Properties",
+  "sourceSha256": "8891117c1c677d7c15ed6e5b13fa42b76d2cca2f00c5ab3207cb3aefd8645655",
+  "status": "ready"
+ },
+ {
+  "name": "record",
+  "source": "Record",
+  "sourceSha256": "e0f9b20e973ffbce21a81c33d3c1e7b1b1739e0e6ee47d92a2a2124d06110a24",
+  "status": "ready"
+ },
+ {
+  "name": "recycle",
+  "source": "RecycleBin(empty)",
+  "sourceSha256": "8da94edc0e1ad2cf044a4e78304652a2daed494fa2b27d89faff844fc8c8c139",
+  "status": "ready"
+ },
+ {
+  "name": "recycle-full",
+  "source": "RecycleBin(full)",
+  "sourceSha256": "2de3c23eb149671a4fa7128854d3bb1fd9e60655f8cda00613cecfc7b533191c",
+  "status": "ready"
+ },
+ {
+  "name": "redo",
+  "source": "Redo",
+  "sourceSha256": "4e6af5ae2b0fe910deb2d53a5819657e2f893f9cd6e15dedd0ef78d2895a2723",
+  "status": "ready"
+ },
+ {
+  "name": "regedit",
+  "source": "RegistryEditor",
+  "sourceSha256": "7830d9185a5ab5e915ba9a62dd3862c517c3f51c47660cd1bdd7e195b558b3e2",
+  "status": "ready"
+ },
+ {
+  "name": "restart",
+  "source": "Restart",
+  "sourceSha256": "b6ebb374869f46160080c85e0bc08954343c15feaae0c1fe287fcbd8f3839c75",
+  "status": "ready"
+ },
+ {
+  "name": "run",
+  "source": "Run",
+  "sourceSha256": "81f97a8a988d0e5d61e92ba657c5eca29a864964cedb8aaea3e67f5aca350dec",
+  "status": "ready"
+ },
+ {
+  "name": "search",
+  "source": "Search",
+  "sourceSha256": "9ea3d9cda01f0919bb40005e8972eae5589e042adf3760d46ce9fd39ec58166f",
+  "status": "ready"
+ },
+ {
+  "name": "shutdown",
+  "source": "Power",
+  "sourceSha256": "b90458527866822665fde91256f2b2256a14518aae25b69d2321c97040ed7244",
+  "status": "ready"
+ },
+ {
+  "name": "standby",
+  "source": "Standby",
+  "sourceSha256": "63adbeb7d863dd974f8285379685ad7cc96e5fc91d7d7367eb229fde7f9358f8",
+  "status": "ready"
+ },
+ {
+  "name": "task-manager",
+  "source": "TaskManager",
+  "sourceSha256": "67e556e6d69bc159a39e1d2b1e0c59e97b6b5da3b2babef930e23864845358ba",
+  "status": "ready"
+ },
+ {
+  "name": "text-file",
+  "source": "GenericTextDocument",
+  "sourceSha256": "fa03da67b5d5e6344ce525d94a1165bfe0c6f1a97598abf55e86873a8cd39082",
+  "status": "ready"
+ },
+ {
+  "name": "txt-file",
+  "source": "TXT",
+  "sourceSha256": "edaf66c87b014cb47db30c67a55bf46c28b1f2188fb31c29de1733df7500d5ba",
+  "status": "ready"
+ },
+ {
+  "name": "undo",
+  "source": "Undo",
+  "sourceSha256": "9abef93e98f1e206841b2ff5d174764aabc7055c2cdb317759f3a828603d6238",
+  "status": "ready"
+ },
+ {
+  "name": "viewer",
+  "source": "WindowsPictureandFaxViewer",
+  "sourceSha256": "110348be1389e16aeecffc3be6acad10a84c87b70b66c67b6724e40646f3c740",
+  "status": "ready"
+ },
+ {
+  "name": "volume",
+  "source": "Volume",
+  "sourceSha256": "98098600056c3bf7fc8678f8b79a6c3384d6443f994f4c85514a4458204f7b2b",
+  "status": "ready"
+ },
+ {
+  "name": "volume-level",
+  "source": "VolumeLevel",
+  "sourceSha256": "fb31e6b477de407f18507b2c7e03aecea7781c555f943f08a64b73b763129b30",
+  "status": "ready"
+ },
+ {
+  "name": "wmp",
+  "source": "WindowsMediaPlayer10",
+  "sourceSha256": "a56f49ff58a33d075c63da72b139f83f21a9ccbbed5b3cff8f21cb3464ff4eaa",
+  "status": "ready"
+ },
+ {
+  "name": "wmp9",
+  "source": "WindowsMediaPlayer9",
+  "sourceSha256": "3a4706eb94d399a2802f2dac41b8a3880ff1e476c95e33ed90decab9b333c09d",
+  "status": "ready"
+ },
+ {
+  "name": "wordpad",
+  "source": "Wordpad",
+  "sourceSha256": "06ff24011f643583e19aef29b3fe1c5abd581cd34fb7225ebf52e1f79eca840f",
+  "status": "ready"
+ }
+]

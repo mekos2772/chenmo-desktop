@@ -1,0 +1,344 @@
+/* Chat always occupies the shell's client area. Its own width, independent of
+   the scaled desktop or browser viewport, determines compact mode. */
+.series-chat {
+  --chat-edge:#d8dbdf;
+  --chat-ink:#222;
+  --chat-muted:#777;
+  --chat-sidebar:#ececec;
+  --chat-screen:#f5f5f5;
+  --chat-active:#c7c7c7;
+  --chat-green:#07a64b;
+  --chat-mine:#95ec69;
+  --chat-focus:#168b58;
+  --chat-panel:#fff;
+  --chat-format:#505050;
+  position:relative;
+  display:flex;
+  width:100%; height:100%; min-width:0; min-height:0;
+  overflow:hidden;
+  color:var(--chat-ink);
+  background:var(--chat-screen);
+  font:14px/1.5 'Segoe UI','Microsoft YaHei UI','Microsoft YaHei',sans-serif;
+  container:chat / size;
+  isolation:isolate;
+}
+.series-chat *, .series-chat *::before, .series-chat *::after { box-sizing:border-box; }
+.series-chat :is(button,input,textarea,select) { margin:0; min-width:0; color:inherit; font:inherit; }
+.series-chat button { padding:0; background:none; border:0; border-radius:0; box-shadow:none; cursor:default; user-select:none; }
+.series-chat :is(button, input, textarea, [tabindex='0']):focus-visible { outline:1px solid var(--chat-focus); outline-offset:-2px; }
+.series-chat button:disabled { opacity:.47; cursor:default; }
+.series-chat img { display:block; flex:none; object-fit:contain; user-select:none; -webkit-user-drag:none; }
+.series-chat .series-chat__avatar { display:block; flex:none; width:39px; height:39px; border-radius:4px; object-fit:cover; background:#fafafa; }
+.series-chat__avatar.is-muted { filter:grayscale(100%); }
+.series-chat__glyph { display:block; width:20px; height:20px; flex:none; }
+.series-chat__wechat-rail { display:flex; flex:0 0 56px; flex-direction:column; gap:12px; align-items:center; min-height:0; padding:19px 4px 12px; background:#2d2d2d; color:#adadad; }
+.series-chat__wechat-rail .series-chat__avatar { width:35px; height:35px; margin-bottom:7px; border-radius:3px; }
+.series-chat__wechat-rail button { display:grid; place-items:center; width:38px; height:36px; flex:none; }
+.series-chat__wechat-rail button:hover { color:#f3f3f3; }
+.series-chat__wechat-rail button[aria-current] { color:#07c160; }
+.series-chat__wechat-rail button[aria-current] svg { fill:currentColor; }
+.series-chat__wechat-rail .series-chat__glyph { width:23px; height:23px; }
+.series-chat__wechat-rail .series-chat__settings { margin-top:auto; }
+.series-chat__people { display:flex; flex:0 0 clamp(190px,26cqw,245px); flex-direction:column; min-width:0; min-height:0; background:var(--chat-sidebar); border-right:1px solid var(--chat-edge); }
+.series-chat__search { display:flex; align-items:center; flex:none; gap:9px; height:59px; padding:0 12px; background:var(--chat-screen); }
+.series-chat__search label { display:flex; flex:1; min-width:0; align-items:center; gap:5px; padding:0 6px; height:26px; color:#838383; border-radius:4px; background:#e2e2e2; }
+.series-chat__search label:focus-within { background:white; box-shadow:inset 0 0 0 1px var(--chat-edge); }
+.series-chat__search .series-chat__glyph { width:15px; height:15px; }
+.series-chat__search input { flex:1; width:100%; padding:0; color:#252525; background:none; border:0; font-size:12px; outline:0 !important; }
+.series-chat__search button { display:grid; place-items:center; width:26px; height:26px; border-radius:4px; background:#e2e2e2; }
+.series-chat__search button:hover { background:#d6d6d6; }
+.series-chat__contact-list { flex:1; min-width:0; min-height:0; overflow:auto; overscroll-behavior:contain; }
+.series-chat__people .series-chat__contact { display:flex; position:relative; align-items:center; width:100%; gap:10px; padding:11px 12px; min-height:65px; text-align:left; }
+.series-chat__contact:hover { background:#0000000b; }
+.series-chat__contact.is-selected { background:var(--chat-active); }
+.series-chat__contact-copy { display:grid; flex:1; min-width:0; gap:3px; }
+.series-chat__contact-copy :is(strong,small) { display:block; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; font-size:14px; font-weight:400; }
+.is-wechat .series-chat__contact-copy strong { padding-right:35px; }
+.series-chat__contact-copy small { font-size:12px; color:var(--chat-muted); }
+.series-chat__contact-copy em { color:#c02b26; font-style:normal; }
+.series-chat__contact time { position:absolute; top:13px; right:10px; font-size:10px; color:#8c8c8c; }
+.series-chat__unread { position:absolute; top:5px; left:41px; height:17px; min-width:17px; line-height:17px; border-radius:9px; padding:0 4px; font-size:11px; color:#fff; background:#f44e4e; text-align:center; }
+.series-chat__profile-card { display:flex; flex:1; align-items:center; flex-direction:column; justify-content:center; padding:12px; }
+.series-chat__profile-card > div { width:min(100%,300px); padding-bottom:28px; border-bottom:1px solid var(--chat-edge); }
+.series-chat__profile-card .series-chat__avatar { float:left; width:64px; height:64px; margin-right:18px; }
+.series-chat__profile-card h2 { margin:0; font-size:20px; font-weight:500; }
+.series-chat__profile-card p { margin:4px 0; color:#777; }
+.series-chat__profile-card button { margin-top:25px; padding:7px 38px; color:white; background:var(--chat-green); border-radius:4px; }
+.series-chat__profile-card button:hover { filter:brightness(.94); }
+.series-chat__conversation,.series-chat__main,.series-chat__body { display:flex; flex:1; position:relative; min-width:0; min-height:0; flex-direction:column; }
+.series-chat__workspace { display:flex; flex:1; min-width:0; min-height:0; }
+.series-chat__header { display:flex; align-items:center; justify-content:space-between; gap:6px; min-height:59px; flex:none; padding:0 17px 0 23px; border-bottom:1px solid var(--chat-edge); }
+.series-chat__header-person { display:flex; align-items:center; gap:9px; min-width:0; }
+.series-chat__header-person > div { min-width:0; }
+.series-chat__header h2 { margin:0; font-size:17px; line-height:1.35; font-weight:400; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.series-chat__header p { margin:3px 0 0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:var(--chat-muted); font-size:12px; }
+.series-chat__tools { display:flex; align-items:center; gap:6px; flex:none; }
+.series-chat__tools button,.series-chat__format button { display:inline-flex; align-items:center; justify-content:center; gap:3px; min-width:28px; height:28px; padding:0 4px; font-size:13px; border-radius:4px; white-space:nowrap; }
+.series-chat__tools button:not(:disabled):hover,.series-chat__format button:not(:disabled):hover,.series-chat__format button[aria-pressed='true'],.series-chat__format button[aria-expanded='true'] { background:#0000000c; color:var(--chat-focus); }
+.series-chat__records-bar { display:flex; align-items:center; gap:7px; flex:none; min-height:37px; padding:5px 9px; border-bottom:1px solid var(--chat-edge); color:#626a70; background:var(--chat-panel); font-size:12px; }
+.series-chat__records-bar strong { font-weight:400; }
+.series-chat__records-bar input { width:60px; flex:1; padding:3px 6px; min-width:0; border:1px solid var(--chat-edge); background:#fff; }
+.series-chat__records-bar button { padding:3px; }
+.series-chat__records-bar .series-chat__glyph { width:14px; height:14px; }
+.series-chat__transcript { position:relative; flex:1; min-height:0; min-width:0; padding:13px 25px 4px; overflow:auto; overscroll-behavior:contain; user-select:text; }
+.series-chat :is(.series-chat__contact-list,.series-chat__transcript,.series-chat__input,.series-chat__popup) { scrollbar-width:thin; scrollbar-color:#a6a6a67f transparent; }
+.series-chat__day { width:fit-content; margin:4px auto 17px; padding:1px 7px; font-size:11px; color:white; background:#cfcfcf; border-radius:3px; }
+.series-chat__message { display:flex; gap:11px; align-items:flex-start; margin:0 0 18px; }
+.series-chat__message.is-mine { flex-direction:row-reverse; }
+.series-chat__message .series-chat__avatar { width:36px; height:36px; }
+.series-chat__message-main { display:flex; flex-direction:column; align-items:flex-start; min-width:0; max-width:min(74%,480px); }
+.series-chat__message-main > * { max-width:100%; }
+.series-chat__message.is-mine .series-chat__message-main { align-items:flex-end; }
+.series-chat__message-meta { display:flex; align-items:baseline; gap:8px; margin:0 0 3px; color:#888; font-size:12px; }
+.series-chat__message-meta strong { font-weight:400; }
+.series-chat__bubble { position:relative; max-width:100%; padding:8px 11px; border-radius:4px; line-height:21px; background:white; white-space:pre-wrap; overflow-wrap:anywhere; }
+.series-chat__bubble img { display:inline-block; vertical-align:middle; }
+.series-chat__bubble::before { position:absolute; top:14px; left:-4px; width:9px; height:9px; background:inherit; content:''; transform:rotate(45deg); }
+.is-mine .series-chat__bubble { color:#151515; background:var(--chat-mine); }
+.is-mine .series-chat__bubble::before { left:auto; right:-4px; }
+.series-chat__message .series-chat__photo { margin:4px 0; max-width:min(100%,166px); overflow:hidden; border-radius:5px; }
+.series-chat__message .series-chat__photo:disabled { opacity:1; }
+.series-chat__photo img { width:100%; max-height:135px; object-fit:contain; }
+.series-chat__empty { margin:16px auto; padding:6px; text-align:center; color:var(--chat-muted); font-size:12px; }
+.series-chat button.series-chat__latest { display:flex; align-items:center; gap:4px; position:absolute; bottom:8px; right:9px; padding:4px 10px; border-radius:12px; background:white; color:var(--chat-focus); border:1px solid var(--chat-edge); font-size:11px; }
+.series-chat__latest .series-chat__glyph { width:12px; height:12px; }
+.series-chat__composer { position:relative; display:flex; flex:none; flex-direction:column; min-width:0; border-top:1px solid var(--chat-edge); background:var(--chat-panel); }
+.series-chat__format { display:flex; align-items:center; gap:6px; padding:4px 13px; min-height:38px; color:var(--chat-format); flex:none; }
+.series-chat__format .series-chat__call { margin-left:auto; }
+.series-chat textarea.series-chat__input { display:block; width:100%; height:clamp(58px,14cqh,105px); min-height:0; padding:1px 19px 5px; border:none; border-radius:0; resize:none; color:#171717; background:transparent; line-height:1.5; outline:0; user-select:text; }
+.series-chat__input::placeholder { color:#969696; font-size:12px; }
+.series-chat__sendbar { display:flex; align-items:center; justify-content:flex-end; min-height:44px; flex:none; padding:3px 20px 10px; }
+.series-chat__notice { min-width:0; margin-right:auto; overflow:hidden; font-size:11px; color:#9e5811; white-space:nowrap; text-overflow:ellipsis; }
+.series-chat button.series-chat__send { width:92px; height:30px; font-size:14px; border-radius:4px; color:var(--chat-green); background:#e9e9e9; }
+.series-chat button.series-chat__send:not(:disabled):hover { background:#d8d8d8; }
+.series-chat button.series-chat__send:disabled { opacity:1; color:#9a9a9a; }
+.series-chat .series-chat__popup { position:absolute; bottom:calc(100% - 1px); left:10px; z-index:10; min-width:134px; max-width:calc(100% - 20px); max-height:min(245px,45cqh); overflow:auto; padding:4px; border:1px solid var(--chat-edge); border-radius:4px; background:#fff; color:#252525; font-size:13px; box-shadow:0 3px 11px #0002; }
+.series-chat .series-chat__popup button { display:block; width:100%; min-height:28px; padding:5px 10px; text-align:left; font-size:inherit; overflow-wrap:anywhere; }
+.series-chat .series-chat__popup button:hover:enabled { background:#e8ebed; }
+.series-chat .series-chat__popup button[aria-checked='true'] { color:var(--chat-focus); font-weight:600; }
+.series-chat .series-chat__phrases { width:max-content; max-width:min(93%,390px); }
+.series-chat .series-chat__context { width:140px; bottom:auto; max-height:100%; }
+.series-chat .series-chat__popup--more { top:3px; right:10px; left:auto; bottom:auto; }
+.series-chat .series-chat__faces { display:grid; grid-template-columns:repeat(3,34px); min-width:0; gap:1px; left:20px; }
+.series-chat .series-chat__faces button { padding:6px; }
+.series-chat .series-chat__send-keys { bottom:37px; left:auto; right:12px; }
+.series-chat .series-chat__font { display:flex; align-items:center; gap:8px; flex-wrap:wrap; min-width:0; padding:6px; }
+.series-chat__font label { display:flex; align-items:center; gap:3px; }
+.series-chat .series-chat__font button { width:auto; }
+
+/* WeChat 4 has a light navigation strip, a rounded conversation list and a
+   single, quiet background under the transcript and composer. */
+.series-chat--wechat4 { --chat-edge:#e4e4e4; --chat-screen:#f7f7f7; --chat-panel:#f7f7f7; --chat-sidebar:#fff; --chat-active:#e7e7e7; --chat-mine:#9eea6a; --chat-green:#07b953; font-size:14px; }
+.series-chat--wechat4 .series-chat__wechat-rail { flex-basis:61px; background:#ededed; color:#555; gap:10px; }
+.series-chat--wechat4 .series-chat__wechat-rail .series-chat__avatar { width:36px; height:36px; border-radius:7px; }
+.series-chat--wechat4 .series-chat__wechat-rail button { border-radius:7px; }
+.series-chat--wechat4 .series-chat__wechat-rail button:hover { background:#dfdfdf; color:#333; }
+.series-chat--wechat4 .series-chat__wechat-rail button[aria-current] { color:var(--chat-green); }
+.series-chat--wechat4 .series-chat__people { flex-basis:clamp(210px,27cqw,270px); }
+.series-chat--wechat4 .series-chat__search { height:62px; background:white; }
+.series-chat--wechat4 .series-chat__search :is(label,button) { background:#f0f0f0; height:30px; border-radius:6px; }
+.series-chat--wechat4 .series-chat__search button { width:30px; }
+.series-chat--wechat4 .series-chat__contact-list { padding:0 7px; }
+.series-chat--wechat4 .series-chat__contact { border-radius:8px; min-height:68px; padding:10px; gap:11px; }
+.series-chat--wechat4 .series-chat__contact .series-chat__avatar { width:42px; height:42px; border-radius:6px; }
+.series-chat--wechat4 .series-chat__contact-copy small { color:#888; }
+.series-chat--wechat4 .series-chat__header { min-height:62px; }
+.series-chat--wechat4 .series-chat__header h2 { font-weight:500; }
+.series-chat--wechat4 .series-chat__day { font-size:12px; color:#9b9b9b; background:none; }
+.series-chat--wechat4 .series-chat__message .series-chat__avatar { width:38px; height:38px; border-radius:6px; }
+.series-chat--wechat4 .series-chat__bubble { padding:9px 12px; border-radius:7px; }
+.series-chat--wechat4 .series-chat__composer { margin:0 15px; }
+.series-chat--wechat4 .series-chat__format { padding-inline:3px; gap:10px; }
+.series-chat--wechat4 .series-chat__input { padding-inline:9px; }
+.series-chat--wechat4 .series-chat__sendbar { padding-right:3px; }
+.series-chat--wechat4 button.series-chat__key-menu,.series-chat--wechat4 button.series-chat__send { width:66px; height:30px; background:var(--chat-green); color:white; border-radius:6px 0 0 6px; }
+.series-chat--wechat4 .series-chat__send:disabled { background:#ececec; }
+.series-chat--wechat4 button.series-chat__key-menu { display:grid; place-items:center; width:24px; border-radius:0 6px 6px 0; border-left:1px solid #ffffff5e; }
+.series-chat--wechat4 .series-chat__send:disabled + .series-chat__key-menu { background:#ececec; color:#888; border-color:#dedede; }
+.series-chat--wechat4 .series-chat__sendbar button:hover:enabled { background:#059d48; }
+.series-chat__key-menu .series-chat__glyph { width:12px; height:12px; }
+
+/* The early QQ conversation windows show both authors' names and exact time
+   on the left, including real inherited messages from the previous session. */
+.series-chat.is-qq { --chat-focus:#215b9d; --chat-muted:#52708d; --chat-ink:#18354a; --chat-edge:#adcadf; --chat-format:#1a486b; --chat-screen:#fff; --chat-sidebar:#eff7fc; --chat-active:#cbe4f7; font:12px/16px Tahoma,SimSun,'Microsoft YaHei',sans-serif; }
+.is-qq .series-chat__people { flex-basis:clamp(141px,24cqw,209px); }
+.is-qq .series-chat__profile { display:flex; gap:7px; height:66px; align-items:center; padding:0 10px; background:#c5e6fa; }
+.is-qq .series-chat__profile strong { font-size:14px; font-weight:500; }
+.is-qq .series-chat__search { height:35px; padding:4px 7px; background:none; }
+.is-qq .series-chat__search label { border-radius:2px; height:23px; border:1px solid #bdd3e1; background:#fff; }
+.is-qq .series-chat__contact { min-height:54px; gap:7px; padding:7px 9px; }
+.is-qq .series-chat__avatar { width:34px; height:34px; border:1px solid #8ebce0; border-radius:2px; }
+.is-qq .series-chat__contact-copy strong { font-size:13px; }
+.is-qq .series-chat__contact-copy small { font-size:11px; }
+.is-qq .series-chat__unread { left:auto; right:5px; top:8px; }
+.is-qq .series-chat__format { min-height:27px; padding:1px 3px; gap:1px; background:linear-gradient(#f8fcff,#e8f4fc); border-block:1px solid var(--chat-edge); }
+.is-qq .series-chat__format button { min-width:23px; height:23px; padding:1px 3px; font-size:12px; }
+.is-qq .series-chat__format .series-chat__records-toggle { margin-left:auto; font-size:11px; }
+.is-qq .series-chat__composer { border:0; }
+.is-qq textarea.series-chat__input { height:clamp(63px,16cqh,100px); padding:4px 6px; line-height:16px; }
+.series-chat__suggestions { display:flex; align-items:center; gap:0; flex:none; height:22px; padding:0 6px; overflow:hidden; font-size:11px; color:#57778f; background:#f5fbff; border-bottom:1px solid #b7cfde; }
+.series-chat__suggestions span { flex:none; }
+.series-chat__suggestions button { padding:0 6px; color:#174f90; font-size:12px; white-space:nowrap; text-overflow:ellipsis; overflow:hidden; }
+.series-chat__suggestions button + button { border-left:1px solid #b4cdde; }
+.series-chat__suggestions button:hover { text-decoration:underline; }
+.is-qq .series-chat__suggestions + textarea { height:clamp(41px,calc(16cqh - 22px),78px); }
+.is-qq .series-chat__sendbar { min-height:33px; padding:4px 7px 4px 8px; background:#e5f1fb; border-top:1px solid var(--chat-edge); }
+.is-qq .series-chat__sendbar button { display:grid; place-items:center; min-width:63px; width:auto; height:24px; font:12px/18px Tahoma,SimSun,sans-serif; color:#124877; border:1px solid #8dbddd; background:linear-gradient(#fff,#d8ebfa); border-radius:3px; }
+.is-qq .series-chat__sendbar button:enabled:hover { color:#004674; border-color:#529bc5; background:linear-gradient(#fefefe,#b7eaff); }
+.is-qq .series-chat__sendbar .series-chat__close { margin-right:7px; }
+.is-qq .series-chat__sendbar .series-chat__send { border-radius:3px 0 0 3px; }
+.is-qq .series-chat__sendbar .series-chat__key-menu { min-width:17px; border-left:0; border-radius:0 3px 3px 0; }
+.is-qq .series-chat__popup { border-radius:1px; font-size:12px; padding:2px; border-color:#7d9fb7; box-shadow:2px 2px 5px #0003; }
+.is-qq .series-chat__popup button { min-height:24px; padding:3px 7px; }
+.is-qq .series-chat__popup button:enabled:hover { color:white; background:#316ac5; }
+.is-classic .series-chat__transcript { padding:7px 8px 3px; scrollbar-gutter:stable; }
+.is-classic .series-chat__day { margin:5px 0; width:auto; padding:3px 0 0; color:#808080; background:transparent; border-top:1px solid #d9e3e9; border-radius:0; font-size:11px; line-height:15px; }
+.is-classic .series-chat__line:first-child .series-chat__day { border-top:0; margin-top:0; }
+.is-classic .series-chat__message { margin:0 0 5px; display:block; }
+.is-classic .series-chat__message-main { display:block; max-width:100%; }
+.is-classic .series-chat__message-meta { margin:0; color:#0000c0; font-size:12px; line-height:16px; }
+.is-classic .is-mine .series-chat__message-meta { color:#008040; }
+.is-classic .series-chat__message-meta time { font-size:11px; }
+.is-classic .series-chat__bubble { display:block; padding:0 0 0 12px; border:0; border-radius:0; background:none; color:#111; line-height:16px; }
+.is-classic .series-chat__bubble::before { content:none; }
+
+/* Only the window hosting QQ 2008 switches from the Luna caption to its own
+   title artwork. Caption buttons still belong to the shell's window manager. */
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) { border-radius:5px 5px 2px 2px; padding:0 3px 3px; background:#a9d5f4 url('/assets/themes/xp/qq2008/frame-bottom.png') bottom/100% 8px no-repeat; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08)::before { display:none; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) > .series-window-titlebar { flex-basis:24px; height:24px; min-height:24px; margin:0 -3px; padding:0 1px 0 3px; gap:2px; background:url('/assets/themes/xp/qq2008/frame-top.png') center/100% 100%; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .series-window-titlebar strong { font:12px/18px Tahoma,SimSun,sans-serif; color:#0b5b98; text-shadow:none; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .series-window-controls { gap:0; align-items:flex-start; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .series-window-controls button { width:30px; height:23px; background-size:100% 100%; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .window-control-min { background-image:url('/assets/themes/xp/qq2008/caption-minimize-normal.png') !important; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .window-control-max { background-image:url('/assets/themes/xp/qq2008/caption-maximize-normal.png') !important; }
+.series-shell[data-shell='xp'] .series-window-frame.is-maximized:has(.series-chat--qq08) .window-control-max { background-image:url('/assets/themes/xp/qq2008/caption-restore-normal.png') !important; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .window-control-close { background-image:url('/assets/themes/xp/qq2008/caption-close-normal.png') !important; }
+.series-shell[data-shell='xp'] .series-window-frame:has(.series-chat--qq08) .series-window-controls button:hover { filter:brightness(1.11); }
+.series-chat.is-qq.series-chat--qq08 { padding:0 3px; background:#a9d5f4; font-family:var(--xp-font,Tahoma,SimSun,sans-serif); }
+.series-chat--qq08 .series-chat__sendbar button { font-family:var(--xp-font,Tahoma,SimSun,sans-serif); }
+.series-chat--qq08 img[width='7'] { width:7px; height:7px; }
+.series-chat--qq08 :is(.series-chat__workspace,.series-chat__main,.series-chat__body,.series-chat__conversation) { min-height:0; }
+.series-chat button:disabled { text-shadow:none; }
+.series-chat__qq-ribbon { flex:none; min-width:0; }
+.series-chat__qq-tabs { display:flex; flex:none; height:21px; gap:1px; padding:1px 4px 0; background:url('/assets/themes/xp/qq2008/chat-tabbar.png') center/100% 100%; }
+.series-chat__qq-tabs button { width:43px; color:#154669; }
+.series-chat__qq-tabs button.is-current,.series-chat__qq-tabs button:hover:enabled { background:url('/assets/themes/xp/qq2008/chat-tab-selected.png') center/100% 100%; }
+.series-chat__qq-toolbar { display:flex; align-items:center; gap:1px; height:40px; padding:1px 3px; background:url('/assets/themes/xp/qq2008/chat-toolbar.png') center/100% 100%; }
+.series-chat__qq-toolbar button { display:inline-flex; align-items:center; gap:3px; height:34px; padding:1px 4px; color:#154669; white-space:nowrap; border:1px solid transparent; }
+.series-chat--qq08 :is(.series-chat__qq-toolbar,.series-chat__qq-tabs,.series-chat__format) button:disabled { opacity:1; }
+.series-chat__qq-toolbar button:hover:enabled,.series-chat--qq08 .series-chat__format button:hover:enabled { border-color:#87a4c5; background:#c7e9fb; }
+.series-chat--qq08 .series-chat__people { display:flex; flex-direction:row; align-items:stretch; margin:3px 0 0; height:27px; overflow:hidden; border:none; background:url('/assets/themes/xp/qq2008/chat-contactbar.png') center/100% 100%; }
+.series-chat--qq08 .series-chat__contact-list { display:flex; gap:1px; }
+.series-chat--qq08 .series-chat__contact { flex:none; width:auto; gap:4px; min-height:0; height:27px; padding:1px 8px 1px 4px; border-right:1px solid #96bed7; color:#25506f; }
+.series-chat--qq08 .series-chat__contact.is-selected { background:#ffffff64; }
+.series-chat--qq08 .series-chat__contact small { color:#647d8d; font-size:11px; }
+.series-chat--qq08 .series-chat__contact strong { font-size:12px; }
+.series-chat--qq08 .series-chat__avatar { width:19px; height:19px; border-radius:0; }
+.series-chat--qq08 .series-chat__unread { position:static; margin-left:2px; min-width:16px; height:16px; line-height:14px; padding:0 3px; color:#814f13; background:#ffe9a3; border:1px solid #b97d27; border-radius:1px; }
+.series-chat__date { margin-left:auto; align-self:center; padding:0 6px; color:#31678d; font-size:10px; }
+.series-chat--qq08 .series-chat__workspace { gap:4px; }
+.series-chat--qq08 .series-chat__body { border:1px solid #76abd3; background:white; }
+.series-chat--qq08 .series-chat__transcript { padding:4px; }
+.series-chat--qq08 .series-chat__format { min-height:25px; height:25px; border:0; padding:1px 0; gap:0; background:url('/assets/themes/xp/qq2008/chat-formatbar.png') center/100% 100%; }
+.series-chat--qq08 .series-chat__format button { min-width:22px; height:22px; padding:1px 2px; border:1px solid transparent; border-radius:0; }
+.series-chat--qq08 .series-chat__format button[aria-label='常用语'] { padding-inline:5px; font-size:11px; }
+.series-chat--qq08 .series-chat__suggestions { border:1px solid #76abd3; border-block:0; }
+.series-chat--qq08 textarea.series-chat__input { padding:3px 4px; border:1px solid #76abd3; }
+.series-chat--qq08 .series-chat__sendbar { width:100%; height:31px; min-height:31px; padding:4px 2px 1px; border:0; background:#a9d5f4; }
+.series-chat--qq08 .series-chat__sendbar button { height:23px; border:0; border-radius:0; color:#154669; background:url('/assets/themes/xp/qq2008/button-normal.png') center/100% 100%; }
+.series-chat--qq08 .series-chat__sendbar .series-chat__send { background-image:url('/assets/themes/xp/qq2008/button-default.png'); }
+.series-chat--qq08 .series-chat__sendbar button:disabled { opacity:.72; color:#7c9aab; }
+.series-chat--qq08 .series-chat__sendbar button:enabled:hover { background:url('/assets/themes/xp/qq2008/button-hover.png') center/100% 100%; }
+.series-chat--qq08 .series-chat__sendbar button:enabled:active { background-image:url('/assets/themes/xp/qq2008/button-pressed.png'); }
+.series-chat--qq08 .series-chat__popup--more { left:6px; right:auto; }
+.series-chat__qq-show { display:flex; flex:0 0 125px; flex-direction:column; gap:3px; min-height:0; overflow:hidden; }
+.series-chat__qq-show section { display:flex; flex:1; flex-direction:column; min-height:0; background:#dffaff; border:1px solid #8bbcd9; }
+.series-chat__qq-show header { display:flex; gap:4px; align-items:center; flex:0 0 21px; padding:1px 4px; background:url('/assets/themes/xp/qq2008/show-heading.png') center/100% 100%; color:#154669; font-size:11px; }
+.series-chat__qq-show section > img { flex:1; width:100%; height:100%; min-height:0; object-fit:contain; }
+.series-chat__qq-show ul { flex:1; margin:0; min-height:0; padding:3px; background:#f3fbff; list-style:none; overflow:auto; }
+.series-chat__qq-show li button { display:flex; width:100%; align-items:center; gap:5px; padding:4px 2px; font-size:12px; color:#174367; }
+.series-chat__qq-show li button:hover { background:#d3eaf8; }
+
+/* Aero-era QQ keeps its dense, named transcript, with an integrated session
+   shelf and an ice-blue glazed header instead of the old QQ Show column. */
+.series-chat--qq12 { background:linear-gradient(155deg,#d7f3ff 0,#f4fbff 28%,#bfdef1 57%,#e9f5fd 100%); }
+.series-chat--qq12 .series-chat__people { border:1px solid #afd0e5; background:#e9f5fdd9; }
+.series-chat--qq12 .series-chat__profile,.series-chat--qq12 .series-chat__header { min-height:69px; background:linear-gradient(114deg,transparent 0 44%,#ffffff60 45% 53%,transparent 54% 60%,#ffffff55 61% 65%,transparent 66%),linear-gradient(#d8f0fe,#b4daf4 65%,#c8e6fa); border-bottom:1px solid #a0c3db; }
+.series-chat--qq12 .series-chat__profile { padding-left:13px; }
+.series-chat--qq12 .series-chat__header { padding:5px 11px; }
+.series-chat--qq12 .series-chat__header-person .series-chat__avatar { width:44px; height:44px; border:2px solid white; box-shadow:0 0 2px #417194; border-radius:5px; }
+.series-chat--qq12 .series-chat__header h2 { font:500 15px/20px 'Microsoft YaHei',sans-serif; }
+.series-chat--qq12 .series-chat__tools button { border:1px solid transparent; }
+.series-chat--qq12 .series-chat__tools button:hover:enabled { background:#fff7; border-color:#86b5da; }
+.series-chat--qq12 .series-chat__body { background:#fff; }
+.series-chat--qq12 .series-chat__message { margin-bottom:8px; }
+.series-chat--qq12 .series-chat__message-meta { color:#184aaa; margin-bottom:2px; }
+.series-chat--qq12 .series-chat__bubble { padding-left:15px; font:13px/1.45 'Microsoft YaHei',sans-serif; }
+.series-chat--qq12 .series-chat__contact.is-selected { box-shadow:inset 0 0 0 1px #96c8ee,inset 0 0 0 2px #fffa; background:linear-gradient(#ebf8ff,#c4e3fa); }
+.series-chat--qq12 .series-chat__sendbar .series-chat__send { background:linear-gradient(#6abbef,#2486d2); color:white; border-color:#2476b4; }
+.series-chat--qq12 .series-chat__sendbar .series-chat__send:disabled { opacity:.6; }
+
+/* QQ 2014 uses a flat cyan profile strip and portrait bubbles. */
+.series-chat--qq14 { --chat-sidebar:#f7f9fb; --chat-active:#d4ecfa; --chat-edge:#d8e0e4; --chat-muted:#818b94; --chat-mine:#c5eaff; --chat-focus:#028cd0; font:13px/1.5 'Microsoft YaHei',sans-serif; }
+.series-chat--qq14 .series-chat__profile,.series-chat--qq14 .series-chat__header { min-height:71px; color:white; background:linear-gradient(175deg,#36b6ed,#1598dc); border:none; }
+.series-chat--qq14 .series-chat__profile { border-right:1px solid #ffffff40; }
+.series-chat--qq14 .series-chat__header { padding-left:18px; }
+.series-chat--qq14 .series-chat__header .series-chat__avatar { display:none; }
+.series-chat--qq14 .series-chat__header p { color:#eefaff; }
+.series-chat--qq14 .series-chat__contact { min-height:59px; }
+.series-chat--qq14 .series-chat__contact.is-selected { box-shadow:inset 3px 0 #00a5ed; }
+.series-chat--qq14 .series-chat__avatar { width:38px; height:38px; border-radius:50%; border:none; }
+.series-chat--qq14 .series-chat__day { background:none; color:#8897a2; }
+.series-chat--qq14 .series-chat__bubble { background:#eef0f4; padding:6px 11px; border-radius:6px; }
+.series-chat--qq14 .is-mine .series-chat__bubble { background:var(--chat-mine); }
+.series-chat--qq14 .series-chat__format { min-height:32px; background:#fff; border-bottom:0; }
+.series-chat--qq14 .series-chat__sendbar { background:#fff; border:0; }
+.series-chat--qq14 .series-chat__sendbar button { background:#189ee4; color:white; border:0; }
+.series-chat--qq14 .series-chat__sendbar .series-chat__key-menu { border-left:1px solid #ffffff9c; }
+
+@container chat (max-width:690px) {
+  .is-wechat .series-chat__people { flex-basis:160px; }
+  .is-wechat .series-chat__wechat-rail { flex-basis:45px; padding-inline:2px; }
+  .is-wechat .series-chat__contact { gap:7px; padding:8px; }
+  .is-wechat .series-chat__unread { left:35px; }
+  .is-wechat .series-chat__contact time { display:none; }
+  .is-wechat .series-chat__contact strong { padding-right:0; }
+  .is-wechat .series-chat__transcript { padding-inline:13px; }
+  .series-chat__tools { gap:2px; }
+}
+@container chat (max-width:550px) {
+  .series-chat:not(.series-chat--qq08) .series-chat__people { flex-basis:53px; }
+  .series-chat:not(.series-chat--qq08) .series-chat__contact { min-height:50px; padding:5px; justify-content:center; }
+  .series-chat:not(.series-chat--qq08) .series-chat__contact-list { padding:1px; }
+  .series-chat:not(.series-chat--qq08) .series-chat__contact-copy, .series-chat__search, .series-chat__profile { display:none; }
+  .series-chat:not(.series-chat--qq08) .series-chat__contact .series-chat__avatar { width:32px; height:32px; }
+  .series-chat__header { padding-inline:8px; }
+  .series-chat__qq-show,.series-chat__date { display:none; }
+  .series-chat__qq-toolbar button:disabled { display:none; }
+  .series-chat__format { flex-wrap:wrap; }
+  .series-chat--qq08 .series-chat__format { height:auto; }
+  .series-chat__message { gap:6px; }
+  .series-chat__message .series-chat__avatar { width:28px; height:28px; }
+  .series-chat--qq12 .series-chat__header-person .series-chat__avatar { width:28px; height:28px; }
+  .series-chat__tools button:disabled { display:none; }
+  .is-wechat .series-chat__format { gap:2px; padding-inline:2px; }
+  .is-wechat .series-chat__composer { margin-inline:0; }
+  .is-wechat .series-chat__records-bar strong { display:none; }
+}
+@container chat (max-width:400px) {
+  .is-wechat .series-chat__wechat-rail { display:none; }
+  .series-chat__tools { max-width:60%; gap:0; flex-wrap:wrap; }
+  .is-qq .series-chat__format button:disabled { display:none; }
+  .series-chat__records-bar { gap:3px; }
+}
+@container chat (max-height:360px) {
+  .series-chat .series-chat__header { height:39px; min-height:39px; }
+  .series-chat .series-chat__header-person .series-chat__avatar { height:30px; width:30px; }
+  .series-chat__header-person p,.series-chat__qq-tabs,.series-chat__qq-toolbar,.series-chat__suggestions { display:none; }
+  .series-chat .series-chat__composer textarea.series-chat__input { height:35px; }
+  .series-chat__wechat-rail { gap:1px; overflow:auto; }
+  .series-chat__format { min-height:27px; padding-block:0; }
+  .series-chat__sendbar { min-height:32px; padding-block:1px; }
+  .series-chat__body { min-height:0; }
+}

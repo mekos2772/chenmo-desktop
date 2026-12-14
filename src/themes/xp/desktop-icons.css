@@ -1,0 +1,14 @@
+.desktop-icons .desktop-icon { touch-action: none; user-select: none; }
+.desktop-icons .desktop-icon > .desktop-icon-label { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.desktop-icons .desktop-icon.selected > .desktop-icon-label { -webkit-line-clamp: unset; overflow: visible; }
+.desktop-icons .desktop-icon.selected, .desktop-icons .desktop-icon:focus-within { z-index: 2; }
+.desktop-icons .desktop-icon.dragging { z-index: 3; opacity: .7; cursor: var(--xp-cursor-move, move); }
+.desktop-icons .desktop-icon.renaming > .desktop-icon-label { visibility: hidden; }
+.desktop-icons input.desktop-icon-rename { position: absolute; z-index: 4; width: 78px; height: 20px; padding: 1px 2px; border: 1px solid #000; border-radius: 0; background: #fff; color: #000; font: 12px/16px var(--xp-font); text-align: center; text-shadow: none; pointer-events: auto; user-select: text; outline: none; }
+.desktop-icon-rename::selection { color: #fff; background: #316ac5; }
+.desktop-context-menu .context-default, .taskbar-context-menu .context-default { font-weight: bold; }
+.context-menu > button:disabled { color: #aca899; text-shadow: 1px 1px #fff; }
+.desktop-context-menu .submenu-arrow { margin-left: auto; padding-left: 16px; font: 9px var(--xp-font); }
+.desktop-context-menu .desktop-submenu { left: calc(100% - 3px); min-width: 170px; }
+.desktop-context-menu .desktop-submenu.opens-left { left: auto; right: calc(100% - 3px); }
+.desktop-glyph .shortcut-overlay { position: absolute; inset: 0; pointer-events: none; image-rendering: pixelated; }

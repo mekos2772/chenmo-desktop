@@ -1,0 +1,115 @@
+/* Windows XP control panel and display property pages. Imported by XpControlPanel. */
+.xp-control-panel { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; background: #fff; color: #000; font: 12px/16px var(--xp-font); }
+.xp-panel-view-menu { left: 74px; }
+.xp-panel-toolbar { display: flex; flex: 0 0 39px; align-items: center; padding: 2px 6px; gap: 6px; background: #ece9d8; border-bottom: 1px solid #aca899; }
+.xp-panel-toolbar > button { display: flex; align-items: center; gap: 5px; height: 33px; padding: 3px 5px; border: 1px solid transparent; background: transparent; }
+.xp-panel-toolbar > button:hover:not(:disabled) { border-color: #cecec3; border-radius: 3px; background: #f7f5ee; }
+.xp-panel-toolbar > button:disabled .xp-icon { filter: grayscale(1); opacity: .45; }
+.xp-panel-tool-divider { align-self: stretch; width: 1px; margin: 3px 2px; background: #c5c2b6; box-shadow: 1px 0 #fff; }
+.xp-panel-address { display: flex; flex: 0 0 25px; align-items: center; gap: 8px; padding: 2px 5px; background: #ece9d8; border-bottom: 1px solid #aca899; }
+.xp-panel-address > div { display: flex; flex: 1; min-width: 0; height: 20px; align-items: center; gap: 4px; padding: 1px 4px; border: 1px solid #7f9db9; background: #fff; white-space: nowrap; overflow: hidden; }
+.xp-panel-body { display: flex; flex: 1; min-width: 0; min-height: 0; }
+/* NORMALBLUE_INI ExplorerBar: vertical gradient ratios 0..255; native head/body sizing margins. */
+.xp-panel-sidebar { flex: 0 0 180px; min-width: 0; padding: 12px; overflow: auto; background: linear-gradient(to bottom, rgb(140, 170, 230), rgb(100, 135, 220)); }
+.xp-panel-sidebar section { margin: 0 0 14px; }
+.xp-panel-sidebar h3 { min-height: 30px; margin: 0; padding: 7px 8px; color: #215dc6; font-size: 12px; line-height: 16px; border: 0 solid transparent; border-image: url('/assets/themes/xp/shell-original/task-head.png') 3 106 1 3 fill / 3px 106px 1px 3px stretch; }
+.xp-panel-sidebar section > div { padding: 7px 8px; border: 0 solid transparent; border-image: url('/assets/themes/xp/shell-original/task-body.png') 3 fill / 3px stretch; }
+.xp-panel-sidebar button { width: 100%; border: 0; display: flex; align-items: center; gap: 5px; padding: 3px 0; color: #215dc6; background: transparent; text-align: left; line-height: 16px; }
+.xp-panel-sidebar button:hover { text-decoration: underline; color: #428eff; }
+.xp-panel-detail strong { font-weight: bold; }
+.xp-panel-detail p { margin: 5px 0; line-height: 17px; }
+.xp-panel-categories { flex: 1; min-width: 0; padding: 20px 20px 16px; overflow: auto; background: #fff; color: #215dc6; }
+.xp-panel-categories h2 { font-size: 20px; line-height: 24px; font-weight: normal; margin: 0 0 18px; }
+.xp-panel-categories h3 { font-size: 14px; font-weight: normal; line-height: 20px; margin: 12px 0 8px; }
+.xp-panel-category-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px 9px; }
+.xp-panel-category-grid > button { display: flex; min-width: 0; min-height: 73px; align-items: center; gap: 10px; padding: 4px; border: 1px solid transparent; background: transparent; text-align: left; color: #215dc6; line-height: 18px; }
+.xp-panel-category-grid > button:hover { color: #428eff; text-decoration: underline; }
+.xp-panel-category-grid > button .xp-icon { flex: 0 0 48px; }
+.xp-panel-task { display: flex; align-items: center; gap: 7px; padding: 4px 2px; border: 0; background: transparent; color: #215dc6; text-align: left; }
+.xp-panel-task > span { font: bold 19px/15px var(--xp-font); color: #58a544; }
+.xp-panel-task:hover, .xp-panel-category-item:hover { text-decoration: underline; color: #428eff; }
+.xp-panel-categories .xp-panel-pick-item { margin-top: 27px; }
+.xp-panel-category-item { display: flex; align-items: center; gap: 10px; border: 0; padding: 6px 2px; background: transparent; color: #215dc6; }
+.xp-panel-classic { display: grid; flex: 1; min-width: 0; min-height: 0; grid-template-columns: repeat(auto-fill,minmax(92px,1fr)); grid-auto-rows: 85px; align-content: start; gap: 7px 3px; padding: 15px 12px; overflow: auto; }
+.xp-panel-classic > button { display: flex; align-items: center; flex-direction: column; gap: 6px; align-self: start; min-height: 78px; padding: 5px 4px; border: 0; background: transparent; line-height: 16px; text-align: center; }
+.xp-panel-classic > button > span { padding: 1px 3px; }
+.xp-panel-classic > button.selected > span { color: #fff; background: #316ac5; }
+.xp-panel-classic > button.selected .xp-icon { filter: brightness(.75) sepia(.08) hue-rotate(180deg); }
+.xp-panel-status { display: flex; flex: 0 0 22px; align-items: center; justify-content: space-between; padding: 1px 6px; border-top: 1px solid #c4c2b8; background: #ece9d8; }
+.xp-panel-status > span:last-child { display: flex; align-items: center; gap: 5px; min-width: 95px; padding-left: 7px; border-left: 1px solid #aca899; }
+
+.xp-display-properties { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; padding: 8px 7px 7px; background: #ece9d8; font: 12px/16px var(--xp-font); }
+.xp-display-tabs { flex: 0 0 25px; display: flex; align-items: flex-end; padding-left: 2px; position: relative; z-index: 1; }
+.xp-display-tab-wrap { display: contents; }
+.xp-display-tabs button { position: relative; height: 23px; min-width: 44px; padding: 2px 8px; margin-right: -1px; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/tab-item-normal.png') 6 fill / 6px stretch; background: none; white-space: nowrap; }
+.xp-display-tabs button:hover:not(:disabled) { border-image-source: url('/assets/themes/xp/luna-original/tab-item-hover.png'); }
+.xp-display-tabs button[aria-selected="true"] { height: 26px; margin-bottom: -1px; padding-top: 0; border-image-source: url('/assets/themes/xp/luna-original/tab-item-selected.png'); z-index: 1; }
+.xp-display-tabs button:disabled { color: #88867c; border-image-source: url('/assets/themes/xp/luna-original/tab-item-disabled.png'); }
+.xp-display-tab-panel { display: flex; flex: 1; flex-direction: column; min-height: 0; padding: 12px 13px; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/tab-pane.png') 2 4 4 2 fill / 2px 4px 4px 2px stretch; background: #f7f6f1; overflow: auto; }
+.xp-display-monitor { position: relative; flex: 0 0 163px; width: 185px; height: 163px; margin: 0 auto 10px; }
+.xp-display-monitor-frame { position: absolute; inset: 0; width: 185px; height: 163px; z-index: 2; pointer-events: none; }
+.xp-display-screen { position: absolute; left: 16px; top: 17px; width: 152px; height: 112px; overflow: hidden; background-color: #004e98; background-size: 100% 100%; }
+.xp-display-screen.preview-bliss { background-image: url('/assets/themes/xp/wallpapers/bliss.jpg'); }
+.xp-display-screen.preview-teal { background-color: #008080; }
+.xp-preview-icons { position: absolute; left: 4px; top: 3px; display: flex; flex-direction: column; gap: 7px; }
+.xp-preview-taskbar { position: absolute; left: 0; right: 0; bottom: 0; height: 8px; }
+.xp-preview-taskbar > img { display: block; width: 152px; height: 8px; }
+.xp-background-choices { display: flex; flex: 0 0 auto; gap: 16px; margin-top: 14px; }
+.xp-background-list { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 5px; }
+.xp-background-list > select { width: 100%; height: 105px; padding: 2px; border: 1px solid #7f9db9; background: #fff; }
+.xp-background-list option { padding: 2px 3px; min-height: 18px; }
+.xp-background-options { display: flex; flex: 0 0 102px; flex-direction: column; gap: 4px; }
+.xp-background-options > .xp-button { width: 102px; margin: 0 0 4px; }
+.xp-background-options > select { width: 100%; }
+.xp-display-color { display: flex; height: 21px; align-items: center; gap: 5px; padding: 2px; border: 1px solid #aca899; background: #ece9d8; }
+.xp-display-color span { flex: 1; height: 12px; border: 1px solid #808080; background: #004e98; }
+.xp-display-color.color-teal span { background: #008080; }
+.xp-desktop-icon-option { flex: 0 0 auto; margin: 10px 0 0; padding: 5px 9px 7px; }
+.xp-desktop-icon-option label { display: flex; align-items: center; min-height: 18px; }
+.xp-display-actions { display: flex; flex: 0 0 auto; justify-content: flex-end; gap: 7px; padding-top: 9px; }
+.xp-display-actions .xp-button { min-width: 73px; }
+.xp-appearance-preview { position: relative; flex: 0 0 155px; border: 1px solid #808080; margin-bottom: 13px; padding: 12px; background: #4d75a9; overflow: hidden; }
+.xp-appearance-inactive header, .xp-appearance-active header { font: bold 13px/20px var(--xp-caption-font); }
+.xp-appearance-inactive { position: absolute; left: 12px; top: 14px; width: 230px; height: 92px; padding: 0 5px 5px; background: url('/assets/themes/xp/luna-original/frame-left-inactive.png') left 29px / 5px calc(100% - 29px) no-repeat, url('/assets/themes/xp/luna-original/frame-right-inactive.png') right 29px / 5px calc(100% - 29px) no-repeat, url('/assets/themes/xp/luna-original/frame-bottom-inactive.png') left bottom / 100% 5px no-repeat; }
+.xp-appearance-inactive header { height: 29px; margin: 0 -5px; padding: 7px 8px 0; color: #dce3f6; border: 0 solid transparent; border-image-source: url('/assets/themes/xp/luna-original/frame-caption-inactive.png'); border-image-slice: 9 35 17 28 fill; border-image-width: 9px 35px 17px 28px; }
+.xp-appearance-inactive > div { height: 60px; background: #ece9d8; }
+.xp-appearance-active { position: absolute; left: 33px; top: 41px; width: 255px; height: 87px; padding: 0 5px 5px; background: url('/assets/themes/xp/luna-original/frame-left-active.png') left 29px / 5px calc(100% - 29px) no-repeat, url('/assets/themes/xp/luna-original/frame-right-active.png') right 29px / 5px calc(100% - 29px) no-repeat, url('/assets/themes/xp/luna-original/frame-bottom-active.png') left bottom / 100% 5px no-repeat; }
+.xp-appearance-active header { display: flex; justify-content: space-between; align-items: center; height: 29px; margin: 0 -5px; padding: 0 5px 0 8px; color: #fff; border: 0 solid transparent; border-image-source: url('/assets/themes/xp/luna-original/frame-caption-active.png'); border-image-slice: 9 35 17 28 fill; border-image-width: 9px 35px 17px 28px; }
+.xp-appearance-active header span { display: block; flex: none; width: 21px; height: 21px; background: url('/assets/themes/xp/luna-original/caption-close-active.png') no-repeat; }
+.xp-appearance-active > div { height: 52px; padding: 7px; background: #ece9d8; }
+.xp-appearance-active .xp-button { float: right; }
+.xp-appearance-selected { position: absolute; bottom: 8px; left: 18px; padding: 1px 3px; background: #316ac5; color: #fff; }
+.xp-display-setting-label { display: flex; flex-direction: column; gap: 4px; margin-bottom: 9px; }
+.xp-display-setting-label > select { width: 235px; max-width: 100%; }
+.xp-display-secondary-buttons { display: flex; justify-content: flex-end; gap: 8px; margin-top: 3px; }
+.xp-display-secondary-buttons .xp-button { min-width: 90px; }
+.xp-display-unavailable { margin: 10px 0 0; line-height: 16px; color: #716f64; }
+.xp-preview-resolution { position: absolute; left: 0; right: 0; top: 34px; color: #fff; text-align: center; font: bold 42px/48px var(--xp-font); text-shadow: 1px 1px #000; }
+.xp-display-adapter { margin: 13px 0 10px; line-height: 18px; }
+.xp-display-hardware-settings { display: flex; gap: 10px; }
+.xp-display-hardware-settings fieldset { flex: 1; min-width: 0; margin: 0; padding: 8px 9px; }
+.xp-display-hardware-settings input[type="range"] { width: 100%; }
+.xp-display-hardware-settings fieldset:first-child > div { display: flex; justify-content: space-between; }
+.xp-display-hardware-settings fieldset p { margin: 5px 0 0; white-space: nowrap; text-align: center; }
+.xp-display-hardware-settings select { width: 100%; padding-left: 2px; }
+.xp-display-color-spectrum { height: 16px; margin-top: 10px; background: url('/assets/themes/xp/system-original/display-colors-32bit.png') center / 100% 100% no-repeat; }
+
+/* The files below are unchanged XP CUR bitmaps, with their checked native hotspots. */
+.xp-stage {
+  --xp-cursor-default: url('/assets/themes/xp/cursors/3dwarro.cur') 0 0, default;
+  --xp-cursor-text: url('/assets/themes/xp/cursors/beam_r.cur') 15 16, text;
+  --xp-cursor-move: url('/assets/themes/xp/cursors/move_r.cur') 15 16, move;
+  --xp-cursor-nwse: url('/assets/themes/xp/cursors/size2_r.cur') 16 16, nwse-resize;
+  --xp-cursor-nesw: url('/assets/themes/xp/cursors/size1_r.cur') 16 16, nesw-resize;
+  --xp-cursor-ew: url('/assets/themes/xp/cursors/size3_r.cur') 16 16, ew-resize;
+  --xp-cursor-ns: url('/assets/themes/xp/cursors/size4_r.cur') 15 16, ns-resize;
+}
+.xp-stage, .xp-stage * { cursor: var(--xp-cursor-default); }
+.xp-stage input:not([type="button"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="submit"]):not([type="reset"]):not([type="color"]), .xp-stage textarea, .xp-stage [contenteditable="true"], .xp-stage .xp-cursor-text { cursor: url('/assets/themes/xp/cursors/beam_r.cur') 15 16, text; }
+.xp-stage .window-titlebar:active, .xp-stage .window-titlebar:active > :not(.window-controls), .xp-stage .xp-cursor-move, .xp-stage [data-cursor="move"] { cursor: url('/assets/themes/xp/cursors/move_r.cur') 15 16, move; }
+.xp-stage .window-resize-grip, .xp-stage .resize-nw, .xp-stage .resize-se, .xp-stage .xp-cursor-nwse, .xp-stage [data-cursor="nwse-resize"] { cursor: url('/assets/themes/xp/cursors/size2_r.cur') 16 16, nwse-resize; }
+.xp-stage .resize-ne, .xp-stage .resize-sw, .xp-stage .xp-cursor-nesw, .xp-stage [data-cursor="nesw-resize"] { cursor: url('/assets/themes/xp/cursors/size1_r.cur') 16 16, nesw-resize; }
+.xp-stage .resize-e, .xp-stage .resize-w, .xp-stage .xp-cursor-ew, .xp-stage [data-cursor="ew-resize"] { cursor: url('/assets/themes/xp/cursors/size3_r.cur') 16 16, ew-resize; }
+.xp-stage .resize-n, .xp-stage .resize-s, .xp-stage .xp-cursor-ns, .xp-stage [data-cursor="ns-resize"] { cursor: url('/assets/themes/xp/cursors/size4_r.cur') 15 16, ns-resize; }
+.xp-stage .xp-cursor-help, .xp-stage [data-cursor="help"] { cursor: url('/assets/themes/xp/cursors/help_r.cur') 5 7, help; }
+.xp-stage .xp-cursor-wait, .xp-stage .xp-cursor-wait *, .xp-stage [aria-busy="true"], .xp-stage [aria-busy="true"] *, .xp-stage .vfs-loading, .xp-stage .vfs-loading * { cursor: url('/assets/themes/xp/cursors/wait_r.cur') 0 0, wait; }

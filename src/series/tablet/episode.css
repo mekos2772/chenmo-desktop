@@ -1,0 +1,43 @@
+.series-root[data-chapter="5"] {font-family:'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif}
+.tv-archive,.tv-recycle,.tv-picture,.tv-package-note {height:100%;color:#1b1b1b;box-sizing:border-box;overflow:auto;background:white;font-size:14px;line-height:1.6}
+.tv-archive {display:flex;flex-direction:column;min-width:480px;font-size:13px}
+.tv-path {display:flex;align-items:center;gap:10px;border:1px solid #c8c8c8;margin:8px 12px;padding:4px 8px}
+.tv-archive>header,.tv-archive>button {flex:none;display:grid;grid-template-columns:52% 21% 27%;background:#fff;border:1px solid transparent;align-items:center;text-align:left;padding:2px 8px;margin:0 9px;color:#262626}
+.tv-archive>header {color:#53708d;border-block-color:#eee;margin-bottom:3px}
+.tv-archive>header span {border-right:1px solid #ddd}
+.tv-archive>button:hover {background:#e5f3ff;border-color:#cfe9fa}
+.tv-archive>button[aria-pressed=true] {background:#cce8ff;border-color:#99d1ff}
+.tv-archive>button>span,.tv-archive>header span {display:flex;align-items:center;gap:7px;padding-left:7px}
+.tv-archive-view,.tv-picture {display:grid;place-items:center;grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr);background:#e5e9ed;padding:12px}
+.tv-archive-view {flex:1;min-height:335px;margin:10px 12px 0;border:1px solid #c8d0d9;color:#637789}
+.tv-archive-view .tablet-receipt,.tv-picture .tablet-receipt {height:100%;width:auto;aspect-ratio:1.6;max-width:100%;box-shadow:0 1px 7px #0004}
+.tv-archive-view .tablet-receipt section,.tv-picture .tablet-receipt section {font-size:13px;line-height:1.45;min-width:222px}
+.tv-archive-view .tablet-receipt section p,.tv-picture .tablet-receipt section p {margin:9px 0}
+.tv-extract,.tv-disposal {display:flex;align-items:center;justify-content:flex-end;gap:9px}
+.tv-extract {padding:11px 12px;color:#414f60}
+.tv-extract>span,.tv-disposal>span {margin-right:auto}
+.tv-extract small {margin-left:18px;color:#405e75}
+.tv-extract button,.tv-recycle button {padding:5px 17px;background:#e5e5e5;border:1px solid #adadad;color:#111}
+.tv-extract button:hover:not(:disabled),.tv-recycle button:hover:not(:disabled) {background:#e5f1fb;border-color:#0078d7}
+.tv-extract button:disabled,.tv-recycle button:disabled {color:#929292;background:#f3f3f3;border-color:#ccc}
+.tv-recycle {padding:20px 28px;background:#fbfbfb}
+.tv-recycle h2 {margin:0 0 15px;font-size:23px;font-weight:400;color:#14528b}
+.tv-recycle p {margin:10px 0;line-height:1.7}
+.tv-recycle label {display:block;margin:22px 0 8px}
+.tv-recycle textarea {box-sizing:border-box;display:block;padding:8px;width:100%;height:99px;background:white;border:1px solid #999;resize:none;margin-top:5px;line-height:1.6}
+.tv-recycle textarea:focus {outline:1px solid #2980c3}
+.tv-recycle label span,.tv-disposal span {color:#67717a;font-size:12px}
+.tv-recycle .tv-caution {border-top:1px solid #ddd;padding-top:16px;margin:17px 0;color:#35516a}
+.tv-disconnected {padding:24px}
+.tv-package-note {display:grid;place-items:center;background:radial-gradient(ellipse at 65% 45%,#8d7b67,#4a392e)}
+.tv-package-note article {box-sizing:border-box;width:min(80%,492px);padding:30px 41px 22px;color:#292a33;transform:rotate(-2deg);box-shadow:-3px 7px 13px #150e0980,0 -1px 0 #fff;background:linear-gradient(178deg,transparent 47%,#67492520 49.8%,#fff9 50%,transparent 51.2%),repeating-linear-gradient(#e4ceab00 0 31px,#98b3ba70 31px 32px),linear-gradient(120deg,#fff7df,#ebdfb8);font:20px/32px KaiTi,STKaiti,'Kaiti SC','Songti SC',serif}
+.tv-package-note p {margin:0;text-indent:2em}
+.tv-package-note small {display:block;text-align:right;margin-right:18px;font-size:21px;transform:rotate(-2deg)}
+.t81-login .t81-pass-hint {display:block;background:transparent;padding:6px 0;color:#eefaff;border-bottom:1px dotted currentColor}
+.t81-paper {position:absolute;inset:0;z-index:30;background:#0009;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;pointer-events:auto}
+.t81-paper .tv-package-note {width:min(760px,92%);height:min(500px,80%);background:transparent}
+.t81-paper>button {padding:10px 25px;border:2px solid white;background:#143b50;color:#fff}
+.t81-screen .t81-retry {inset:auto auto 36px 50%;transform:translateX(-50%);font-size:14px;white-space:nowrap;color:#fff;border:2px solid #fff;background:#111a;padding:8px 18px;cursor:pointer;animation:tv-retry-in 2s ease both}
+.t81-screen .t81-retry:hover {background:#315773}
+@keyframes tv-retry-in {0%,70%{opacity:0}100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.t81-screen .t81-retry{animation:none}}

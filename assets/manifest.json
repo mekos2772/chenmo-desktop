@@ -1,0 +1,1009 @@
+{
+  "schemaVersion": 1,
+  "pathBase": "public/assets/",
+  "assets": [
+    { "id":"ch01.photo.netcafe", "kind":"image", "runtimePath":"chapters/ch01/keepsakes/old-net-cafe-window.jpg", "status":"ready", "source":"scripts/keepsakes/generate_net_cafe.py · 陈默画的靠窗机位", "licenseStatus":"project-original", "sha256":"f8b83d680536a44ddd6be6ba3b53fa34d4231e131ab3f72eaef6de1ec3316311" },
+    { "id":"ch01.camera.chenmo.delayed", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo19/delayed.jpg", "status":"ready", "source":"scripts/webcam/chenmo/r19.py · 低头", "licenseStatus":"project-original-pending-review", "sha256":"a93762bd5c567ceb4ae2d8dfdbfe00d6eb84ce661c7723241ec4ae3cc47ccb72" },
+    { "id":"ch01.camera.chenmo.lean", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo19/lean.jpg", "status":"ready", "source":"scripts/webcam/chenmo/r19.py · 俯身", "licenseStatus":"project-original-pending-review", "sha256":"db43ebe6687f2c113106ba794e0911041c62859d40bec26f1e609f003f438216" },
+    { "id":"ch01.camera.chenmo.close", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo19/still.jpg", "status":"ready", "source":"scripts/webcam/chenmo/r19.py · 俯身末帧", "licenseStatus":"project-original-pending-review", "sha256":"197e7983977bce6fc21bec45622880d6ceb4b8e709d2343f0147afbf521734a0" },
+    { "id":"ch01.camera.akai19.connect", "kind":"image", "runtimePath":"chapters/ch01/camera/akai19/connect.jpg", "status":"ready", "source":"scripts/webcam/akai/r19.py · 接通", "licenseStatus":"project-original-pending-review", "sha256":"5300d76f11e9007c9400148fb74dc1ccf7d8e9d56f8aa005a9f560a622afe10b" },
+    { "id":"ch01.camera.akai19.idle", "kind":"image", "runtimePath":"chapters/ch01/camera/akai19/idle.jpg", "status":"ready", "source":"scripts/webcam/akai/r19.py · 待机", "licenseStatus":"project-original-pending-review", "sha256":"4fb33763d3fc79e30aca451cb55e7a566afa4ba318418a0d3444a5669902aded" },
+    { "id":"ch01.camera.akai19.leave", "kind":"image", "runtimePath":"chapters/ch01/camera/akai19/leave.jpg", "status":"ready", "source":"scripts/webcam/akai/r19.py · 离开", "licenseStatus":"project-original-pending-review", "sha256":"8ec08121f68d3b2ca8f18d056a80e58a67500d4b6416e40f23c102c2e5664c97" },
+    { "id":"ch01.camera.akai19.return", "kind":"image", "runtimePath":"chapters/ch01/camera/akai19/return.jpg", "status":"ready", "source":"scripts/webcam/akai/r19.py · 回座", "licenseStatus":"project-original-pending-review", "sha256":"1e8921e2e81108a4ba9d336e08f1d4714d2b813ed015ccede160e0397060def8" },
+    { "id":"ch01.echo.seat", "kind":"audio", "runtimePath":"chapters/ch01/sound19/chair_sleeve_rustle.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py · 摩擦", "licenseStatus":"project-original", "sha256":"5ec1ca6b475a3f38bc2e7b3029e7fe9d2d3856acbcb523b7415f4dbf4e7193a1" },
+    { "id":"ch01.echo.tap0", "kind":"audio", "runtimePath":"chapters/ch01/sound19/keycap_01.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py", "licenseStatus":"project-original", "sha256":"1efb446c738304543a6a5b5cdd3ab778e77d6b74d4dc46693b9b8a2c2aa679ac" },
+    { "id":"ch01.echo.tap1", "kind":"audio", "runtimePath":"chapters/ch01/sound19/keycap_02.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py", "licenseStatus":"project-original", "sha256":"3da07634ceb0ab7492aca0be0c71856e891a36ec1385d7afe53d9d0e67698bd6" },
+    { "id":"ch01.echo.tap2", "kind":"audio", "runtimePath":"chapters/ch01/sound19/keycap_03.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py", "licenseStatus":"project-original", "sha256":"eaf1709dbb7d0a9cfe7887b57e64393e7e5ff0b478fb8929288f03d71c7c2388" },
+    { "id":"ch01.echo.copy0", "kind":"audio", "runtimePath":"chapters/ch01/sound19/keycap_01_mic_return.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py", "licenseStatus":"project-original", "sha256":"5637dd3e42f0bad11547cb87667d70b012ca7583e91d76427f9b2b64884e6020" },
+    { "id":"ch01.echo.copy1", "kind":"audio", "runtimePath":"chapters/ch01/sound19/keycap_02_mic_return.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py", "licenseStatus":"project-original", "sha256":"4d1ebc0d7707b1fc0780792129d4694d5648784e9abd79983b004ca628e63810" },
+    { "id":"ch01.echo.copy2", "kind":"audio", "runtimePath":"chapters/ch01/sound19/keycap_03_mic_return.wav", "status":"ready", "source":"scripts/ch1-sound-r19/generate.py", "licenseStatus":"project-original", "sha256":"f95b366e38af6144ce7db9d09a35547c2316daec42db811cd6d39b76532e82d4" },
+    { "id":"ch01.camera.chenmo.idle", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo/idle.jpg", "status":"ready", "source":"scripts/webcam/chenmo/render.py · 项目陈默角色照", "licenseStatus":"project-original-pending-review", "sha256":"4c180de137060a39a8cf1e6717b68a24e2ba9117f0ef20791c80632f90b8bb0a" },
+    { "id":"ch01.camera.chenmo.down", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo/down.jpg", "status":"ready", "source":"scripts/webcam/chenmo/render.py · 项目陈默角色照", "licenseStatus":"project-original-pending-review", "sha256":"3508c784c8f992e55a9629ac635c2b5daced0ea137d970ae03f7704bb1759eac" },
+    { "id":"ch01.camera.chenmo.smile", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo/smile.jpg", "status":"ready", "source":"scripts/webcam/chenmo/render.py · 项目中景与近景", "licenseStatus":"project-original-pending-review", "sha256":"22d81b90cb9615e6a9acb8b52c17e3b79f950ecbdbbaf42c7696d38cd1ea23e7" },
+    { "id":"ch01.camera.chenmo.rush", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo/rush.jpg", "status":"ready", "source":"scripts/webcam/chenmo/render.py · 项目中景与近景", "licenseStatus":"project-original-pending-review", "sha256":"f18ca7f4f9c0a6ce7fa47854ab4fd21780d239618b2ed3e98db43d020ddc96b8" },
+    { "id":"ch01.camera.chenmo.still", "kind":"image", "runtimePath":"chapters/ch01/camera/chenmo/still.jpg", "status":"ready", "source":"scripts/webcam/chenmo/render.py · 近景末帧", "licenseStatus":"project-original-pending-review", "sha256":"acc10c24de2cce03aa5e4bbe86f0e961976e9c653c7b76f18f98600011a9ff5c" },
+    { "id":"ch01.camera.akai.idle", "kind":"image", "runtimePath":"chapters/ch01/camera/akai/idle.jpg", "status":"ready", "source":"scripts/webcam/akai/render.py · 项目大勇角色照", "licenseStatus":"project-original-pending-review", "sha256":"9a6adbf62b68d3d900380c8b73c3c6fed6c92819e31cbba716cb6eb78a0a57dc" },
+    { "id":"ch01.camera.akai.leave", "kind":"image", "runtimePath":"chapters/ch01/camera/akai/leave.jpg", "status":"ready", "source":"scripts/webcam/akai/render.py · 项目大勇角色照", "licenseStatus":"project-original-pending-review", "sha256":"4992a9986b7ec5305a009b80d670abcc33a0f63a309de5898ebca5084334241d" },
+    { "id":"ch01.camera.bump", "kind":"audio", "runtimePath":"chapters/ch01/camera/bump.wav", "status":"ready", "source":"scripts/webcam/desk_sound.py · 合成塑料支架接触声", "licenseStatus":"project-original", "sha256":"466c68edfa248fe34af17c6d3c73a4cf86896277a9797b54cf39dfaa841a5d6f" },
+    { "id":"ch01.camera.accept", "kind":"image", "runtimePath":"chapters/ch01/camera/accept.png", "status":"ready", "source":"QQ2008 QQRes.dll VQQ 2370/2052", "licenseStatus":"proprietary-tencent-reference", "sha256":"a4661bb139509910ba005c7290ce5142eadc88bafdd28e0fe7f3314cc9b7b7ae" },
+    { "id":"ch01.camera.hangup", "kind":"image", "runtimePath":"chapters/ch01/camera/hangup.png", "status":"ready", "source":"QQ2008 QQRes.dll VQQ 2454/2052", "licenseStatus":"proprietary-tencent-reference", "sha256":"174397d2ebf7c3b995827e633ce863850bf48c86ebb3d6c79ad8b6c4c3109e0f" },
+    { "id":"ch01.camera.levels", "kind":"image", "runtimePath":"chapters/ch01/camera/levels.png", "status":"ready", "source":"QQ2008 QQRes.dll VQQ 2245/2052", "licenseStatus":"proprietary-tencent-reference", "sha256":"eb038d64f10eefb891285963ba534b8655dd16bcde327cb5eb90d360b9bbf41f" },
+    {
+      "id": "prop.chair.ch01.stage1",
+      "kind": "image",
+      "runtimePath": "chapters/ch01/images/chair-stage1.jpg",
+      "sha256": "4ce6a074ea2db93092957758a139b107170d44f48a825fc4e3f509d65f8f3b21",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "image2.6 原创生成；同一房间源图",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "阶段1远处椅子；保留 PNG 母图于 要求/assets/source/chair/；非原版资源"
+    },
+    {
+      "id": "prop.chair.ch01.stage2",
+      "kind": "image",
+      "runtimePath": "chapters/ch01/images/chair-stage2.jpg",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "image2.6 原图编辑生成；阶段1图作为参考",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "阶段2靠近椅子；保留 PNG 母图于 要求/assets/source/chair/；非原版资源"
+    },
+    {
+      "id": "character.chenmo.reference",
+      "kind": "reference",
+      "runtimePath": "../../要求/assets/source/characters/chenmo-2008-reference.png",
+      "scope": "shared",
+      "requiredFor": [],
+      "status": "placeholder",
+      "source": "image2.6 原创生成",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "人物设定参考，不直接作为游戏文件"
+    },
+    {
+      "id": "character.mother.reference",
+      "kind": "reference",
+      "runtimePath": "../../要求/assets/source/characters/mother-2008-reference.png",
+      "scope": "shared",
+      "requiredFor": [],
+      "status": "placeholder",
+      "source": "image2.6 原创生成",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "人物设定参考，不直接作为游戏文件"
+    },
+    {
+      "id": "character.father.reference",
+      "kind": "reference",
+      "runtimePath": "../../要求/assets/source/characters/father-2008-reference.png",
+      "scope": "shared",
+      "requiredFor": [],
+      "status": "placeholder",
+      "source": "image2.6 原创生成",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "人物设定参考，不直接作为游戏文件"
+    },
+    {
+      "id": "character.akai.reference",
+      "kind": "reference",
+      "runtimePath": "../../要求/assets/source/characters/akai-2008-reference.png",
+      "scope": "shared",
+      "requiredFor": [],
+      "status": "placeholder",
+      "source": "image2.6 原创生成",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "人物设定参考，不直接作为游戏文件"
+    },
+    {
+      "id": "character.linwei.reference",
+      "kind": "reference",
+      "runtimePath": "../../要求/assets/source/characters/linwei-2011-reference.png",
+      "scope": "shared",
+      "requiredFor": [],
+      "status": "placeholder",
+      "source": "image2.6 原创生成",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "人物设定参考，不直接作为游戏文件"
+    },
+    {
+      "id": "theme.xp.wallpaper.bliss",
+      "kind": "image",
+      "runtimePath": "themes/xp/wallpapers/bliss.jpg",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "原版 Windows XP Bliss.bmp（bartekl1/windows-ui-assets 收录，800×600 原始 4:3）",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "774c19b33869eaec1bf2550b043b0d2e3d36b4a9859382dd0fe5ac2941972762",
+      "notes": "原版 800×600 Bliss.bmp 无损转存为 1024 布局用的高质量 JPEG（quality 95, 4:4:4）；未重绘、未使用生成图。母文件 assets/source/themes/xp/raw/Bliss.bmp。仅内部原型使用，公开发行前须取得授权。"
+    },
+    {
+      "id": "theme.xp.ui.chrome",
+      "kind": "collection",
+      "runtimePath": "themes/xp/ui/",
+      "scope": "xp",
+      "requiredFor": [],
+      "status": "ready",
+      "verification": "legacy-compatibility",
+      "provenance": "legacy-web-remake",
+      "supersededBy": ["theme.xp.luna.original"],
+      "source": "旧版 XP.css (botoxparty/XP.css, MIT) SVG 与本项目网页复刻控件",
+      "licenseStatus": "MIT-plus-proprietary-reference",
+      "notes": "保留旧路径兼容；这些 SVG/CSS 不是从原 PE 或 luna.msstyles 提取的素材，不计入原始资源集合。现行 Luna 原素材见 theme.xp.luna.original。"
+    },
+    {
+      "id": "theme.xp.icons",
+      "kind": "collection",
+      "runtimePath": "themes/xp/icons/",
+      "scope": "xp",
+      "requiredFor": [],
+      "status": "ready",
+      "verification": "legacy-compatibility",
+      "provenance": "legacy-archive-scaled",
+      "supersededBy": ["theme.xp.shell.original", "theme.xp.media.original", "theme.xp.system.original", "theme.xp.startup.original", "theme.xp.qq2008.original"],
+      "source": "旧版图标归档重采样图（bartekl1/WindowsResources，经 limehawk/windows-icon-archive 索引）及 ShizukuIchi/winXP 网页资源",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "旧目录保留兼容：53个图标由归档1024px图缩为16/32/48px，另含网页复刻位图；未据此证明原XP PE或原生尺寸来源，不计入本轮原始资源集合。旧记录见 ICON-MAP.json/EXTRA-ICONS.json；现行应用原图见各original集合。"
+    },
+    {
+      "id": "theme.xp.pointer",
+      "kind": "collection",
+      "runtimePath": "themes/xp/cursors/",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "verification": "legacy-compatibility",
+      "provenance": "archived-original-cursor-files",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "10 original CUR files, native hotspots; default, text, move, waiting and 4 resize directions. Source and hashes: assets/source/themes/xp/CURSORS.md. Static wait cursor, no ANI animation. Individual cursor registrations below remain hash-checked; this legacy collection is not an original-PE extraction claim."
+    },
+    {
+      "id": "theme.xp.sounds",
+      "kind": "collection",
+      "runtimePath": "themes/xp/sounds/",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "verification": "legacy-compatibility",
+      "provenance": "archived-audio-and-reference-video-clips",
+      "source": "Microsoft XP原版WAV（bartekl1/windows-ui-assets）及用户指定fuke参考项目的QQ原片音频截段",
+      "licenseStatus": "proprietary-microsoft-and-tencent-video-reference",
+      "notes": "保留既有声音兼容collection；下方period声音逐项核验SHA-256。系统WAV与QQ原片截段按各自来源记录，不将原片混音截段声称为安装包原资源。时长/哈希/源路径见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "ch01.photo.family.2008",
+      "kind": "image",
+      "runtimePath": "chapters/ch01/images/family-photo-2008.jpg",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "用户既有 image2.6 服务，单参考板图像编辑；原创虚构陈默/父/母统一参考",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "已检查候选：三人普通春节客厅合照，无恐怖元素；1254×1254保留完整构图，JPEG单次导出。来源、请求失败/成功与校验和见 assets/source/photos/SOURCES.md；待人工质量终审。"
+    },
+    {
+      "id": "ch01.photo.class.1",
+      "kind": "image",
+      "runtimePath": "chapters/ch01/images/class-photo-1.jpg",
+      "sha256": "c7ef52ae3a33fae0e61e943282b4cc5a948f9fae70ffea7bc9c4c54bf578efc7",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "用户既有 image2.6 服务；陈默/大勇单参考板原创生成",
+      "licenseStatus": "project-original-pending-review",
+      "notes": "1254×1254操场群像候选，陈默位左边角、大勇相邻，JPEG由PNG单次导出。源图和许可限制见 assets/source/photos/CAMPUS-SOURCES.md；右侧肢体贴边及校服小图案待人工终审。"
+    },
+    {
+      "id": "ch01.photo.class.2",
+      "kind": "image",
+      "runtimePath": "chapters/ch01/images/class-photo-2.jpg",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "用户既有 image2.6 服务；紧凑陈默/大勇单参考板原创生成（R5）",
+      "licenseStatus": "project-original-pending-review",
+      "sha256": "798537b7961c3cd7d8565b22b8282429acc5343f47a315fc7cd8e3db4b2074ab",
+      "notes": "1254×1254 高三教室课间自然合照候选，陈默居最左侧边角、大勇相邻，JPEG 由 R5 PNG 单次无裁切导出，经视觉实查无恐怖元素或日期水印；来源与制作记录见 assets/source/photos/CLASSROOM-R5.md，待人工终审。"
+    },
+    {
+      "id": "ch01.audio.practice",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/practice.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "本地 Qwen3-TTS 0.6B CustomVoice (Apache-2.0, ryan) + BigSoundBank #0488/#0126 (CC0-1.0) + PDSounds Breathing_man (Public Domain) 统一麦克风母带候选（R5）",
+      "licenseStatus": "project-candidate-pending-review",
+      "sha256": "2aec3f28c4ea3d7e47037c0e57fdc3a85780cf68775f4632b6d294d662b610fd",
+      "notes": "37.300秒 PCM16 mono 24kHz 完整同源母带候选，含试麦中文、半声轻咳/换气及64词高中英语朗读；经离线 Whisper 双条件核验与解码零削波校验，制作与透明来源见 assets/source/voice/revision-3/RESULTS.md，待真人试听终审。",
+      "subtitles": {
+        "sourceSha256": "2aec3f28c4ea3d7e47037c0e57fdc3a85780cf68775f4632b6d294d662b610fd",
+        "cues": [
+          {
+            "start": 0.55,
+            "end": 2.65,
+            "text": "麦克风插在这儿吗？"
+          },
+          {
+            "start": 3.95,
+            "end": 5.55,
+            "text": "……应该能录上吧。"
+          },
+          {
+            "start": 6.05,
+            "end": 7.55,
+            "text": "（轻咳、换气）"
+          },
+          {
+            "start": 7.96,
+            "end": 9.5,
+            "text": "Good morning, everyone."
+          },
+          {
+            "start": 10.66,
+            "end": 14.4,
+            "text": "Today I want to talk about how to make good use of our time."
+          },
+          {
+            "start": 15.42,
+            "end": 20.12,
+            "text": "As senior high school students, we always feel very busy."
+          },
+          {
+            "start": 20.92,
+            "end": 24.44,
+            "text": "Sometimes we spend too much time worrying about the future,"
+          },
+          {
+            "start": 25.1,
+            "end": 28.4,
+            "text": "instead of focusing on what we can do right now."
+          },
+          {
+            "start": 29.18,
+            "end": 34.08,
+            "text": "If we make a simple plan every day, things will become much easier."
+          },
+          {
+            "start": 34.9,
+            "end": 36.3,
+            "text": "Thank you for listening."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch01.audio.unknown",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/unknown.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "100% 严格逐样本剪接自 ch01.audio.practice（R5）",
+      "licenseStatus": "project-candidate-pending-review",
+      "sha256": "c0a2a8fbd14b42df195bfd685b05b2d3f0b09b0d2ad575bf3b6d8f3a079081d9",
+      "notes": "严格 6.800 秒 PCM16 mono 24kHz 同源剪接候选（「在……（轻咳、换气）……吗……」），全部10段内部采样与 practice.wav 源区间逐样本最大差=0、归一化互相关=1.0；完整剪接表见 assets/source/voice/revision-3/splice-map.json，待真人试听终审。",
+      "subtitles": {
+        "sourceSha256": "c0a2a8fbd14b42df195bfd685b05b2d3f0b09b0d2ad575bf3b6d8f3a079081d9",
+        "cues": [
+          {
+            "start": 0.0,
+            "end": 0.8,
+            "text": "（底噪）"
+          },
+          {
+            "start": 0.8,
+            "end": 1.25,
+            "text": "在……"
+          },
+          {
+            "start": 2.22,
+            "end": 3.76,
+            "text": "（轻咳、换气）"
+          },
+          {
+            "start": 4.97,
+            "end": 5.35,
+            "text": "吗……"
+          },
+          {
+            "start": 5.35,
+            "end": 6.8,
+            "text": "（换气、底噪）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch01.music.1",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/music-1.mp3",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "Kevin MacLeod (incompetech.com), Cool Rock; 官方Uploaded 2005-01-01",
+      "licenseStatus": "CC-BY-4.0",
+      "notes": "完整许可候选，原源MP3与运行副本字节一致；待真人听辨时代与日常气质。实际作品名不同于虚拟文件名，播放器与素材来源入口均显示署名，证据见MUSIC-SOURCES.md。",
+      "sha256": "a28bd6ce887f637543c05671d17c31ad521390766503f9236bdcf33c9cf692bc",
+      "attribution": {
+        "title": "Cool Rock",
+        "artist": "Kevin MacLeod (incompetech.com)",
+        "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100279",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Original MP3, unchanged; playback volume reduced."
+      }
+    },
+    {
+      "id": "ch01.music.2",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/music-2.mp3",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "Kevin MacLeod (incompetech.com), Delay Rock; 官方Uploaded 2005-01-01",
+      "licenseStatus": "CC-BY-4.0",
+      "notes": "完整许可候选，原源MP3与运行副本字节一致；待真人听辨时代与日常气质。实际作品名不同于虚拟文件名，播放器与素材来源入口均显示署名，证据见MUSIC-SOURCES.md。",
+      "sha256": "16883f481ff7acd344095007f533bb2298a8422fb7e50b907e79f70711270856",
+      "attribution": {
+        "title": "Delay Rock",
+        "artist": "Kevin MacLeod (incompetech.com)",
+        "sourceUrl": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100262",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Original MP3, unchanged; playback volume reduced."
+      }
+    },
+    {
+      "id": "ch01.music.3",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/summer.mp3",
+      "scope": "CH1",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "source": "项目原创器乐《风吹进来》，合成工程 artifacts/ch1-r17-documentary/score/compose.py",
+      "licenseStatus": "original",
+      "notes": "94 秒，48 kHz 立体声。玩家在本地播放器内自主选择。",
+      "bytes": 3009920,
+      "sha256": "f8ccec301b37a69f3fcef5f603a94d0ec7292d86b1c8990621c7c2024e2942db"
+    },
+    {
+      "id": "ch01.audio.cicadas",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/cicadas.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "Ngguls 自录，Wikimedia Commons 蝉鳴.ogg（2018-07-07）",
+      "licenseStatus": "CC0-1.0",
+      "notes": "33.097秒实录运行候选；44.1kHz mono PCM16，两端0.3秒淡变；来源见 assets/source/audio/SOURCES.md，待真人试听循环和音量。"
+    },
+    {
+      "id": "ch01.audio.tv",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/distant-tv.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "BBC (BBC Voice Project), BBC Radio 4 The Life Scientific (Prof Monica Grady, 2012-10-16, b01n9z0l), via Wikimedia Commons (VRT #2013111310011767)",
+      "licenseStatus": "CC-BY-3.0",
+      "notes": "32.2秒PCM16 mono 44100Hz 隔墙远景电视人声循环候选；200Hz高通+1000/1050Hz双阶低通+轻室内反射+温和压缩+1.6秒qsin尾头交叉淡化，峰值-14.96 dBFS、RMS -28.90 dBFS、0削波；来源/许可证据/校验和见 assets/source/audio/TV-SOURCES.md，待真人试听验收。",
+      "sha256": "d66618ec0207bc124ca0cfa167b8d9d5f05b023749f026894dc026b2a6a81600",
+      "attribution": {
+        "title": "BBC Radio 4 The Life Scientific (b01n9z0l)",
+        "artist": "BBC (BBC Voice Project)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prof_Monica_Grady_BBC_Radio4_The_Life_Scientific_16_Oct_2012_b01n9z0l.flac",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "changes": "隔墙带通滤波、轻度室内混响、衰减并无缝循环处理。"
+      }
+    },
+    {
+      "id": "ch01.audio.fan",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/pc-fan.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "Joseph SARDIN / BigSoundBank #0126 Computer 2 (Ventilation) 实录机箱风扇",
+      "licenseStatus": "CC0-1.0",
+      "notes": "9.143447秒PCM16 mono44100循环候选；低通衰减、0.4秒尾头交叉衔接。来源/校验和见 assets/source/audio/ROOM-SOURCES.md；待实际听辨年代和混音。"
+    },
+    {
+      "id": "ch01.audio.breath",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/breath.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "hugh / PDSounds，Wikimedia Commons Breathing_man.ogg",
+      "licenseStatus": "public-domain-author",
+      "notes": "真实录音4.95–5.93秒单次候选，0.98秒；不是练习母带男声；来源和处理见 assets/source/audio/SOURCES.md，待试听表演。"
+    },
+    {
+      "id": "ch01.audio.oo-notification",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/qq-message.mp3",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "用户指定fuke参考项目qq-msg.mp3原片普通QQ消息截段；ep02 03:39.26起0.78秒",
+      "licenseStatus": "proprietary-tencent-video-reference",
+      "durationSeconds": 0.78,
+      "sha256": "8c816c340138998d83d6ac95745e0ab313f971b15c57c6de3e16d0479b5c1a64",
+      "notes": "替换原缺失OO提示音条目；真实新消息才触发，读取离线历史不补播。内部试玩参考，商业授权另议；来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "ch01.audio.keyboard-mouse",
+      "kind": "audio",
+      "runtimePath": "chapters/ch01/audio/keyboard-mouse.wav",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "russiandoll / PDSounds，经Wikimedia Commons Computer keyboard.ogg存档，2008年实录",
+      "licenseStatus": "public-domain-author",
+      "notes": "1.6秒轻键盘候选，只有键盘没有鼠标，保留既定路径。截取source2.0–3.6秒、低通衰减与淡变；来源见 assets/source/audio/ROOM-SOURCES.md，待实际听辨。"
+    },
+    {
+      "id": "theme.xp.font.fusion-pixel",
+      "kind": "font",
+      "runtimePath": "themes/xp/fonts/fusion-pixel-12px-monospaced-zh_hans.ttf",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "TakWolf Fusion Pixel，复制自用户指定 fuke 参考项目同版文件",
+      "licenseStatus": "SIL-OFL-1.1",
+      "sha256": "31fc0fc4c7dd0250934e9e000d0c3d64958153d0308737adaf4bae09ac493537",
+      "notes": "12px 等宽简体中文；非 XP 原装字体。随附完整 OFL 许可，来源见 assets/source/themes/xp/SOURCES.md。"
+    },
+    {
+      "id": "theme.xp.font.fusion-pixel.license",
+      "kind": "license",
+      "runtimePath": "themes/xp/fonts/LICENSE-FusionPixel-OFL.txt",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "TakWolf Fusion Pixel 字体随附版权与 SIL Open Font License 1.1",
+      "licenseStatus": "SIL-OFL-1.1",
+      "sha256": "bc518cf64b8032c07690f33cc270c35c179255a6ac8efa7c165ebae7e8f76a63",
+      "notes": "保留字体原始版权和再分发许可全文。"
+    },
+    {
+      "id": "theme.xp.user.chenmo",
+      "kind": "image",
+      "runtimePath": "themes/xp/user-chenmo.png",
+      "scope": "CH1",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "placeholder",
+      "source": "项目既有 family-photo-2008.jpg 陈默头肩裁切，Pillow LANCZOS 输出64px",
+      "licenseStatus": "project-original-pending-review",
+      "sha256": "2923bb096bbfc7ae706356bea444a78856f0b5ab28fde89adbcae683d8c865f7",
+      "notes": "登录与开始菜单头像，未新增人物生图；原图与裁切记录见 assets/source/themes/xp/SOURCES.md。"
+    },
+    {
+      "id": "theme.xp.sound.startup",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/xp-startup.wav",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP Startup.wav; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681 Sounds/Windows XP/Windows XP Startup.wav",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "durationSeconds": 4.814058956916099,
+      "sha256": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5",
+      "notes": "完整原版PCM16 stereo22050；未经转码。startup/logon调用共用同一资源，首次开机只播其中一个。内部原型参考，未获商业发行许可；来源见assets/source/themes/xp/PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.sound.logon",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/xp-startup.wav",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP Startup.wav; 首次登录的startup别名，非独立Logon Sound.wav",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "durationSeconds": 4.814058956916099,
+      "sha256": "8f859ebb90247036ced11db854848abe1434dc3ffdfa5795f7c5f06db9a423d5",
+      "notes": "主代理指定首次启动/登录共享启动声，一次流程仅播一次；已有登录后的重新登录用theme.xp.sound.relogon。内部原型参考，来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.sound.relogon",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/xp-logon.wav",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP Logon Sound.wav; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681 Sounds/Windows XP/Windows XP Logon Sound.wav",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "durationSeconds": 2.1560544217687077,
+      "sha256": "8d71fba4267fb3454030c7289079421a08fc3e773caa47107d832f855ae85396",
+      "notes": "真实独立XP Logon Sound，PCM16 stereo22050；非QQ登录成功声。内部原型参考，未获商业发行许可；来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.sound.logoff",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/xp-logoff.wav",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP Logoff Sound.wav; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681 Sounds/Windows XP/Windows XP Logoff Sound.wav",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "durationSeconds": 2.0369614512471657,
+      "sha256": "e0c0e5dea2550c8f235c0bb1584d9011a35ca23bc18597bf7ac6581efcd7b7aa",
+      "notes": "真实独立XP注销声，PCM16 stereo22050；在确认注销的状态转换播一次，非关机音替代。内部原型参考，来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.sound.qq-message",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/qq-message.mp3",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "逐字节复制用户参考fuke/web/public/assets/audio/qq-msg.mp3；fuke/director/README.md记ep02 03:39.26起0.78秒普通消息六连嘀，原片混音截取",
+      "licenseStatus": "proprietary-tencent-video-reference",
+      "durationSeconds": 0.78,
+      "sha256": "8c816c340138998d83d6ac95745e0ab313f971b15c57c6de3e16d0479b5c1a64",
+      "notes": "44100Hz mono MP3，普通来信完整提示只播一次；不把单段内六连音拆成六次事件。内部试玩参考，腾讯/原视频声音未获商业发行许可；来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.sound.qq-online",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/qq-online.mp3",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "逐字节复制用户参考fuke/web/public/assets/audio/qq-online.mp3；fuke/director/README.md记ep05 02:42.0起0.6秒好友上线三敲，原片混音截取",
+      "licenseStatus": "proprietary-tencent-video-reference",
+      "durationSeconds": 0.6,
+      "sha256": "724fd96a0f6c0ff3b21dd2ef3a8859dee928f3b727c339366b51121adf60192c",
+      "notes": "44100Hz mono MP3，只对应好友真实上线转换，不冒充OO登录成功声。内部试玩参考，腾讯/原视频声音未获商业发行许可；来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.sound.error",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/xp-error.wav",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "逐字节复制项目既有themes/xp/sounds/xp-error.wav；Microsoft Windows XP Error.wav，经bartekl1/windows-ui-assets收录",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "durationSeconds": 0.9998185941043084,
+      "sha256": "4b51ec1b1b14889bc2c2cdad8c80dafc974d78b9292c3ccb344e44e93383cac4",
+      "notes": "PCM16 mono22050；仅实际错误提示新建时播一次，非每次重渲染。内部原型参考，来源见PERIOD-SOUNDS.md及既有SOURCES.md。"
+    },
+    {
+      "id": "theme.xp.sound.information",
+      "kind": "audio",
+      "runtimePath": "themes/xp/sounds/period/xp-information.wav",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "逐字节复制项目既有themes/xp/sounds/xp-ding.wav；Microsoft Windows XP Ding.wav，经bartekl1/windows-ui-assets收录",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "durationSeconds": 0.3874829931972789,
+      "sha256": "20fc59d9f846bc32b899880fae0878208856718b75e6158526308b900af8a9bd",
+      "notes": "PCM16 mono22050，选作普通信息提示；不是上游Information Bar.wav文件。内部原型参考，来源见PERIOD-SOUNDS.md。"
+    },
+    {
+      "id": "theme.xp.startup.broadband-banner",
+      "kind": "image",
+      "runtimePath": "themes/xp/startup/broadband-banner.png",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "provenance": "legacy-reference-frame-crop",
+      "supersededBy": ["theme.xp.startup.original"],
+      "source": "旧版用户fuke参考视频画面裁切；非原PE资源提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "85582e9c76757e7ba57fe09eda8434b84dcb0a0b02f782fd8a828ff5c888b418",
+      "notes": "Exact frame coordinates and processing: assets/source/themes/xp/STARTUP-NETWORK-SOURCES.md"
+    },
+    {
+      "id": "theme.xp.startup.microsoft-wordmark",
+      "kind": "image",
+      "runtimePath": "themes/xp/startup/microsoft-wordmark.png",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "provenance": "legacy-reference-frame-crop",
+      "supersededBy": ["theme.xp.startup.original"],
+      "source": "旧版用户fuke参考视频画面裁切；非原PE资源提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "b0493b0a31549d88710661b894fd93f22e7b3f16ebb2f9c1a1f3e3a892cbcb54",
+      "notes": "Exact frame coordinates and processing: assets/source/themes/xp/STARTUP-NETWORK-SOURCES.md"
+    },
+    {
+      "id": "theme.xp.startup.xp-boot-logo",
+      "kind": "image",
+      "runtimePath": "themes/xp/startup/xp-boot-logo.png",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "provenance": "legacy-reference-frame-crop",
+      "supersededBy": ["theme.xp.startup.original"],
+      "source": "旧版用户fuke参考视频画面裁切；非原PE资源提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "b88fe5350400266eb041c519b344a792ff3097dfd3acb9de7bf731ce292fe78c",
+      "notes": "Exact frame coordinates and processing: assets/source/themes/xp/STARTUP-NETWORK-SOURCES.md"
+    },
+    {
+      "id": "theme.xp.startup.xp-brand",
+      "kind": "image",
+      "runtimePath": "themes/xp/startup/xp-brand.png",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "provenance": "legacy-reference-frame-crop",
+      "supersededBy": ["theme.xp.startup.original"],
+      "source": "旧版用户fuke参考视频画面裁切；非原PE资源提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "3c7ee53604b81b80eb40ffd01b613587dfdac5396844677265873567b0c3774c",
+      "notes": "Exact frame coordinates and processing: assets/source/themes/xp/STARTUP-NETWORK-SOURCES.md"
+    },
+    {
+      "id": "theme.xp.startup.xp-copyright",
+      "kind": "image",
+      "runtimePath": "themes/xp/startup/xp-copyright.png",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "provenance": "legacy-reference-frame-crop",
+      "supersededBy": ["theme.xp.startup.original"],
+      "source": "旧版用户fuke参考视频画面裁切；非原PE资源提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "6b8f83d0b3816dd6958d8eb6ab081e777592531055feb33c76f06edc913b15dc",
+      "notes": "Exact frame coordinates and processing: assets/source/themes/xp/STARTUP-NETWORK-SOURCES.md"
+    },
+    {
+      "id": "theme.xp.cursors.3dwarro",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/3dwarro.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "5ff62017503a86cda48bd913414cc6ccab10049e473e0624614295fa96ad083e",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.arrow_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/arrow_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "78662de2c7f376b04bb8c6d54561a5e9e09747f0fc014049404d5bb13e69ee31",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.beam_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/beam_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "ed3f346a39cc0b0a5ede7fab7ba494b279b4c80b4058dea2afb403d426e58e20",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.help_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/help_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "7e3a0566bcf7932327bd3df4ff73567b1a22a0b5fbf266fc1178546cb4666c2c",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.move_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/move_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "46e15ff0a970e76f9ecb4990b1997da79a69a40d6e64f5c5b52c2ab0259e624e",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.size1_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/size1_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "11038dfee8152e12ecc40abb85582647401da975a78031c060d50c72a0d634bf",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.size2_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/size2_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "b520a84f8ec9ee50975766fc8f9ae7ab28acf586c865925872b28815f0361ae0",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.size3_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/size3_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "b70ff2b94bb5301fe6a86ff487dd2a51da3b2e259949162cbee875915994d3ab",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.size4_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/size4_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "26e3b4db5aed6b90429291af883a6f90b7957a3b29701d336039758306679b1f",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.cursors.wait_r",
+      "kind": "cursor",
+      "runtimePath": "themes/xp/cursors/wait_r.cur",
+      "scope": "xp",
+      "requiredFor": [
+        "CH1"
+      ],
+      "status": "ready",
+      "source": "Microsoft Windows XP CUR; bartekl1/windows-ui-assets@21970f48b8f66b4d44742cb30388c1454512d681",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "sha256": "baae22e5002a8929957a0066e7f164be42def7d2ebce899159cec5201ee88b9a",
+      "notes": "Native CUR and hotspots unchanged; see assets/source/themes/xp/CURSORS.md"
+    },
+    {
+      "id": "theme.xp.luna.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/luna-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-pe-resources",
+      "sourceManifest": "assets/source/themes/xp/luna-original-manifest.json",
+      "runtimeMetadata": "assets/source/themes/xp/luna-runtime-metadata.json",
+      "sourceDocumentation": "assets/source/themes/xp/LUNA-ORIGINAL-SOURCES.md",
+      "source": "原Windows XP luna.msstyles与msgina.dll静态PE位图提取；原状态裁切、原透明色及尺寸记录见来源清单",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "封存来源manifest保持原哈希；补充runtime metadata绑定该哈希并提供bytes。按当前清单逐文件核验PNG sha256/bytes/尺寸、原输入hash和目录覆盖，不写死素材数量。"
+    },
+    {
+      "id": "theme.xp.shell.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/shell-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-pe-resources",
+      "sourceManifest": "public/assets/themes/xp/shell-original/manifest.json",
+      "source": "Windows XP SP3原PE中的shell与原应用图标、位图；源文件、resource/frame与每种导出方式逐项记录",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "静态提取、按清单保留原生帧及透明通道；任何补画、合成或尺寸派生须由来源记录明确披露。与旧1024px归档重采样icons目录分别登记。"
+    },
+    {
+      "id": "theme.xp.media.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/media-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-pe-resources",
+      "sourceManifest": "public/assets/themes/xp/media-original/manifest.json",
+      "sourceDocumentation": "assets/source/themes/xp/MEDIA-ORIGINAL-SOURCES.md",
+      "source": "XP SP3 shimgvw.dll/sndrec32.exe及WMP9官方安装包内wmploc.DLL/wmplayer.exe原位图与图标；静态PE/CAB提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "原工具图与WMP状态皮肤；裁切、透明色、底板原像素拼接均逐项披露。viewer48使用原32帧居中透明48画布，未虚构原生48帧。"
+    },
+    {
+      "id": "theme.xp.system.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/system-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-pe-resources",
+      "sourceManifest": "public/assets/themes/xp/system-original/manifest.json",
+      "sourceDocumentation": "assets/source/themes/xp/SYSTEM-ORIGINAL-SOURCES.md",
+      "source": "XP SP3 themeui.dll/sysdm.cpl/timedate.cpl/desk.cpl等系统原PE位图与图标；静态读取原资源",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "系统设置插画、地图、预览及应用图标；原透明色、屏幕透明窗口、GMT+08地图调色板与列平移按manifest如实记录。"
+    },
+    {
+      "id": "theme.xp.startup.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/startup-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-pe-resources",
+      "sourceManifest": "assets/source/themes/xp/startup-original-assets.json",
+      "sourceDocumentation": "assets/source/themes/xp/STARTUP-ORIGINAL-SOURCES.md",
+      "source": "XP SP3 logonui.exe/ntoskrnl.exe/rasdlg.dll/netshell.dll/wscui.cpl/hnetcfg.dll原位图与图标；静态PE提取",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "开机、登录和宽带状态原图；内核原调色板与裁切有记录。宽带连接/断开各16与48输出由唯一32帧nearest派生，未声称所有尺寸均原生。旧startup参考视频裁切继续保留独立兼容登记。"
+    },
+    {
+      "id": "theme.xp.fonts.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/fonts-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "sfnt",
+      "provenance": "original-installed-fonts",
+      "sourceManifest": "public/assets/themes/xp/fonts-original/manifest.json",
+      "source": "Windows XP SP3原装Tahoma/Tahoma Bold/Trebuchet Bold/Bold Italic与SimSun字体；原字体文件与ISO提取记录可核对",
+      "licenseStatus": "proprietary-microsoft-zhongyi-reference",
+      "notes": "四个TTF逐字节复制；SimSun由原TTC face0拆出，保留字形、位图strike与原table，仅重写SFNT偏移及必要checksum。旧Fusion Pixel为非XP兼容字体，单独登记。"
+    },
+    {
+      "id": "theme.xp.qq2008.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/qq2008/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-installer-resources",
+      "sourceManifest": "public/assets/themes/xp/qq2008/metadata.json",
+      "sourceDocumentation": "assets/source/themes/xp/QQ2008-SOURCES.md",
+      "source": "腾讯QQ2008官方稳定版安装包原PE图标/位图、默认skin位图和头像/表情；静态NSIS解包及PE读取",
+      "licenseStatus": "proprietary-tencent-reference",
+      "notes": "来源含官方URL的Wayback原包、安装包hash与逐项源文件/resource/crop/输出hash；原皮肤透明色及表情首帧转换明确记录，不运行历史程序。"
+    },
+    {
+      "id": "theme.xp.minesweeper",
+      "kind": "collection",
+      "runtimePath": "themes/xp/minesweeper/",
+      "scope": "xp",
+      "requiredFor": [],
+      "status": "ready",
+      "verification": "legacy-compatibility",
+      "provenance": "legacy-web-project-import",
+      "supersededBy": ["theme.xp.mines.original"],
+      "source": "旧版ShizukuIchi/winXP网页项目导入的扫雷切图；该目录未建立逐项原PE提取记录",
+      "licenseStatus": "MIT-plus-proprietary-reference",
+      "notes": "28个旧PNG保留路径及原许可兼容，不计入本轮原始素材集合；当前扫雷采用theme.xp.mines.original的原winmine.exe完整格子、表情与LED帧。"
+    },
+    {
+      "id": "theme.xp.mines.original",
+      "kind": "collection",
+      "runtimePath": "themes/xp/mines-original/",
+      "scope": "xp",
+      "requiredFor": ["CH1"],
+      "status": "ready",
+      "verification": "source-manifest",
+      "runtimeFormat": "png",
+      "provenance": "original-pe-resources",
+      "sourceManifest": "public/assets/themes/xp/mines-original/manifest.json",
+      "sourceDocumentation": "assets/source/themes/xp/SOURCES.md",
+      "source": "Windows XP SP3原winmine.exe的RT_BITMAP/410/420/430，静态读取原4bpp调色板与完整帧后无损裁切PNG",
+      "licenseStatus": "proprietary-microsoft-reference",
+      "notes": "原16px格子包含covered/blank背景与边框，原24px表情包含完整按钮底板，LED保留原13×23帧。逐文件source/resource/crop/sha256/bytes/尺寸均有记录；无缩放、改色、透明色处理或重绘。"
+    }
+  ]
+}

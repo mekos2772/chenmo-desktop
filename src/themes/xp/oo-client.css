@@ -1,0 +1,260 @@
+/* Tencent QQ2008 default skin. Artwork is decoded from the archived official installer;
+   see public/assets/themes/xp/qq2008/metadata.json for each resource and original pixels. */
+.qq-original-art { display: inline-block; flex: none; object-fit: contain; vertical-align: middle; user-select: none; }
+.qq-arrow { width: 7px; height: 7px; }
+.oo-client { position: relative; width: 100%; height: 100%; min-width: 0; min-height: 0; overflow: hidden; font: 12px/16px var(--xp-font); color: #154669; }
+.oo-client button, .oo-client input, .oo-client textarea, .oo-client select { font-family: inherit; }
+.oo-client button { cursor: default; }
+.oo-client-avatar { display: inline-flex; flex: none; overflow: hidden; vertical-align: middle; border: 1px solid #8ebce0; background: #fff; }
+.oo-client-avatar > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.oo-client-avatar.offline { filter: grayscale(1); }
+.oo-presence-dot { display: inline-block; width: 16px; height: 16px; flex: none; vertical-align: middle; }
+.oo-client-popup, .oo-compose-popup { position: absolute; z-index: 60; padding: 2px; border: 1px solid #7d9fb7; background: #fff; color: #000; box-shadow: 2px 2px #0003; min-width: 126px; }
+.oo-client-popup > button { width: 100%; display: flex; align-items: center; gap: 7px; min-height: 23px; height: auto; padding: 3px 9px; border: 0; border-radius: 0; background: transparent; color: #000; box-shadow: none; text-align: left; white-space: nowrap; font: inherit; }
+.oo-client-popup > button:hover:not(:disabled), .oo-client-popup > button:focus-visible { background: #316ac5; color: #fff; outline: none; }
+.oo-client-popup hr { margin: 3px 2px; border: 0; border-top: 1px solid #c9d6df; }
+.oo-popup-check { display: inline-flex; align-items: center; justify-content: center; margin-left: auto; width: 12px; min-width: 12px; height: 12px; }
+.oo-client .oo-client-link { display: inline; border: 0; padding: 1px 0; color: #19598b; background: none; text-decoration: none; white-space: nowrap; font-size: 12px; }
+.oo-client .oo-client-link:hover:not(:disabled) { text-decoration: underline; }
+.oo-client .oo-client-link:disabled { color: #7c98a8; text-shadow: none; }
+
+/* QQ's own caption and edge bitmaps. The credential form uses the genuine Luna
+   caption supplied by original-shell.css; signing-in switches to this QQ frame. */
+.xp-window.qq-window:not(:has(.oo-client-login)) { padding: 0 3px 3px; border: 0; border-radius: 5px 5px 2px 2px; background-color: #a9d5f4; background-image: url('/assets/themes/xp/qq2008/frame-left.png'), url('/assets/themes/xp/qq2008/frame-right.png'), url('/assets/themes/xp/qq2008/frame-bottom.png'); background-position: left 24px, right 24px, left bottom; background-repeat: no-repeat; background-size: 3px calc(100% - 27px), 3px calc(100% - 27px), 100% 8px; box-shadow: none; }
+.xp-window.qq-window:not(:has(.oo-client-login)) > .window-titlebar { position: relative; flex: 0 0 24px; height: 24px; min-height: 24px; padding: 0 1px 0 3px; margin: 0 -3px; border: 0; border-radius: 5px 5px 0 0; color: #0b5b98; background: url('/assets/themes/xp/qq2008/frame-top.png') center/100% 100% no-repeat; gap: 3px; }
+.xp-window.qq-window:not(:has(.oo-client-login)) .window-titlebar > strong { font: 12px/18px var(--xp-font); color: #0b5b98; text-shadow: none; }
+.xp-window.qq-window:not(:has(.oo-client-login)) .window-title-icon { width: 16px; height: 16px; padding: 0; border: 0; background: none; }
+.xp-window.qq-window:not(:has(.oo-client-login)) .window-controls { height: 24px; gap: 0; align-items: flex-start; }
+.xp-window.qq-window:not(:has(.oo-client-login)) .window-controls button { width: 30px; height: 23px; padding: 0; border: 0; border-radius: 0; box-shadow: none; background-color: transparent; background-size: 100% 100%; background-repeat: no-repeat; opacity: 1; filter: none; }
+.xp-window.qq-window:not(:has(.oo-client-login)) .window-controls button > span { display: none; }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-min { background-image: url('/assets/themes/xp/qq2008/caption-minimize-normal.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-min:hover:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-minimize-hover.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-min:active:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-minimize-pressed.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-max { background-image: url('/assets/themes/xp/qq2008/caption-maximize-normal.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-max:hover:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-maximize-hover.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-max:active:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-maximize-pressed.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-max.win-btn-restore { background-image: url('/assets/themes/xp/qq2008/caption-restore-normal.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-restore:hover:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-restore-hover.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-restore:active:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-restore-pressed.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-close { background-image: url('/assets/themes/xp/qq2008/caption-close-normal.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-close:hover:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-close-hover.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .win-btn-close:active:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/caption-close-pressed.png'); }
+.xp-window.qq-window:not(:has(.oo-client-login)) .window-controls button:disabled { opacity: .5; }
+.xp-window.qq-window:not(:has(.oo-client-login)) > .window-content { border: 0; background: #a9d5f4; }
+
+/* Original credential banner and the form's original blue-white body bitmap. */
+.oo-client-login { display: flex; flex-direction: column; background: #f3fdff; color: #173e55; }
+.oo-login-banner { display: block; flex: 0 0 47px; width: 100%; height: 47px; object-fit: fill; }
+.oo-client-login > form { padding: 10px 9px 8px; display: flex; flex-direction: column; flex: 1; min-height: 0; background: url('/assets/themes/xp/qq2008/login-body.png') center/100% 100% no-repeat; }
+.oo-login-fields { display: grid; grid-template-columns: 53px minmax(90px,1fr) 65px; gap: 9px 5px; align-items: center; padding: 9px 3px 7px; }
+.oo-login-label { text-align: right; color: #163b4a; white-space: nowrap; }
+.oo-account-combo, .oo-password-combo { position: relative; display: flex; height: 23px; min-width: 0; border: 1px solid #7f9db9; background: #fff; }
+.oo-client-login .oo-account-combo > input, .oo-client-login .oo-password-combo > input { flex: 1; min-width: 0; width: 100%; height: 21px; padding: 2px 4px; border: 0; background: transparent; color: #000; font-size: 12px; outline: 0; }
+.oo-password-combo:focus-within, .oo-account-combo:focus-within { outline: 1px solid #a4d7ef; }
+.oo-account-combo > button { display: grid; place-items: center; width: 18px; padding: 0; border: 0; border-left: 1px solid #b4ccdd; background: url('/assets/themes/xp/qq2008/button-normal.png') center/100% 100%; }
+.oo-password-combo > img { flex: none; align-self: center; margin-right: 2px; }
+.oo-account-options { position: absolute; z-index: 60; left: -1px; right: -1px; top: 22px; border: 1px solid #638eb4; padding: 2px; background: #fff; box-shadow: 1px 2px #0003; }
+.oo-account-options > button { display: flex; gap: 6px; align-items: center; width: 100%; border: 0; background: white; padding: 3px; text-align: left; }
+.oo-account-options > button:hover, .oo-account-options > button:focus-visible { background: #d1e9fb; outline: none; }
+.oo-account-options small { display: block; color: #677e8c; font-size: 11px; }
+.oo-login-presence { position: relative; }
+.oo-client .oo-presence-select { display: flex; align-items: center; gap: 4px; border: 0; padding: 1px 0; color: #193f54; background: none; }
+.oo-login-presence-menu { top: 20px; left: 0; }
+.oo-login-options { display: flex; align-items: center; justify-content: center; gap: 13px; padding: 5px 0 4px 23px; color: #23485e; }
+.oo-login-options label { display: flex; align-items: center; white-space: nowrap; }
+.oo-login-network { display: flex; align-items: center; justify-content: center; gap: 5px; margin: 3px 0; font-size: 11px; color: #526e7d; }
+.oo-login-bottom { display: flex; gap: 7px; margin-top: auto; padding-top: 7px; align-items: center; }
+.oo-client .xp-button { min-width: 63px; height: 23px; padding: 1px 8px; border: 0; border-radius: 0; color: #154669; background: url('/assets/themes/xp/qq2008/button-normal.png') center/100% 100% no-repeat; box-shadow: none; font: 12px/18px var(--xp-font); }
+.oo-client .xp-button:hover:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/button-hover.png'); }
+.oo-client .xp-button:active:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/button-pressed.png'); }
+.oo-client .xp-button:disabled { color: #7c9aab; opacity: .7; }
+.oo-client .oo-small-button { min-width: 68px; padding: 1px 6px; }
+.oo-login-bottom > .oo-login-submit { margin-left: auto; min-width: 76px; background-image: url('/assets/themes/xp/qq2008/button-default.png'); }
+.oo-login-settings { position: relative; }
+.oo-login-settings > button { display: flex; align-items: center; justify-content: center; gap: 5px; }
+.oo-login-settings-menu { bottom: 24px; left: 0; }
+.oo-login-progress { display: flex; flex-direction: column; align-items: center; padding: 12px 15px 23px; background: url('/assets/themes/xp/qq2008/login-body.png') center/calc(100% + 12px) calc(100% + 64px) no-repeat; }
+.oo-progress-logo { display: block; width: 114px; height: 57px; margin-top: auto; }
+.oo-login-progress progress { width: 155px; height: 8px; margin-top: 6px; appearance: none; border: 0; border-radius: 0; background: url('/assets/themes/xp/qq2008/progress-track.png') center/100% 100%; }
+.oo-login-progress progress::-webkit-progress-bar { background: url('/assets/themes/xp/qq2008/progress-track.png') center/100% 100%; }
+.oo-login-progress progress::-webkit-progress-value { background: url('/assets/themes/xp/qq2008/progress-track.png') center/155px 9px no-repeat; }
+.oo-login-progress p { margin: 8px 0 16px; font-size: 12px; }
+.oo-login-progress .oo-progress-cancel { min-width: 90px; width: 90px; height: 26px; color: transparent; background: url('/assets/themes/xp/qq2008/progress-cancel-normal.png') center/100% 100%; }
+.oo-login-progress .oo-progress-cancel:hover { background-image: url('/assets/themes/xp/qq2008/progress-cancel-hover.png'); }
+.oo-login-progress .oo-progress-cancel:active { background-image: url('/assets/themes/xp/qq2008/progress-cancel-pressed.png'); }
+.oo-progress-tagline { margin-top: auto; padding-top: 26px; font-size: 11px; color: #b80000; }
+.oo-native-notice-shade { position: absolute; z-index: 100; inset: 0; display: flex; align-items: center; justify-content: center; padding: 8px; }
+.oo-native-notice { width: 285px; max-width: 100%; border: 3px solid #6db9e9; background: #a9d5f4; color: #000; }
+.oo-native-notice > header { height: 24px; display: flex; gap: 5px; align-items: center; color: #0b5b98; padding: 0 3px 3px; background: url('/assets/themes/xp/qq2008/frame-top.png') center/100% 100%; }
+.oo-native-notice > div { display: flex; align-items: center; gap: 12px; min-height: 70px; background: #f2fcff; padding: 12px; }
+.oo-native-notice p { margin: 0; overflow-wrap: anywhere; line-height: 18px; }
+.oo-native-notice > footer { padding: 0 10px 10px; background: #f2fcff; display: flex; justify-content: center; }
+
+/* Original main-panel header and lower button rail, composed around live data. */
+.oo-main-panel { display: flex; flex-direction: column; background: #6ac9f7; }
+.oo-user-summary { position: relative; flex: 0 0 74px; display: flex; gap: 7px; padding: 11px 8px 8px; align-items: flex-start; background-image: url('/assets/themes/xp/qq2008/main-header-left.png'), url('/assets/themes/xp/qq2008/main-header-right.png'); background-position: left top, right top; background-size: 63px 74px, calc(100% - 60px) 74px; background-repeat: no-repeat; }
+.oo-user-summary > .oo-client-avatar { border: 1px solid #9bd6f5; margin-top: 1px; }
+.oo-user-summary > div { min-width: 0; }
+.oo-user-summary > div > span { display: block; padding: 2px 0 0 16px; font-size: 11px; }
+.oo-user-summary > div > small { display: block; color: #316a8a; font-size: 10px; padding: 1px 0 0 16px; }
+.oo-user-status { display: flex; align-items: center; gap: 2px; border: 0; background: none; padding: 0; color: #103858; height: 18px; white-space: nowrap; }
+.oo-panel-sun { position: absolute; right: 5px; top: 8px; width: 36px; height: 36px; }
+.oo-main-presence-menu { top: 30px; left: 57px; }
+.oo-disconnected-strip { display: flex; gap: 4px; align-items: center; justify-content: space-between; flex: none; padding: 4px 6px; background: #ffffdf; border-block: 1px solid #cabc8d; color: #645d3f; font-size: 11px; }
+.oo-disconnected-strip button { border: 0; color: #15549c; background: none; font-size: 11px; text-decoration: underline; }
+.oo-main-search { display: flex; align-items: center; flex: 0 0 21px; margin: 0 4px 4px; border: 1px solid #8dbed8; border-radius: 11px; overflow: hidden; background: #f8ffff; }
+.oo-main-search > input { flex: 1; min-width: 0; width: 100%; height: 19px; border: 0; background: transparent; color: #1a435a; padding-left: 7px; font-size: 11px; }
+.oo-main-search > button { display: grid; place-items: center; width: 23px; height: 19px; padding: 0; border: 0; background: transparent; }
+.oo-roster-body { display: flex; flex: 1 1 0; min-height: 0; gap: 0; padding: 0 2px 0 0; }
+.oo-client-sidebar { flex: 0 0 28px; display: flex; flex-direction: column; gap: 0; }
+.oo-client-sidebar > button { display: grid; place-items: center; width: 28px; height: 35px; padding: 1px; border: 0; background: url('/assets/themes/xp/qq2008/main-side-normal.png') center/100% 100%; }
+.oo-client-sidebar > button.selected, .oo-client-sidebar > button:hover:not(:disabled) { background-image: url('/assets/themes/xp/qq2008/main-side-selected.png'); }
+.oo-client-sidebar > button:disabled { opacity: 1; }
+.oo-roster-content { display: flex; flex-direction: column; flex: 1; min-width: 0; min-height: 0; border: 1px solid #a4dbf4; background: #fff; overflow: hidden; }
+.oo-roster-title { display: flex; justify-content: center; align-items: center; flex: 0 0 24px; padding: 2px 4px; gap: 4px; color: #154669; background: url('/assets/themes/xp/qq2008/roster-tab-normal.png') center/100% 100%; }
+.oo-roster-title > .oo-penguin { display: none; }
+.oo-roster-scroll { flex: 1; min-height: 0; overflow: auto; padding: 2px 0; }
+.oo-friend-group { display: flex; align-items: center; width: 100%; height: 24px; gap: 4px; padding: 2px 3px; border: 0; background: transparent; color: #214963; font-size: 12px; text-align: left; }
+.oo-friend-group:hover { background: #e1f1fc; }
+.oo-group-arrow { display: inline-flex; align-items: center; justify-content: center; width: 12px; }
+.oo-friend-group > span:last-child { font-size: 11px; }
+.oo-friend-row { width: 100%; display: flex; align-items: center; gap: 5px; min-height: 49px; padding: 5px 3px 5px 11px; border: 1px solid transparent; background: none; color: #7c7c7c; text-align: left; }
+.oo-friend-row.selected, .oo-friend-row:hover { background: #d3eaf8; border-color: #a7cee2; }
+.oo-friend-row > span:nth-child(2) { min-width: 0; }
+.oo-friend-row b { display: block; font-weight: normal; }
+.oo-friend-row small { display: block; font-size: 11px; color: #949494; padding-top: 2px; }
+.oo-unread-count { display: grid; place-items: center; margin-left: auto; min-width: 16px; height: 16px; padding: 0 3px; border: 1px solid #b97d27; color: #814f13; background: #ffe9a3; font-size: 10px; }
+.oo-avatar-unread { animation: ooUnread 1s steps(1) infinite; }
+@keyframes ooUnread { 0%,50% { visibility: visible; } 51%,100% { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .oo-avatar-unread { animation: none; outline: 2px solid #e5b54b; } }
+.oo-roster-empty { padding: 8px; color: #7b8f9a; font-size: 11px; }
+.oo-roster-tabs { display: flex; flex-direction: column; flex: none; }
+.oo-roster-tabs > button { height: 22px; border: 0; color: #154669; text-align: center; padding: 1px 3px; font-size: 11px; background: url('/assets/themes/xp/qq2008/roster-tab-normal.png') center/100% 100%; }
+.oo-roster-tabs > button:hover, .oo-roster-tabs > button[aria-pressed="true"] { background-image: url('/assets/themes/xp/qq2008/roster-tab-hover.png'); }
+.oo-main-footer { display: flex; align-items: flex-start; position: relative; flex: 0 0 62px; gap: 4px; padding: 5px 4px 27px 43px; background: url('/assets/themes/xp/qq2008/main-footer.png') center/100% 100%; }
+.oo-main-footer button { display: flex; align-items: center; border: 0; background: none; padding: 0 2px; color: #154669; gap: 2px; font-size: 11px; }
+.oo-main-footer .oo-main-menu-trigger { position: absolute; bottom: 0; left: 0; width: 43px; height: 30px; background: url('/assets/themes/xp/qq2008/menu-normal.png') center/100% 100%; }
+.oo-main-footer .oo-main-menu-trigger:hover { background-image: url('/assets/themes/xp/qq2008/menu-hover.png'); }
+.oo-main-footer .oo-main-menu-trigger:active { background-image: url('/assets/themes/xp/qq2008/menu-pressed.png'); }
+.oo-menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.oo-footer-decor { display: flex; align-items: center; gap: 3px; height: 20px; }
+.oo-main-footer .oo-find-button { position: absolute; bottom: 6px; right: 10px; }
+.oo-main-menu { bottom: 30px; left: 0; }
+.oo-contact-menu { top: 181px; left: 50px; }
+.oo-main-status { display: flex; gap: 4px; align-items: center; flex: 0 0 18px; padding: 1px 5px; font-size: 10px; color: #31678d; background: #bce7fa; }
+.oo-main-status > span:last-child:not(.oo-presence-dot) { margin-left: auto; }
+
+/* Original IM skin: live text and controls sit on the native artwork. */
+.oo-chat.oo-client.oo-conversation { display: flex; flex-direction: column; padding: 0 3px 3px; background: #a9d5f4; color: #154669; }
+.oo-conversation .oo-tabs { display: flex; align-items: stretch; position: relative; flex: 0 0 21px; height: 21px; margin: 0 -3px; padding: 0 0 0 5px; border: 0; background: url('/assets/themes/xp/qq2008/chat-tabbar.png') center/100% 100%; }
+.oo-conversation .oo-tabs > button { padding: 1px 10px; min-width: 44px; border: 0; border-radius: 0; color: #154669; background: none; box-shadow: none; font-size: 12px; }
+.oo-conversation .oo-tabs > button.selected { margin: 0; padding-top: 1px; border: 0; color: #154669; background: url('/assets/themes/xp/qq2008/chat-tab-selected.png') center/100% 100%; font-weight: normal; }
+.oo-conversation .oo-tabs > button:disabled { color: #154669; text-shadow: none; opacity: 1; }
+.oo-chat-tools-menu { left: 130px; top: 21px; }
+.oo-conversation .oo-chat-toolbar { display: flex; align-items: center; flex: 0 0 40px; height: 40px; gap: 1px; padding: 1px 2px; margin: 0 -3px; border: 0; background: url('/assets/themes/xp/qq2008/chat-toolbar.png') center/100% 100%; }
+.oo-conversation .oo-chat-toolbar > button { display: flex; align-items: center; min-width: 0; height: 34px; padding: 1px 4px; gap: 3px; border: 1px solid transparent; background: none; color: #154669; font-size: 12px; white-space: nowrap; box-shadow: none; }
+.oo-conversation .oo-chat-toolbar > button:disabled { opacity: 1; text-shadow: none; }
+.oo-conversation .oo-contact-row { display: flex; align-items: center; flex: 0 0 27px; margin: 3px 0 0; height: 27px; padding: 1px 4px; gap: 5px; border: 0; background: url('/assets/themes/xp/qq2008/chat-contactbar.png') center/100% 100%; }
+.oo-contact-row small { color: #647d8d; font-size: 11px; }
+.oo-chat-date { margin-left: auto; color: #31678d; font: 10px/15px var(--xp-font); }
+.oo-chat-connection { flex: none; padding: 3px 5px; background: #fffde4; border-bottom: 1px solid #cabc8d; font-size: 11px; color: #746948; }
+.oo-conversation .oo-workspace { display: flex; min-height: 0; min-width: 0; flex: 1 1 0; padding-top: 0; gap: 4px; }
+.oo-conversation .oo-main-col { position: relative; flex: 1 1 0; display: flex; flex-direction: column; min-height: 0; min-width: 0; }
+.oo-conversation .oo-history { flex: 1 1 0; min-height: 40px; min-width: 0; overflow: auto; padding: 5px 4px 4px; border: 1px solid #76abd3; background: #fff; color: #000; user-select: text; scrollbar-gutter: stable; }
+.oo-conversation .oo-message { margin: 0 0 5px; padding: 0; font-size: 12px; line-height: 16px; }
+.oo-conversation .oo-message > header { display: flex; align-items: baseline; gap: 8px; margin: 0; padding: 0; color: #0000d0; font-size: 12px; font-weight: normal; line-height: 16px; white-space: pre-wrap; }
+.oo-conversation .oo-message.self > header { color: #008040; }
+.oo-conversation .oo-message > p { margin: 0; padding: 0 0 0 12px; color: #000; line-height: 16px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.oo-message time { font: 11px/16px var(--xp-font); }
+.oo-conversation .oo-history-divider { margin: 5px 0 6px; padding-top: 3px; border-top: 1px solid #d9e3e9; color: #808080; font-size: 10px; line-height: 15px; }
+.oo-delivery { display: block; margin-left: 12px; color: #87919a; font-size: 10px; line-height: 15px; }
+.oo-delivery.failed { color: #b54128; }
+.oo-conversation .oo-format-bar { display: flex; align-items: center; position: relative; flex: 0 0 25px; min-width: 0; padding: 1px 0; height: 25px; background: url('/assets/themes/xp/qq2008/chat-formatbar.png') center/100% 100%; }
+.oo-conversation .oo-format-bar > button { display: grid; place-items: center; width: 22px; height: 22px; padding: 1px; border: 1px solid transparent; border-radius: 0; background: none; color: #154669; box-shadow: none; }
+.oo-conversation .oo-format-bar > button:disabled { opacity: 1; }
+.oo-conversation .oo-format-bar > button:hover:not(:disabled) { border-color: #87a4c5; background: #b7d6f5; }
+.oo-conversation .oo-format-bar > .oo-font-tool { text-decoration: none; }
+.oo-format-spacer { flex: 1; }
+.oo-conversation .oo-format-bar > .oo-history-toggle { width: auto; padding: 1px 4px; min-width: 76px; white-space: nowrap; color: #154669; font-size: 11px; }
+.oo-conversation .oo-compose-input { display: block; flex: 0 0 78px; width: 100%; min-height: 40px; height: 78px; padding: 3px 4px; border: 1px solid #76abd3; border-radius: 0; resize: none; outline: none; background: #fff; color: #000; font: 12px/16px var(--xp-font); user-select: text; }
+.oo-compose-popup { bottom: 24px; left: 0; }
+.oo-font-popup { display: flex; align-items: center; gap: 8px; padding: 7px; flex-wrap: wrap; width: 275px; }
+.oo-font-popup label { display: flex; align-items: center; gap: 3px; white-space: nowrap; }
+.oo-font-popup select { height: 21px; font-size: 11px; padding: 1px; }
+.oo-font-popup .xp-button { margin-left: auto; min-width: 49px; height: 22px; font-size: 11px; }
+.oo-face-popup { display: grid; grid-template-columns: repeat(3,32px); gap: 3px; padding: 5px; min-width: 0; left: 21px; }
+.oo-face-popup > button { display: grid; place-items: center; width: 32px; height: 30px; padding: 2px; border: 1px solid transparent; background: #fff; }
+.oo-face-popup > button:hover { background: #fff6ca; border-color: #d6bf75; }
+.oo-conversation .oo-side-col.oo-client-shows { flex: 0 0 125px; padding: 0; display: flex; flex-direction: column; gap: 3px; overflow: hidden; }
+.oo-client-show { min-height: 0; flex: 1; display: flex; flex-direction: column; border: 1px solid #8bbcd9; background: #d7f1fb; overflow: hidden; }
+.oo-client-show > header { display: flex; align-items: center; gap: 4px; flex: 0 0 21px; height: 21px; padding: 1px 4px; font-size: 11px; background: url('/assets/themes/xp/qq2008/show-heading.png') center/100% 100%; color: #154669; }
+.oo-client-show-stage { display: flex; flex: 1; min-height: 0; align-items: center; justify-content: center; background: #dffaff; overflow: hidden; }
+.oo-client-show-stage > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.oo-client-history { flex: 0 0 173px; display: flex; flex-direction: column; min-height: 0; background: #f7fcff; border: 1px solid #8bbcd9; overflow: hidden; }
+.oo-client-history > header { display: flex; justify-content: space-between; padding: 3px 5px; border-bottom: 1px solid #b4d3e4; background: url('/assets/themes/xp/qq2008/show-heading.png') center/100% 100%; font-size: 11px; }
+.oo-client-history > header button { border: 0; background: none; color: #376781; font-size: 15px; line-height: 15px; }
+.oo-client-history > input { min-width: 0; width: calc(100% - 6px); margin: 3px; flex: 0 0 21px; height: 21px; font-size: 11px; }
+.oo-client-history > div { flex: 1; min-height: 0; overflow: auto; padding: 4px; user-select: text; }
+.oo-client-history > footer { display: block; flex: 0 0 20px; padding: 2px 5px; border-top: 1px solid #c3dbe8; color: #597e94; background: #e8f4fb; font-size: 11px; }
+.oo-conversation .oo-chat-footer { display: flex; justify-content: flex-end; align-items: center; gap: 7px; flex: 0 0 31px; min-height: 31px; height: 31px; padding: 4px 2px 1px; border: 0; background: transparent; color: #154669; }
+.oo-chat-footer > span { flex: 1; min-width: 0; font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.oo-chat-footer .xp-button { min-width: 64px; height: 23px; padding: 1px 8px; }
+.oo-send-split { position: relative; display: flex; flex: none; }
+.oo-send-split .oo-send-default { min-width: 64px; background-image: url('/assets/themes/xp/qq2008/button-default.png'); }
+.oo-send-split .oo-send-arrow { display: grid; place-items: center; min-width: 17px; padding: 1px 3px; }
+.oo-send-menu { bottom: 25px; right: 0; }
+.oo-phrase-menu { bottom: 24px; left: 66px; max-width: min(290px,calc(100% - 70px)); max-height: 200px; overflow-y: auto; }
+.oo-phrase-preview { display:flex; flex:0 0 22px; align-items:center; gap:0; padding:0 5px; border-inline:1px solid #76abd3; background:#f4faff; overflow:hidden; }
+.oo-phrase-preview > span { flex: none; font: 11px/17px var(--xp-font); color: #547184; }
+.oo-client .oo-phrase-preview button { padding:0 6px; font:12px/17px var(--xp-font); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; color:#174f90; }
+.oo-client .oo-phrase-preview button + button { border-left:1px solid #c3d8e9; }
+.oo-client .oo-phrase-preview button:hover { text-decoration:underline; }
+.oo-conversation .oo-phrase-preview + textarea.oo-compose-input { flex-basis:56px; height:56px; }
+.oo-conversation .oo-format-bar > .oo-phrase-trigger { width: auto; display: flex; gap: 3px; padding: 1px 5px; font-size: 11px; }
+.oo-phrase-menu > button { white-space: normal; text-align: left; line-height: 18px; }
+.oo-chat-local-notice { position: absolute; left: 3px; right: 3px; bottom: 79px; padding: 4px 24px 4px 5px; background: #ffffdf; border: 1px solid #bcae70; color: #695e36; font-size: 11px; }
+.oo-chat-local-notice button { position: absolute; top: 2px; right: 3px; border: 0; background: none; color: #7a6d4f; font-size: 15px; }
+
+/* Conversation data shares the original roster, toolbar and heading artwork. */
+.oo-roster-unread { flex: none; margin: 0 4px 4px; border: 1px solid #a4cce2; background: #f4fbff; }
+.oo-roster-unread > button { display: flex; align-items: center; width: 100%; min-height: 22px; gap: 4px; padding: 2px 5px; border: 0; background: transparent; text-align: left; font-size: 11px; color: #164e78; }
+.oo-roster-unread > button:hover, .oo-roster-unread > button:focus-visible { background: #d3eaf8; }
+.oo-roster-unread > button > span { flex: 1; }
+.oo-roster-unread > button > b { font-size: 10px; font-weight: normal; }
+.oo-roster-group-icon { display: grid; place-items: center; flex: none; width: 32px; height: 32px; }
+.oo-friend-row.online { color: #173f5b; }
+.oo-friend-row.online small { color: #557d93; }
+.oo-group-members { display: flex; flex-direction: column; flex: 0 0 125px; min-height: 0; border: 1px solid #8bbcd9; background: #f3fbff; overflow: hidden; }
+.oo-group-members > header { display: flex; align-items: center; gap: 4px; flex: 0 0 21px; min-height: 21px; padding: 1px 4px; color: #154669; font-size: 11px; background: url('/assets/themes/xp/qq2008/show-heading.png') center/100% 100%; }
+.oo-group-members > ul { flex: 1; min-height: 0; margin: 0; padding: 4px 3px; overflow: auto; list-style: none; }
+.oo-group-members li { display: flex; align-items: center; gap: 4px; min-height: 29px; padding: 3px 1px; color: #174367; white-space: nowrap; }
+.oo-group-members li > span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.oo-group-members li.offline { color: #8797a2; }
+.oo-group-members .oo-client-avatar { border-color: #b0d2e6; }
+.oo-group-members .oo-presence-dot { width: 13px; height: 13px; }
+.oo-conversation .oo-chat-toolbar > button:hover:not(:disabled) { background: #c7e9fb; border-color: #8dbed8; }
+.oo-quick-replies { display: flex; flex: none; flex-wrap: wrap; gap: 3px; padding: 3px 2px; border-inline: 1px solid #76abd3; background: #edf9ff; }
+.oo-quick-replies > .xp-button { flex: 0 1 auto; min-width: 0; height: auto; min-height: 22px; padding: 1px 6px; font-size: 11px; white-space: normal; text-align: left; }
+.oo-file-transfer { display: flex; align-items: flex-start; gap: 6px; margin: 3px 2px 4px 12px; padding: 5px; border: 1px solid #b7d6e9; background: #f5fbff; color: #17486b; overflow-wrap: anywhere; }
+.oo-file-transfer > img { margin-top: 2px; object-fit: contain; }
+.oo-file-transfer > div { flex: 1; min-width: 0; }
+.oo-file-transfer b, .oo-file-transfer small, .oo-file-transfer div > span { display: block; font-weight: normal; font-size: 11px; line-height: 16px; }
+.oo-file-transfer small { color: #697f8c; font-size: 10px; }
+.oo-file-transfer.failed div > span { color: #ad4328; }
+.oo-file-transfer.pending { border-color: #77a6d0; background: #ecf6ff; }
+.oo-file-transfer.cancelled { background: #f6f6f6; border-color: #ccc; }
+.oo-file-transfer.cancelled div > span { color: #6a5651; }
+.oo-file-transfer.sent div > span { color: #286433; }
+.oo-file-transfer progress { display: block; width: 100%; height: 8px; margin-top: 3px; appearance: none; border: 1px solid #9dcae0; background: #fff; }
+.oo-file-transfer progress:indeterminate { background: repeating-linear-gradient(90deg,#46a756 0 7px,#fff 7px 9px) 0 0 / 45px 100% no-repeat #fff; animation: ooTransfer 1s linear infinite; }
+.oo-file-transfer progress:indeterminate::-webkit-progress-bar { background: transparent; }
+@keyframes ooTransfer { from { background-position: -45px 0; } to { background-position: calc(100% + 45px) 0; } }
+@media (prefers-reduced-motion: reduce) { .oo-file-transfer progress:indeterminate { animation: none; background-position: center; } }
+.oo-file-transfer > .oo-client-link { flex: none; margin-left: auto; padding: 3px 5px; border: 1px solid #8ebce0; background: #fafdff; font-size: 11px; }
+.oo-conversation.oo-dragging-file .oo-history { outline: 2px solid #316ac5; outline-offset: -3px; }
+.oo-login-network .oo-client-link { margin-left: 4px; text-decoration: underline; }
+.oo-main-col > .oo-back-to-latest { position: absolute; bottom: 108px; right: 19px; display: flex; gap: 6px; align-items: center; min-height: 20px; padding: 1px 6px; border: 1px solid #bcae70; background: #ffffdf; color: #164e78; font: 11px/16px var(--xp-font); }
+.oo-main-col > .oo-back-to-latest:hover { text-decoration: underline; background: #fff4bf; }
+.oo-group-members li > button { display: flex; align-items: center; gap: 4px; width: 100%; min-width: 0; border: 0; padding: 0; background: transparent; color: inherit; font: inherit; }
+.oo-group-members li > button:hover, .oo-group-members li > button:focus { background: #d3eaf8; outline: 1px solid #a7cee2; }
+.oo-group-members li > button > span:nth-child(2) { flex: 1; text-align: left; }

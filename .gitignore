@@ -1,0 +1,25 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.DS_Store
+**/.DS_Store
+*.DS_Store
+.pnpm-store/
+生图api/shengtu.rtf
+.tools/
+__pycache__/
+*.pyc
+
+# 大体积发布产物、视频与本地证据不进入公开仓库
+artifacts/
+
+# 只保留素材来源记录和清单；原始音频、照片、语音与 XP 原始提取目录留在本地
+assets/source/audio/
+assets/source/music/
+assets/source/photos/
+assets/source/voice/
+assets/source/themes/xp/raw/
+assets/source/themes/xp/bliss-source.png
+public/assets/themes/xp/fonts-original/
+要求/assets/

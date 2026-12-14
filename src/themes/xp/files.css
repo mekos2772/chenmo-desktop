@@ -1,0 +1,208 @@
+/* File applications use the native XP client-area density at a 1024 × 768 logical desktop. */
+.explorer-app,
+.mycomputer-app,
+.recycle-app {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #ece9d8;
+  color: #000;
+  font: 12px/16px var(--xp-font);
+}
+.explorer-app button,
+.mycomputer-app button,
+.recycle-app button,
+.file-open-dialog button,
+.file-open-dialog input,
+.file-open-dialog select { font: inherit; }
+.explorer-app .app-menu-bar,
+.mycomputer-app .app-menu-bar,
+.recycle-app .app-menu-bar { flex: 0 0 21px; height: 21px; }
+.explorer-menu-edit { left: 52px; }
+.explorer-menu-view { left: 102px; }
+.explorer-app .app-menu-dropdown button { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.explorer-app .app-menu-dropdown hr,
+.mycomputer-app .app-menu-dropdown hr,
+.recycle-app .app-menu-dropdown hr,
+.explorer-app .context-menu hr { margin: 3px 2px; border: 0; border-top: 1px solid #aca899; box-shadow: 0 1px #fff; }
+.explorer-toolbar {
+  display: flex;
+  flex: 0 0 38px;
+  align-items: center;
+  gap: 1px;
+  height: 38px;
+  padding: 2px 5px;
+  background: #ece9d8;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #d4d0c8;
+}
+.explorer-toolbar .xp-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 32px;
+  padding: 2px 5px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: transparent;
+  color: #000;
+  white-space: nowrap;
+}
+.explorer-toolbar .xp-tool-btn:hover:not(:disabled) { border-color: #b5b1a3; background: #f5f4ed; box-shadow: inset 1px 1px #fff; }
+.explorer-toolbar .xp-tool-btn:active:not(:disabled) { border-color: #9d9b91; background: #dedbd0; box-shadow: inset 1px 1px #c3c0b4; }
+.explorer-toolbar .xp-tool-btn:disabled { color: #aca899; }
+.explorer-toolbar .xp-tool-btn:disabled img { filter: grayscale(1); opacity: .5; }
+.explorer-toolbar .explorer-icon-tool { width: 32px; padding: 2px; }
+.explorer-back small { margin-left: 2px; font: 9px Arial, sans-serif; }
+.explorer-tool-separator { flex: 0 0 2px; height: 28px; margin: 0 4px; border-left: 1px solid #d0cdbf; border-right: 1px solid #fff; }
+.explorer-addressbar {
+  display: flex;
+  flex: 0 0 25px;
+  align-items: center;
+  gap: 5px;
+  height: 25px;
+  padding: 1px 5px 3px;
+  border-bottom: 1px solid #d4d0c8;
+  background: #ece9d8;
+}
+.explorer-addressbar .address-label { flex: 0 0 44px; color: #555; }
+.explorer-addressbar .address-box {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 3px;
+  height: 21px;
+  min-width: 0;
+  padding-left: 3px;
+  border: 1px solid #7f9db9;
+  background: #fff;
+}
+.explorer-addressbar .address-box > span:not(.address-dropdown) { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.explorer-addressbar .address-dropdown { display: block; flex: 0 0 17px; align-self: stretch; margin: 1px; border: 0; background: url('/assets/themes/xp/luna-original/combo-button-normal.png') center/100% 100% no-repeat; color: transparent; font-size: 0; }
+.explorer-addressbar .address-go { display: inline-flex; align-items: center; gap: 3px; height: 21px; padding: 0 1px 0 3px; border: 0; background: transparent; color: #000; }
+.explorer-body { display: flex; flex: 1; min-height: 0; overflow: hidden; }
+.xp-taskpane {
+  flex: 0 0 180px;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+  overflow: auto;
+  padding: 12px 10px;
+  /* ExplorerBar BorderFill/VertGradient, NORMALBLUE_INI original values. */
+  background: linear-gradient(180deg, rgb(140,170,230), rgb(100,135,220));
+}
+.xp-taskcard { flex: 0 0 auto; overflow: hidden; border-radius: 3px 3px 0 0; }
+.xp-taskcard > header { display: flex; align-items: center; justify-content: space-between; height: 25px; padding: 3px 8px; color: #215dc6; background: none; border: 0 solid transparent; border-image: url('/assets/themes/xp/shell-original/task-head.png') 3 106 1 3 fill / 3px 106px 1px 3px stretch; font-weight: bold; }
+.xp-taskcard > header > span { display: block; flex: none; width: 19px; height: 19px; background: url('/assets/themes/xp/shell-original/task-collapse-0.png') center/19px 19px no-repeat; }
+.xp-taskcard > div { display: flex; flex-direction: column; gap: 2px; padding: 7px 8px; border: 0 solid transparent; border-image: url('/assets/themes/xp/shell-original/task-body.png') 3 fill / 3px stretch; background: none; }
+.xp-taskcard button { display: flex; align-items: flex-start; gap: 5px; min-height: 19px; padding: 1px 0; border: 0; background: transparent; color: #215dc6; text-align: left; line-height: 17px; }
+.xp-taskcard button img { flex: 0 0 16px; margin-top: 0; }
+.xp-taskcard button:hover:not(:disabled) { color: #428eff; text-decoration: underline; }
+.xp-taskcard button:disabled { color: #7a8aa8; }
+.xp-taskcard strong { margin-bottom: 3px; overflow-wrap: anywhere; color: #000; font-weight: bold; }
+.xp-taskcard small { color: #000; font-size: 11px; line-height: 16px; }
+.explorer-pane { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; background: #fff; }
+.explorer-list { position: relative; display: flex; flex: 1; min-height: 0; overflow: auto; background: #fff; }
+.explorer-list.tile-view { flex-flow: row wrap; align-content: flex-start; align-items: flex-start; gap: 0 3px; padding: 8px 7px; }
+.file-entry { display: flex; color: #000; border: 1px solid transparent; border-radius: 0; background: transparent; text-align: left; }
+.tile-view .file-entry { flex: 0 0 83px; width: 83px; min-height: 70px; flex-direction: column; align-items: center; justify-content: flex-start; gap: 3px; margin: 0 0 4px; padding: 2px 2px 1px; }
+.file-glyph { position: relative; display: grid; place-items: center; flex: 0 0 32px; width: 32px; height: 32px; }
+.file-glyph > .shortcut-overlay { position: absolute; inset: 0; pointer-events: none; }
+.file-name { max-width: 80px; padding: 1px 2px; overflow-wrap: anywhere; line-height: 15px; text-align: center; }
+.file-entry:hover { background: transparent; }
+.tile-view .file-entry.selected .file-name,
+.tile-view .file-entry.drag-target .file-name { background: #316ac5; color: #fff; }
+.tile-view .file-entry.selected:focus .file-name { outline: 1px dotted #fff; outline-offset: -1px; }
+.tile-view .file-entry.selected .file-glyph img { filter: brightness(.8) saturate(1.15); }
+.details-header { display: grid; flex: 0 0 20px; grid-template-columns: minmax(100px,1fr) 68px 90px; height: 20px; padding: 0; color: #000; background: url('/assets/themes/xp/shell-original/list-header-background.png') repeat-x; }
+.details-header span, .recycle-column-head span { padding: 3px 5px; border: 0 solid transparent; border-image: url('/assets/themes/xp/shell-original/list-header-0.png') 3 8 4 8 fill / 3px 8px 4px 8px stretch; box-shadow: none; }
+.details-view { flex-direction: column; align-items: stretch; padding: 0; }
+.details-view .file-entry { display: grid; flex: 0 0 21px; grid-template-columns: 19px minmax(80px,1fr) 68px 90px; gap: 0; align-items: center; width: 100%; min-height: 21px; height: 21px; padding: 0 0 0 2px; }
+.details-view .file-glyph { width: 16px; height: 16px; }
+.details-view .file-name { max-width: none; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left; }
+.details-view .file-meta { padding-right: 5px; overflow: hidden; text-align: right; white-space: nowrap; }
+.details-view .file-type { overflow: hidden; text-overflow: ellipsis; padding-left: 5px; white-space: nowrap; }
+.details-view .file-entry.selected,
+.details-view .file-entry.drag-target { color: #fff; background: #316ac5; }
+.details-view .file-entry:focus { outline: 1px dotted #808080; outline-offset: -1px; }
+.empty-folder { display: block; padding: 12px; color: #666; line-height: 18px; }
+.explorer-status,
+.mycomputer-status { display: flex; flex: 0 0 21px; align-items: center; justify-content: space-between; min-width: 0; height: 21px; padding: 1px 3px; border-top: 1px solid #d4d0c8; background: #ece9d8; color: #000; font-size: 11px; }
+.explorer-status > span,
+.mycomputer-status > span { display: flex; align-items: center; gap: 4px; align-self: stretch; padding: 1px 5px; border-left: 1px solid #aca899; border-top: 1px solid #aca899; border-right: 1px solid #fff; border-bottom: 1px solid #fff; }
+.explorer-status > span:first-child,
+.mycomputer-status > span:first-child { flex: 1; min-width: 0; }
+.explorer-status > span:last-child,
+.mycomputer-status > span:last-child { flex: 0 0 108px; margin-left: 3px; }
+.explorer-app .context-menu { position: absolute; z-index: 40; min-width: 170px; padding: 2px; border: 1px solid #aca899; background: #fff; box-shadow: 2px 2px #777; }
+.explorer-app .context-menu button { display: block; width: 100%; height: 21px; padding: 1px 18px; border: 0; background: transparent; text-align: left; color: #000; }
+.explorer-app .context-menu button:hover:not(:disabled) { background: #316ac5; color: #fff; }
+.explorer-app .context-menu button:disabled { color: #aca899; }
+.explorer-app .context-menu .context-default { font-weight: bold; }
+.explorer-app .inline-dialog-shade { position: absolute; inset: 0; z-index: 45; display: grid; place-items: center; background: #ece9d855; }
+.explorer-app .inline-dialog { width: 320px; padding: 0 12px 12px; border: 2px solid #0054e3; border-radius: 6px 6px 0 0; background: #ece9d8; box-shadow: 1px 2px 3px #555; }
+.explorer-app .inline-dialog > strong { display: block; margin: 0 -12px 12px; padding: 5px 8px; color: #fff; font-family: var(--xp-caption-font); background: none; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/frame-caption-active.png') 9 35 17 28 fill / 9px 35px 17px 28px stretch; }
+.explorer-app .inline-dialog label { display: flex; gap: 7px; align-items: center; }
+.explorer-app .inline-dialog input { flex: 1; min-width: 0; height: 22px; padding: 2px 3px; border: 1px solid #7f9db9; background: #fff; font: inherit; }
+.explorer-app .inline-dialog footer { display: flex; justify-content: flex-end; gap: 7px; margin-top: 12px; }
+.mycomputer-main { flex: 1; min-width: 0; overflow: auto; padding: 10px 13px; background: #fff; }
+.drive-section-title { margin: 1px 0 8px; padding: 3px 0 4px; border-bottom: 1px solid #b9d1f1; color: #000; font-weight: bold; }
+.mycomputer-group { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0 0 15px; }
+.folder-shortcut-entry,
+.drive-entry { display: flex; align-items: center; gap: 7px; min-width: 0; padding: 3px; border: 1px solid transparent; border-radius: 0; color: #000; background: transparent; text-align: left; }
+.folder-shortcut-entry.compact-entry { flex: 0 1 175px; width: 175px; }
+.folder-shortcut-entry > span { padding: 1px 2px; }
+.folder-shortcut-entry.selected > span { background: #316ac5; color: #fff; }
+.drive-entry { flex: 0 1 300px; width: 300px; min-height: 58px; }
+.drive-label { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; padding: 1px 3px; gap: 2px; }
+.drive-label strong { font-weight: normal; }
+.drive-label small { color: #666; font-size: 11px; }
+.drive-entry.selected .drive-label { background: #316ac5; color: #fff; }
+.drive-entry.selected .drive-label small { color: #fff; }
+.system-folder-toolbar .xp-tool-btn { padding-left: 4px; padding-right: 8px; }
+.recycle-toolbar-caption { display: flex; align-items: center; gap: 6px; padding: 0 5px; }
+.recycle-list { flex: 1; min-width: 0; min-height: 0; overflow: auto; background: #fff; }
+.recycle-column-head { position: sticky; top: 0; display: grid; grid-template-columns: minmax(90px,1fr) 66px 134px; height: 20px; color: #000; background: #ece9d8; z-index: 1; }
+.recycle-column-head span { padding: 2px 5px; }
+.recycle-row { display: grid; grid-template-columns: minmax(90px,1fr) 66px 134px; align-items: center; min-height: 27px; gap: 0; padding: 1px 0; }
+.recycle-row.selected { background: #316ac5; color: #fff; }
+.recycle-name { display: flex; align-items: center; gap: 4px; padding-left: 4px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.recycle-name img { flex: 0 0 16px; }
+.recycle-size { padding-right: 5px; text-align: right; white-space: nowrap; font-size: 11px; }
+.recycle-row-actions { display: flex; justify-content: flex-end; gap: 3px; padding-right: 4px; }
+.recycle-row-actions .xp-button { min-height: 21px; height: 21px; padding: 1px 5px; font-size: 11px; }
+/* Common Open dialog: Places bar, compact list, filename/type fields and right-aligned actions. */
+.file-open-dialog { width: 548px; max-width: calc(100% - 24px); font: 12px/16px var(--xp-font); }
+.file-open-dialog .dialog-body { padding: 9px 10px 10px; }
+.file-dialog-location { display: flex; align-items: center; gap: 6px; height: 24px; margin: 0 0 7px; }
+.file-dialog-location > label { display: block; flex: 0 0 62px; margin: 0; white-space: nowrap; }
+.file-location-select { display: flex; flex: 1; align-items: center; gap: 3px; min-width: 0; height: 22px; border: 1px solid #7f9db9; background: #fff; padding-left: 3px; }
+.file-location-select select { flex: 1; min-width: 0; height: 20px; padding: 0 1px; border: 0; background: #fff; color: #000; }
+.file-dialog-tool { display: grid; flex: 0 0 24px; place-items: center; width: 24px; height: 24px; padding: 1px; border: 1px solid transparent; background: transparent; }
+.file-dialog-tool:hover:not(:disabled) { border-color: #b5b1a3; background: #f8f6ee; }
+.file-dialog-tool:disabled img { filter: grayscale(1); opacity: .4; }
+.file-dialog-browser { display: flex; height: 198px; gap: 6px; }
+.file-dialog-places { display: flex; flex: 0 0 79px; flex-direction: column; gap: 1px; padding: 3px; border: 1px solid #fff; background: #d5dcf0; }
+.file-dialog-places button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; height: 60px; padding: 2px; border: 1px solid transparent; background: transparent; color: #000; font-size: 11px; }
+.file-dialog-places button:hover { border-color: #fff; background: #e4e9f6; }
+.file-dialog-places button:active { border-color: #7d8bad; background: #c6cee3; }
+.file-dialog-list { display: flex; flex: 1; flex-direction: column; align-content: flex-start; min-width: 0; height: 198px; overflow: auto; padding: 2px; border: 1px solid #7f9db9; background: #fff; }
+.file-dialog-entry { display: flex; flex: 0 0 21px; align-items: center; gap: 5px; width: 100%; min-height: 21px; height: 21px; padding: 1px 3px; border: 1px solid transparent; border-radius: 0; background: transparent; text-align: left; color: #000; }
+.file-dialog-entry span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.file-dialog-entry.selected { background: #316ac5; color: #fff; }
+.file-dialog-entry:focus { outline: 1px dotted #888; outline-offset: -1px; }
+.file-dialog-bottom { display: flex; gap: 9px; margin-top: 9px; padding-left: 85px; }
+.file-dialog-fields { flex: 1; min-width: 0; }
+.file-open-dialog .file-dialog-fields label { display: flex; align-items: center; justify-content: flex-start; gap: 5px; margin: 0 0 6px; white-space: nowrap; color: #000; }
+.file-dialog-fields input,
+.file-dialog-fields select { flex: 1; min-width: 0; width: 100%; height: 22px; padding: 1px 3px; border: 1px solid #7f9db9; background: #fff; color: #000; }
+.file-open-dialog .dialog-actions { display: flex; flex: 0 0 75px; flex-direction: column; gap: 6px; align-items: stretch; justify-content: flex-start; margin: 0; }
+.file-open-dialog .dialog-actions button { min-width: 75px; height: 23px; min-height: 23px; padding: 1px 7px; }
+.file-open-dialog .file-dialog-error { margin: 0; padding: 2px 0 0 85px; color: #a12020; font-size: 11px; line-height: 16px; }

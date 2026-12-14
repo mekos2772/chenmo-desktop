@@ -1,0 +1,28 @@
+.photo-frame {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  place-items: center;
+  background: #16191d;
+  user-select: none;
+}
+
+.photo-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+  transform-origin: center;
+  image-rendering: auto;
+}
+
+.photo-frame[data-pan="true"] { touch-action: none; }
+.photo-frame[data-pan="true"] .photo-canvas { cursor: grab; will-change: transform; }
+.photo-frame[data-pan="true"] .photo-canvas:active { cursor: grabbing; }
+.photo-missing { padding: 1rem; color: #d7dbe0; font: 0.875rem/1.35 system-ui, sans-serif; }

@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "artifacts/xp-settings-original/build_runtime.py",
+  "sourceDescription": "Original Microsoft Windows XP SP3 x86 media GRTMPVOL_EN; PE resource parsing only, no PE execution.",
+  "sourceMediaLog": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/extraction-log.json",
+  "files": [
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/themeui-dl_/themeui.dll",
+      "sourceSha256": "f377590227e3bfc356996524ae2ff99b3eceffbc163f6ad9503b8aad24aecdb3",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 385536,
+      "resourceType": "RT_BITMAP",
+      "resourceId": 126,
+      "language": 1033,
+      "resourceSha256": "e5945cf3ce0e55755455ef27f2ea45c54f4a39dd5609397b52bc4219584e313d",
+      "path": "public/assets/themes/xp/system-original/display-monitor-frame.png",
+      "url": "/assets/themes/xp/system-original/display-monitor-frame.png",
+      "derivation": "Decode original 185x163 indexed bitmap losslessly; exact magenta #ff00ff color key becomes transparent; screen rectangle [16,17,168,129) becomes transparent for the real selected desktop preview. No other pixel changes.",
+      "width": 185,
+      "height": 163,
+      "bytes": 6020,
+      "sha256": "d4112d126de82a4f9e1c31539d27d98f4d7bafc54107618328a04c4ea4fadefb"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/themeui-dl_/themeui.dll",
+      "sourceSha256": "f377590227e3bfc356996524ae2ff99b3eceffbc163f6ad9503b8aad24aecdb3",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 385536,
+      "resourceType": "RT_BITMAP",
+      "resourceId": 126,
+      "language": 1033,
+      "resourceSha256": "e5945cf3ce0e55755455ef27f2ea45c54f4a39dd5609397b52bc4219584e313d",
+      "path": "public/assets/themes/xp/system-original/display-preview-taskbar.png",
+      "url": "/assets/themes/xp/system-original/display-preview-taskbar.png",
+      "derivation": "Lossless crop [16,121,168,129) of original monitor preview taskbar; no redraw or resampling.",
+      "width": 152,
+      "height": 8,
+      "bytes": 1624,
+      "sha256": "78346f6a80e9c565c91af224504a1a3d5760ce9f8b087177354dc034fbba5f4e"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/themeui-dl_/themeui.dll",
+      "sourceSha256": "f377590227e3bfc356996524ae2ff99b3eceffbc163f6ad9503b8aad24aecdb3",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 385536,
+      "resourceType": "RT_BITMAP",
+      "resourceId": 125,
+      "language": 1033,
+      "resourceSha256": "29dd4772372820762dbeeb970f6bb36145af194435a344dd8b98175c9dabfb43",
+      "path": "public/assets/themes/xp/system-original/display-colors-32bit.png",
+      "url": "/assets/themes/xp/system-original/display-colors-32bit.png",
+      "derivation": "Lossless decode of original 288x32 indexed display color-quality strip; no redraw, recoloring or resampling.",
+      "width": 288,
+      "height": 32,
+      "bytes": 267,
+      "sha256": "c7ed11174b352a2119c6a0e8947424495e75a2e8c607164749d5507a332d6012"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sysdm-cp_/sysdm.cpl",
+      "sourceSha256": "99bd5757aa68b6513313d97b1bf61bcc6e44f7bfae63f375b2afa47a06038067",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 300544,
+      "resourceType": "RT_BITMAP",
+      "resourceId": 1,
+      "language": 1033,
+      "resourceSha256": "e777134b8c0f715802abea054c30745ef4b2b01e9dc26cb8e55b1e568617ef58",
+      "path": "public/assets/themes/xp/system-original/system-properties.png",
+      "url": "/assets/themes/xp/system-original/system-properties.png",
+      "derivation": "Lossless decode of original 118x113 System Properties illustration; exact native corner/palette transparency color #ff01ff becomes transparent. No threshold, redraw or resampling; every other pixel is unchanged.",
+      "width": 118,
+      "height": 113,
+      "bytes": 8749,
+      "sha256": "01427ff850ad0d278c6ad6c612eb6ff936d53fdc65845d6257cb1cbaad72787b"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/timedate-cp_/timedate.cpl",
+      "sourceSha256": "ca5d2f90158313d7b827c88c0d950e95366ed2bccc5e0503268c12be8e5d48ce",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 94208,
+      "resourceType": "RT_BITMAP",
+      "resourceId": 50,
+      "language": 1033,
+      "resourceSha256": "748426b8c4cc531c0eedb501ac479f49ab1196aef4f640ac786382396cda322e",
+      "path": "public/assets/themes/xp/system-original/time-zone-map.png",
+      "url": "/assets/themes/xp/system-original/time-zone-map.png",
+      "derivation": "Decode original 356x184 BI_RLE8 bitmap without altering coastline or zone pixel indices. Apply native sea (0,0,127) / land (0,127,0) display palette: even IDs <48 plus 78/88 are sea, others land. Wrap columns by (338+480*356//1440)%356=100 pixels to center GMT+08:00, as the original applet scrolls its map; no added vector outlines, labels or markers.",
+      "width": 356,
+      "height": 184,
+      "bytes": 4734,
+      "sha256": "8b070660e229927ff6e4cfa3123d67973fe769895d6a48833b2348ee29c93693"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/desk-cp_/desk.cpl",
+      "sourceSha256": "1fb5abae69103bf477f704189d75b0395f587234bfe94f9f79961d8fe2ce55ac",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 135168,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 40,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "727f356060d53918562f516a2e2833310eca3f6da75a31d395f735c429687764"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "1d81e51cee80762342f8602a82a07b48876d100e58193bcbc04f4bf8b4b25cb2"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "a604b3339a87e3a193fcf633ba6c67b42d44006e521f32e08eef5b8110236654"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "a3c51639a7bd1b1657c6436aacff32b5c8f4ec521eb65cb3d49a3056037c93cf"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "556039bcd6844222045b7725e7611172ae34df8758fbe62f411f23b9b4b1d97b"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "d3fa4557b87d9ac2d26fa22ca69d0ab811bd07a71eb3b2540982306558edff51"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "e1a1937ecd7d08e70b8aa0c041bd2d7c92381a03c92923c594612f321a8c6d73"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "8641f75ea65fcdd9b6e16409e82443baa1a4965f1043cce2d46c10d210215f03"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "58644257da1a04420a37d360e5eb88d9cbb652a6077acc312977f2f79c906bb2"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 9,
+        "width": 16,
+        "height": 16,
+        "bpp": 32,
+        "sha256": "58644257da1a04420a37d360e5eb88d9cbb652a6077acc312977f2f79c906bb2"
+      },
+      "path": "public/assets/themes/xp/system-original/display-16.png",
+      "url": "/assets/themes/xp/system-original/display-16.png",
+      "derivation": "Decode the original native 16x16 32-bpp RT_ICON #9 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 16,
+      "height": 16,
+      "bytes": 859,
+      "sha256": "39c191c89dc6a76e67325c4c2f230ec82918951ecb02e368c37a3ad58b7c4959"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/desk-cp_/desk.cpl",
+      "sourceSha256": "1fb5abae69103bf477f704189d75b0395f587234bfe94f9f79961d8fe2ce55ac",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 135168,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 40,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "727f356060d53918562f516a2e2833310eca3f6da75a31d395f735c429687764"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "1d81e51cee80762342f8602a82a07b48876d100e58193bcbc04f4bf8b4b25cb2"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "a604b3339a87e3a193fcf633ba6c67b42d44006e521f32e08eef5b8110236654"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "a3c51639a7bd1b1657c6436aacff32b5c8f4ec521eb65cb3d49a3056037c93cf"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "556039bcd6844222045b7725e7611172ae34df8758fbe62f411f23b9b4b1d97b"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "d3fa4557b87d9ac2d26fa22ca69d0ab811bd07a71eb3b2540982306558edff51"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "e1a1937ecd7d08e70b8aa0c041bd2d7c92381a03c92923c594612f321a8c6d73"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "8641f75ea65fcdd9b6e16409e82443baa1a4965f1043cce2d46c10d210215f03"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "58644257da1a04420a37d360e5eb88d9cbb652a6077acc312977f2f79c906bb2"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 8,
+        "width": 32,
+        "height": 32,
+        "bpp": 32,
+        "sha256": "8641f75ea65fcdd9b6e16409e82443baa1a4965f1043cce2d46c10d210215f03"
+      },
+      "path": "public/assets/themes/xp/system-original/display-32.png",
+      "url": "/assets/themes/xp/system-original/display-32.png",
+      "derivation": "Decode the original native 32x32 32-bpp RT_ICON #8 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 32,
+      "height": 32,
+      "bytes": 2438,
+      "sha256": "13eb8ca2fcb906a35e4d31bb5aac594635f4429b4666b24ec00c1d9759a06ec5"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/desk-cp_/desk.cpl",
+      "sourceSha256": "1fb5abae69103bf477f704189d75b0395f587234bfe94f9f79961d8fe2ce55ac",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 135168,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 40,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "727f356060d53918562f516a2e2833310eca3f6da75a31d395f735c429687764"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "1d81e51cee80762342f8602a82a07b48876d100e58193bcbc04f4bf8b4b25cb2"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "a604b3339a87e3a193fcf633ba6c67b42d44006e521f32e08eef5b8110236654"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "a3c51639a7bd1b1657c6436aacff32b5c8f4ec521eb65cb3d49a3056037c93cf"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "556039bcd6844222045b7725e7611172ae34df8758fbe62f411f23b9b4b1d97b"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "d3fa4557b87d9ac2d26fa22ca69d0ab811bd07a71eb3b2540982306558edff51"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "e1a1937ecd7d08e70b8aa0c041bd2d7c92381a03c92923c594612f321a8c6d73"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "8641f75ea65fcdd9b6e16409e82443baa1a4965f1043cce2d46c10d210215f03"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "58644257da1a04420a37d360e5eb88d9cbb652a6077acc312977f2f79c906bb2"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 7,
+        "width": 48,
+        "height": 48,
+        "bpp": 32,
+        "sha256": "e1a1937ecd7d08e70b8aa0c041bd2d7c92381a03c92923c594612f321a8c6d73"
+      },
+      "path": "public/assets/themes/xp/system-original/display-48.png",
+      "url": "/assets/themes/xp/system-original/display-48.png",
+      "derivation": "Decode the original native 48x48 32-bpp RT_ICON #7 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 48,
+      "height": 48,
+      "bytes": 4022,
+      "sha256": "d7673f9eb2cfa166ad05a0b0f6b181267c753b1df0059bd5b6deb3abe87bed10"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/timedate-cp_/timedate.cpl",
+      "sourceSha256": "ca5d2f90158313d7b827c88c0d950e95366ed2bccc5e0503268c12be8e5d48ce",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 94208,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 200,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "c2b0552de37f270ade5260af68da9f91481babb0d4d4a18d6215c8977827e8df"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "f0b60659ef8e2dc7cb9680756c75126c269f4f4d136a964bf53acac810760abd"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "2d9a76c031035311581b115e64f1aae7023557dd15160d2f00df242ad5c4dd83"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "53848a0fd40c3bc1ecce082e867f9967847ed174963292c89f6b477fa2ab3518"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "ce8ea42514215b6de24ea33cfcd46778dd33822b99b531cbd03eef48debcc22c"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "51917aafc4ce9aa5f8d23ee1686094ad2f07eb11c8e0265619a15536e8475b2a"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "d9d2062d73e084e944724a4484eb8d7298e78443fdac97fc959b173e8e18ff27"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "d8055492e9f98accd90b2011116bdb9c51b5188b657e96e408ff4ef06e87054c"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "01887e94daa8ef3d6ba6f354bf5c9862d5052c4ef45f2002c6e856f6b9cb2a7f"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 9,
+        "width": 16,
+        "height": 16,
+        "bpp": 32,
+        "sha256": "01887e94daa8ef3d6ba6f354bf5c9862d5052c4ef45f2002c6e856f6b9cb2a7f"
+      },
+      "path": "public/assets/themes/xp/system-original/date-time-16.png",
+      "url": "/assets/themes/xp/system-original/date-time-16.png",
+      "derivation": "Decode the original native 16x16 32-bpp RT_ICON #9 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 16,
+      "height": 16,
+      "bytes": 826,
+      "sha256": "50aacec50ad0f86cd5da4d0347c3a652335b488da526f5db17bff7b8e90a60c0"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/timedate-cp_/timedate.cpl",
+      "sourceSha256": "ca5d2f90158313d7b827c88c0d950e95366ed2bccc5e0503268c12be8e5d48ce",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 94208,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 200,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "c2b0552de37f270ade5260af68da9f91481babb0d4d4a18d6215c8977827e8df"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "f0b60659ef8e2dc7cb9680756c75126c269f4f4d136a964bf53acac810760abd"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "2d9a76c031035311581b115e64f1aae7023557dd15160d2f00df242ad5c4dd83"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "53848a0fd40c3bc1ecce082e867f9967847ed174963292c89f6b477fa2ab3518"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "ce8ea42514215b6de24ea33cfcd46778dd33822b99b531cbd03eef48debcc22c"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "51917aafc4ce9aa5f8d23ee1686094ad2f07eb11c8e0265619a15536e8475b2a"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "d9d2062d73e084e944724a4484eb8d7298e78443fdac97fc959b173e8e18ff27"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "d8055492e9f98accd90b2011116bdb9c51b5188b657e96e408ff4ef06e87054c"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "01887e94daa8ef3d6ba6f354bf5c9862d5052c4ef45f2002c6e856f6b9cb2a7f"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 8,
+        "width": 32,
+        "height": 32,
+        "bpp": 32,
+        "sha256": "d8055492e9f98accd90b2011116bdb9c51b5188b657e96e408ff4ef06e87054c"
+      },
+      "path": "public/assets/themes/xp/system-original/date-time-32.png",
+      "url": "/assets/themes/xp/system-original/date-time-32.png",
+      "derivation": "Decode the original native 32x32 32-bpp RT_ICON #8 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 32,
+      "height": 32,
+      "bytes": 2290,
+      "sha256": "eb0471cf7e052fe4a0e92cd77d1f3aab3c7b767d3b63c0a89195a2fb3bc5ebd6"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/timedate-cp_/timedate.cpl",
+      "sourceSha256": "ca5d2f90158313d7b827c88c0d950e95366ed2bccc5e0503268c12be8e5d48ce",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 94208,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 200,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "c2b0552de37f270ade5260af68da9f91481babb0d4d4a18d6215c8977827e8df"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "f0b60659ef8e2dc7cb9680756c75126c269f4f4d136a964bf53acac810760abd"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "2d9a76c031035311581b115e64f1aae7023557dd15160d2f00df242ad5c4dd83"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "53848a0fd40c3bc1ecce082e867f9967847ed174963292c89f6b477fa2ab3518"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "ce8ea42514215b6de24ea33cfcd46778dd33822b99b531cbd03eef48debcc22c"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "51917aafc4ce9aa5f8d23ee1686094ad2f07eb11c8e0265619a15536e8475b2a"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "d9d2062d73e084e944724a4484eb8d7298e78443fdac97fc959b173e8e18ff27"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "d8055492e9f98accd90b2011116bdb9c51b5188b657e96e408ff4ef06e87054c"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "01887e94daa8ef3d6ba6f354bf5c9862d5052c4ef45f2002c6e856f6b9cb2a7f"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 7,
+        "width": 48,
+        "height": 48,
+        "bpp": 32,
+        "sha256": "d9d2062d73e084e944724a4484eb8d7298e78443fdac97fc959b173e8e18ff27"
+      },
+      "path": "public/assets/themes/xp/system-original/date-time-48.png",
+      "url": "/assets/themes/xp/system-original/date-time-48.png",
+      "derivation": "Decode the original native 48x48 32-bpp RT_ICON #7 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 48,
+      "height": 48,
+      "bytes": 4082,
+      "sha256": "8d843ef356008f09f18fefd2ddbcef681076dbbece399d0bec54c0b4da4a438d"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sysdm-cp_/sysdm.cpl",
+      "sourceSha256": "99bd5757aa68b6513313d97b1bf61bcc6e44f7bfae63f375b2afa47a06038067",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 300544,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 1,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "df018fb62ef4ab0b74645bb2c0b9781c71e65ac3df53ba0c9ddfc1914c2de44d"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "fa40e90eb1fd1641c80d0950d294ae9a4e517856bf8e468460536f83a373c54c"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "12c220bcbedcda1f463d4ae1c3507b813cf7dac004d1f0122b947332ec26b48a"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "a66e89b98be2750d8ee4d1b68cc37c97767ea1ff26d7bb26c581edc66d607aed"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "342a7aa33d19ba7ae9e8ac26d0fbafe617cef1a37ef71183d962b998fdfa0f3b"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "1fc8ea921ad89d48c0c68fc9043062b898bb080fcadf5ebb372eeca6ea4d952f"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "525d015918bed9db3644946276975a9d6212ca5fa9674f6ba1e44b2df209d508"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "0865636466f1c60031a23d73e52c4fc1528a3c2b1ddd8ee0e27e3dd5597f5050"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "fdcc02ee9c5ca3860514d4054f4631cc44af4db6adfbd1008a2d7434f6b4e080"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 9,
+        "width": 16,
+        "height": 16,
+        "bpp": 32,
+        "sha256": "fdcc02ee9c5ca3860514d4054f4631cc44af4db6adfbd1008a2d7434f6b4e080"
+      },
+      "path": "public/assets/themes/xp/system-original/system-16.png",
+      "url": "/assets/themes/xp/system-original/system-16.png",
+      "derivation": "Decode the original native 16x16 32-bpp RT_ICON #9 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 16,
+      "height": 16,
+      "bytes": 865,
+      "sha256": "9e03329ae3df5b3e20b1e1f173e37f381444e10b726447a26d000e9a205d843f"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sysdm-cp_/sysdm.cpl",
+      "sourceSha256": "99bd5757aa68b6513313d97b1bf61bcc6e44f7bfae63f375b2afa47a06038067",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 300544,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 1,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "df018fb62ef4ab0b74645bb2c0b9781c71e65ac3df53ba0c9ddfc1914c2de44d"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "fa40e90eb1fd1641c80d0950d294ae9a4e517856bf8e468460536f83a373c54c"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "12c220bcbedcda1f463d4ae1c3507b813cf7dac004d1f0122b947332ec26b48a"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "a66e89b98be2750d8ee4d1b68cc37c97767ea1ff26d7bb26c581edc66d607aed"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "342a7aa33d19ba7ae9e8ac26d0fbafe617cef1a37ef71183d962b998fdfa0f3b"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "1fc8ea921ad89d48c0c68fc9043062b898bb080fcadf5ebb372eeca6ea4d952f"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "525d015918bed9db3644946276975a9d6212ca5fa9674f6ba1e44b2df209d508"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "0865636466f1c60031a23d73e52c4fc1528a3c2b1ddd8ee0e27e3dd5597f5050"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "fdcc02ee9c5ca3860514d4054f4631cc44af4db6adfbd1008a2d7434f6b4e080"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 8,
+        "width": 32,
+        "height": 32,
+        "bpp": 32,
+        "sha256": "0865636466f1c60031a23d73e52c4fc1528a3c2b1ddd8ee0e27e3dd5597f5050"
+      },
+      "path": "public/assets/themes/xp/system-original/system-32.png",
+      "url": "/assets/themes/xp/system-original/system-32.png",
+      "derivation": "Decode the original native 32x32 32-bpp RT_ICON #8 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 32,
+      "height": 32,
+      "bytes": 2452,
+      "sha256": "86e85cbce937bda26f474c56defb6b4d5a64ac6242a4838a8b224a0041af79b2"
+    },
+    {
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sysdm-cp_/sysdm.cpl",
+      "sourceSha256": "99bd5757aa68b6513313d97b1bf61bcc6e44f7bfae63f375b2afa47a06038067",
+      "sourceVersion": "5.1.2600.5512",
+      "sourceBytes": 300544,
+      "resourceType": "RT_GROUP_ICON",
+      "resourceId": 1,
+      "language": 1033,
+      "resourceSha256": "ca82878ac6f8f5d26249f03257b496eebf06e2d20e02349a0b871bf92766535c",
+      "iconResources": [
+        {
+          "id": 1,
+          "width": 48,
+          "height": 48,
+          "bpp": 4,
+          "sha256": "df018fb62ef4ab0b74645bb2c0b9781c71e65ac3df53ba0c9ddfc1914c2de44d"
+        },
+        {
+          "id": 2,
+          "width": 32,
+          "height": 32,
+          "bpp": 4,
+          "sha256": "fa40e90eb1fd1641c80d0950d294ae9a4e517856bf8e468460536f83a373c54c"
+        },
+        {
+          "id": 3,
+          "width": 16,
+          "height": 16,
+          "bpp": 4,
+          "sha256": "12c220bcbedcda1f463d4ae1c3507b813cf7dac004d1f0122b947332ec26b48a"
+        },
+        {
+          "id": 4,
+          "width": 48,
+          "height": 48,
+          "bpp": 8,
+          "sha256": "a66e89b98be2750d8ee4d1b68cc37c97767ea1ff26d7bb26c581edc66d607aed"
+        },
+        {
+          "id": 5,
+          "width": 32,
+          "height": 32,
+          "bpp": 8,
+          "sha256": "342a7aa33d19ba7ae9e8ac26d0fbafe617cef1a37ef71183d962b998fdfa0f3b"
+        },
+        {
+          "id": 6,
+          "width": 16,
+          "height": 16,
+          "bpp": 8,
+          "sha256": "1fc8ea921ad89d48c0c68fc9043062b898bb080fcadf5ebb372eeca6ea4d952f"
+        },
+        {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bpp": 32,
+          "sha256": "525d015918bed9db3644946276975a9d6212ca5fa9674f6ba1e44b2df209d508"
+        },
+        {
+          "id": 8,
+          "width": 32,
+          "height": 32,
+          "bpp": 32,
+          "sha256": "0865636466f1c60031a23d73e52c4fc1528a3c2b1ddd8ee0e27e3dd5597f5050"
+        },
+        {
+          "id": 9,
+          "width": 16,
+          "height": 16,
+          "bpp": 32,
+          "sha256": "fdcc02ee9c5ca3860514d4054f4631cc44af4db6adfbd1008a2d7434f6b4e080"
+        }
+      ],
+      "selectedIconResource": {
+        "id": 7,
+        "width": 48,
+        "height": 48,
+        "bpp": 32,
+        "sha256": "525d015918bed9db3644946276975a9d6212ca5fa9674f6ba1e44b2df209d508"
+      },
+      "path": "public/assets/themes/xp/system-original/system-48.png",
+      "url": "/assets/themes/xp/system-original/system-48.png",
+      "derivation": "Decode the original native 48x48 32-bpp RT_ICON #7 using a single-frame ICO directory with its original alpha/AND mask. Choose maximum bpp explicitly; no automatic multi-frame selection, resampling or redrawing.",
+      "width": 48,
+      "height": 48,
+      "bytes": 4339,
+      "sha256": "2431569569ebe8bc43de405b20698cf0fe21885f8d7af1bc32d4094e42c141a9"
+    }
+  ]
+}

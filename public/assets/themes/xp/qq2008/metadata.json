@@ -1,0 +1,1690 @@
+{
+  "product": "Tencent QQ2008 official stable installer",
+  "archiveUrl": "https://web.archive.org/web/20100107212029id_/http://dl_dir.qq.com/qqfile/qq/QQ2008stablehij/QQ2008.exe",
+  "installerPath": "artifacts/xp-authentic-assets/reference-sources/qq2008/QQ2008-official-wayback.exe",
+  "installerSha256": "8c0866e08194efbc7867a84d2be7b4988f67aa26a67ed4a33adf56b52757bfa1",
+  "historicalProgramsExecuted": false,
+  "extraction": "7-Zip 26.06 arm64: NSIS data extraction only; duplicate-preserving -aou for default and Olympics skin entries.",
+  "skinConfig": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/Config.xml",
+  "imSkinConfig": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMSkin.ini",
+  "assets": [
+    {
+      "id": "qq-icon-16",
+      "runtimePath": "themes/xp/qq2008/qq-icon-16.png",
+      "output": "public/assets/themes/xp/qq2008/qq-icon-16.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/qq-icon-16.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQ.exe",
+      "sourceSha256": "32d4869ebcda9f78e5337248d5ff2d7e45a452f1e9972ea575b4bd3fc79f9854",
+      "resource": {
+        "type": "RT_GROUP_ICON",
+        "id": 100,
+        "language": 2052,
+        "sha256": "4699ae4b36fa5b2f44e7e50cdd42d7ee6bba308de74d11b0a48aee17f4b29e23",
+        "frame": {
+          "id": 11,
+          "width": 16,
+          "height": 16,
+          "bits": 32,
+          "sha256": "e59243a6e42f9f8584c3c0dfc0cd0562542703215c69a899184f988f2df20e77"
+        }
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "5bf521042ff8555558298dc0463dfe1b75a392bda45cabe5685b1d001efd82e2",
+      "bytes": 810,
+      "width": 16,
+      "height": 16,
+      "note": "Native original QQ2008 32bpp icon; exact declared RT_ICON decoded separately, no shortcut arrow and no redraw."
+    },
+    {
+      "id": "qq-icon-32",
+      "runtimePath": "themes/xp/qq2008/qq-icon-32.png",
+      "output": "public/assets/themes/xp/qq2008/qq-icon-32.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/qq-icon-32.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQ.exe",
+      "sourceSha256": "32d4869ebcda9f78e5337248d5ff2d7e45a452f1e9972ea575b4bd3fc79f9854",
+      "resource": {
+        "type": "RT_GROUP_ICON",
+        "id": 100,
+        "language": 2052,
+        "sha256": "4699ae4b36fa5b2f44e7e50cdd42d7ee6bba308de74d11b0a48aee17f4b29e23",
+        "frame": {
+          "id": 10,
+          "width": 32,
+          "height": 32,
+          "bits": 32,
+          "sha256": "1c74831d6bf23ad14e62e4f4e3d7c90f313f3a0ad8a13c88282d52d6580d47b8"
+        }
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "6025b576c32c04b639b07b0e0e7b40f724c25f49deb42a02cdfbffae46a8612b",
+      "bytes": 2213,
+      "width": 32,
+      "height": 32,
+      "note": "Native original QQ2008 32bpp icon; exact declared RT_ICON decoded separately, no shortcut arrow and no redraw."
+    },
+    {
+      "id": "qq-icon-48",
+      "runtimePath": "themes/xp/qq2008/qq-icon-48.png",
+      "output": "public/assets/themes/xp/qq2008/qq-icon-48.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/qq-icon-48.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQ.exe",
+      "sourceSha256": "32d4869ebcda9f78e5337248d5ff2d7e45a452f1e9972ea575b4bd3fc79f9854",
+      "resource": {
+        "type": "RT_GROUP_ICON",
+        "id": 100,
+        "language": 2052,
+        "sha256": "4699ae4b36fa5b2f44e7e50cdd42d7ee6bba308de74d11b0a48aee17f4b29e23",
+        "frame": {
+          "id": 7,
+          "width": 48,
+          "height": 48,
+          "bits": 32,
+          "sha256": "48e128b184b11530ff47e344c2f02017654896335d841740c3cff03ca5c59169"
+        }
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "b35360f400da6f4a6759f0f9bb86a3e9a3da40b16c608cfdce471753c9dd36b1",
+      "bytes": 3961,
+      "width": 48,
+      "height": 48,
+      "note": "Native original QQ2008 32bpp icon; exact declared RT_ICON decoded separately, no shortcut arrow and no redraw."
+    },
+    {
+      "id": "login-banner",
+      "runtimePath": "themes/xp/qq2008/login-banner.png",
+      "output": "public/assets/themes/xp/qq2008/login-banner.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/login-banner.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/LoginCtrlRes.dll",
+      "sourceSha256": "0b9bb5342ff03f39489129de8005d4e4f4758e421e8866fca7a2da7a0b85c1f0",
+      "resource": {
+        "type": 2,
+        "id": 963,
+        "language": 2052,
+        "sha256": "9810bce500e7747186faf76361a5e0f8cca6d61d9caa943148ed454375268d03",
+        "bytes": 45726
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "759395049f73406f34f19031eae1a7f30e41ae13de35f2f74501b227e3f8887e",
+      "bytes": 27636,
+      "width": 324,
+      "height": 47,
+      "note": null
+    },
+    {
+      "id": "progress-logo",
+      "runtimePath": "themes/xp/qq2008/progress-logo.png",
+      "output": "public/assets/themes/xp/qq2008/progress-logo.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/progress-logo.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 1710,
+        "language": 2052,
+        "sha256": "1c827c78cac920a5745d6dc256202b146945730bdc56aa415ecb430180113e33",
+        "bytes": 7674
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "f005005efc26a1f5a52735230a4eb35524cfe20e86c0955776544781fe6ce85e",
+      "bytes": 7568,
+      "width": 114,
+      "height": 57,
+      "note": null
+    },
+    {
+      "id": "login-body",
+      "runtimePath": "themes/xp/qq2008/login-body.png",
+      "output": "public/assets/themes/xp/qq2008/login-body.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/login-body.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/LoginCtrlRes.dll",
+      "sourceSha256": "0b9bb5342ff03f39489129de8005d4e4f4758e421e8866fca7a2da7a0b85c1f0",
+      "resource": {
+        "type": 2,
+        "id": 16101,
+        "language": 2052,
+        "sha256": "d25d1bef054f473b553e008d959a7912d60d1b8bcf0175bd551246691604bfd7",
+        "bytes": 50960
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "c00699e5bdd51ab8223c2661c59f1e11eaff89f54fd5b8f20b9bf845163575d4",
+      "bytes": 1352,
+      "width": 324,
+      "height": 154,
+      "note": null
+    },
+    {
+      "id": "progress-cancel-normal",
+      "runtimePath": "themes/xp/qq2008/progress-cancel-normal.png",
+      "output": "public/assets/themes/xp/qq2008/progress-cancel-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/progress-cancel-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 1742,
+        "language": 2052,
+        "sha256": "17b211e835f25f61147061ed0d2ee834e31de8148856c7545b12d8f00fe9beac",
+        "bytes": 2718
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "95333273513a3a09fc4a1afe2d1db567240fecea800cede70245944241a57d46",
+      "bytes": 1374,
+      "width": 90,
+      "height": 26,
+      "note": null
+    },
+    {
+      "id": "progress-cancel-hover",
+      "runtimePath": "themes/xp/qq2008/progress-cancel-hover.png",
+      "output": "public/assets/themes/xp/qq2008/progress-cancel-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/progress-cancel-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 1743,
+        "language": 2052,
+        "sha256": "663f97d835e1e0c355d3fb3732a3f25bbb1c3fcfd7872f1647fef591589df141",
+        "bytes": 2854
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "af5b6947c1f416318c03d1d76ec8fc094ac77dc72cbc1f3ee883b1a884a02848",
+      "bytes": 1626,
+      "width": 90,
+      "height": 26,
+      "note": null
+    },
+    {
+      "id": "progress-cancel-pressed",
+      "runtimePath": "themes/xp/qq2008/progress-cancel-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/progress-cancel-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/progress-cancel-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 1744,
+        "language": 2052,
+        "sha256": "ee02c4178e8f8225a30670ef322af30f96866e0bc56419b36ba68019d3447798",
+        "bytes": 2894
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "68d9f4d078a6cccc05e94013cdb2977992fbeeb5247a10f3e64df2113057899f",
+      "bytes": 1509,
+      "width": 90,
+      "height": 26,
+      "note": null
+    },
+    {
+      "id": "arrow-down",
+      "runtimePath": "themes/xp/qq2008/arrow-down.png",
+      "output": "public/assets/themes/xp/qq2008/arrow-down.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/arrow-down.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 1514,
+        "language": 2052,
+        "sha256": "84371acd6eb93f8492a99eacfb056e49673e76834550f2e2c8e1dba15f9fb299",
+        "bytes": 3880
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ffffff",
+        "crop": [
+          4,
+          5,
+          11,
+          12
+        ]
+      },
+      "sha256": "55788bfbd7b6546e6bbf8ed06f03bd5b48e37cacc7bdb78473ede8726f542796",
+      "bytes": 112,
+      "width": 7,
+      "height": 7,
+      "note": null
+    },
+    {
+      "id": "arrow-right",
+      "runtimePath": "themes/xp/qq2008/arrow-right.png",
+      "output": "public/assets/themes/xp/qq2008/arrow-right.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/arrow-right.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": "SKINBMP",
+        "id": 2614,
+        "language": 2052,
+        "sha256": "36aaa308d05ac73af2bc13706e84d1b397ea31ae0557383fc626ce003cf3c6bb",
+        "bytes": 208
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ffffff"
+      },
+      "sha256": "38126902bc9cfee37cb4d21471990608d50ec613a8a248c87b35264314a1de45",
+      "bytes": 146,
+      "width": 9,
+      "height": 9,
+      "note": null
+    },
+    {
+      "id": "menu-check",
+      "runtimePath": "themes/xp/qq2008/menu-check.png",
+      "output": "public/assets/themes/xp/qq2008/menu-check.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/menu-check.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 300,
+        "language": 2052,
+        "sha256": "66c61d83b68d9de2699a5aad64277e1de03ade605cb76323fe5d13a3dd634c96",
+        "bytes": 324
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ffffff",
+        "crop": [
+          12,
+          0,
+          21,
+          9
+        ]
+      },
+      "sha256": "67975f83563d1ef43cb3c3e553d71fb4a7244d47eb6f84716b06d53d801d0a9a",
+      "bytes": 117,
+      "width": 9,
+      "height": 9,
+      "note": null
+    },
+    {
+      "id": "weather-sun",
+      "runtimePath": "themes/xp/qq2008/weather-sun.png",
+      "output": "public/assets/themes/xp/qq2008/weather-sun.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/weather-sun.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 2368,
+        "language": 2052,
+        "sha256": "79e32c854de5b616aca3f9d52e1171b57e218ee571d46367aab3c5f412ee842d",
+        "bytes": 70442
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "crop": [
+          40,
+          0,
+          80,
+          40
+        ]
+      },
+      "sha256": "4a642651ded5aa2436adb6e09adba894e7dd8335c01a3a187e56345375142dbd",
+      "bytes": 3006,
+      "width": 40,
+      "height": 40,
+      "note": "Native 32bpp BGRA alpha is decoded and retained, including the translucent sun rays."
+    },
+    {
+      "id": "progress-track",
+      "runtimePath": "themes/xp/qq2008/progress-track.png",
+      "output": "public/assets/themes/xp/qq2008/progress-track.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/progress-track.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QQRes.dll",
+      "sourceSha256": "9fc43b77a64a48bd33ae29067dfb5c1512b4a50388f6e92578c578e3a8dd5377",
+      "resource": {
+        "type": 2,
+        "id": 2691,
+        "language": 2052,
+        "sha256": "11897274eb550a6464a8affe58af2879387c5bc6980b9f600c1082631068fff5",
+        "bytes": 1702
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "93f45ac44b924892e8fc48f9ae9f5133b2bffec3b7602f1bb52306179e54cf09",
+      "bytes": 439,
+      "width": 155,
+      "height": 9,
+      "note": null
+    },
+    {
+      "id": "avatar-default-male",
+      "runtimePath": "themes/xp/qq2008/avatar-default-male.png",
+      "output": "public/assets/themes/xp/qq2008/avatar-default-male.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/avatar-default-male.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/NEWFACE/27.bmp",
+      "sourceSha256": "b2f262a9a47fd64c8a503192501b47660ea3a36f31f09c510c9d01f6f0499455",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "0ea0fc1e838e20fd47af98bd626049a07ad5d52f980fa996ffc3e2923cb78f22",
+      "bytes": 3243,
+      "width": 40,
+      "height": 40,
+      "note": "QQ2008 built-in male avatar 27; an account icon, not a photograph of the story contact."
+    },
+    {
+      "id": "qq-show-male",
+      "runtimePath": "themes/xp/qq2008/qq-show-male.png",
+      "output": "public/assets/themes/xp/qq2008/qq-show-male.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/qq-show-male.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/default_av_boy.gif",
+      "sourceSha256": "02fd81348b7612c52cd1683da62c41d397ec5082034256d6cace13929419dbfc",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "97ab36e438fde20b15c7b9a8704b9288e4df991726859037b1db2330ba162217",
+      "bytes": 5999,
+      "width": 140,
+      "height": 226,
+      "note": "Original full 140x226 male QQ Show placeholder. The installer calls this .gif but the payload is JPEG; decoded without cropping or repainting."
+    },
+    {
+      "id": "status-online",
+      "runtimePath": "themes/xp/qq2008/status-online.png",
+      "output": "public/assets/themes/xp/qq2008/status-online.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/status-online.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/online.ico",
+      "sourceSha256": "52b4cf2d27ed53f0f39a10153217724a41210eb5e2d283555a5396c2d57e453c",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "4151118e4391f42cba63e7e89e5b76e615689d1c2a6f6798e82a98e3b28f6d2c",
+      "bytes": 457,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "status-away",
+      "runtimePath": "themes/xp/qq2008/status-away.png",
+      "output": "public/assets/themes/xp/qq2008/status-away.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/status-away.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/leave.ico",
+      "sourceSha256": "fa862b99ba9ec1c6a182b35d317d2500fdfc92830a6e5cf94fb6f95020b7fc62",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "d071edb51828b103a2aa5639b592c74716a28ec320bb123e489e105bf6404cce",
+      "bytes": 335,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "status-busy",
+      "runtimePath": "themes/xp/qq2008/status-busy.png",
+      "output": "public/assets/themes/xp/qq2008/status-busy.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/status-busy.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/busy.ico",
+      "sourceSha256": "2766fbb6dab3b7ab4e48d857af20af259793f4cfe538f2e471db3cfb5c253625",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "ab88cd1357566dd1ff5ac3e7dc2c66ca0bc289b971c7cfe304a8a4ddd5a44c94",
+      "bytes": 378,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "status-invisible",
+      "runtimePath": "themes/xp/qq2008/status-invisible.png",
+      "output": "public/assets/themes/xp/qq2008/status-invisible.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/status-invisible.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/hide.ico",
+      "sourceSha256": "fb51427469b0f8041bb436d279eb480cb4cb38e340b218544dc1930fea2b01d0",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "0a9596229157bdca8ee75407f8cfe06d0beeeda8ec0597651da037064d0fa2ed",
+      "bytes": 402,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "status-offline",
+      "runtimePath": "themes/xp/qq2008/status-offline.png",
+      "output": "public/assets/themes/xp/qq2008/status-offline.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/status-offline.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/exit.ico",
+      "sourceSha256": "4ab5c8816f91f0660d8d692c24f3683ade8e922a50b39aca1078238c001e3f65",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "51a565c6ce3dbd978d2ff88840d2306e60094d5b2cb464b86f21a41ab8fc8ddb",
+      "bytes": 396,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "sidebar-friends",
+      "runtimePath": "themes/xp/qq2008/sidebar-friends.png",
+      "output": "public/assets/themes/xp/qq2008/sidebar-friends.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/sidebar-friends.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/FriendButton.ico",
+      "sourceSha256": "07cb607d5533311ae70237042fe3c89f3aafeac89a77434f4c05c8f3d6b2e393",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "f609bd61daab029b5d3b0b8c5426cbf789f155336fc8326fc7eff3e26d9c8f71",
+      "bytes": 822,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "sidebar-music",
+      "runtimePath": "themes/xp/qq2008/sidebar-music.png",
+      "output": "public/assets/themes/xp/qq2008/sidebar-music.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/sidebar-music.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMBigToolbarMusic.ico",
+      "sourceSha256": "1c82e3d41a701a2c92b9f127114ba2c97d2f4aa2fd9dff45ef43799ae12d0dc2",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "4cd9ac644a6dbbd1cd927fb31fdf4b001e3b71d55b365df5af8a5d09e830e91b",
+      "bytes": 1192,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "sidebar-games",
+      "runtimePath": "themes/xp/qq2008/sidebar-games.png",
+      "output": "public/assets/themes/xp/qq2008/sidebar-games.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/sidebar-games.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/GameButton.ico",
+      "sourceSha256": "77d91042b44376c019ccf7263aabddf6798a8b3e2a2f41d962e50d49eb288a8c",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "5d8bdb2a905cb81740538a37b94a19b58da987dad90fec29b2b0c2df795530ce",
+      "bytes": 774,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "sidebar-qzone",
+      "runtimePath": "themes/xp/qq2008/sidebar-qzone.png",
+      "output": "public/assets/themes/xp/qq2008/sidebar-qzone.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/sidebar-qzone.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QZONE_Bar.ico",
+      "sourceSha256": "8f21e728adf77ee3c24a650802eb5217bbb068c11592b0b8ef492cbe44ec2518",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "f8b3d50f5dc9cd9c4bffc6e2e5e08ec13f194e8bc309c9186eb0ffa23f0f8161",
+      "bytes": 1291,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "sidebar-browser",
+      "runtimePath": "themes/xp/qq2008/sidebar-browser.png",
+      "output": "public/assets/themes/xp/qq2008/sidebar-browser.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/sidebar-browser.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/TTButton.ico",
+      "sourceSha256": "fec33c8b10eceebb1c2cfd038bdc34e70256831329f77a5b501f994eea90a16d",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "da7062478dcec6ab575287ed51545f9e2f3c102dadcbf3d529f57a604f5a224a",
+      "bytes": 728,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "footer-star",
+      "runtimePath": "themes/xp/qq2008/footer-star.png",
+      "output": "public/assets/themes/xp/qq2008/footer-star.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/footer-star.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/QZONE_16.ico",
+      "sourceSha256": "5971dc56cd42feb6ad72168d0acc923c5a6ba457337152ad89e6dd05dc419c91",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "79bbd4d3dfa80055fd440cdabb7f381791fdb82f6053b3ee17e41fe249f9dd44",
+      "bytes": 344,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "footer-mail",
+      "runtimePath": "themes/xp/qq2008/footer-mail.png",
+      "output": "public/assets/themes/xp/qq2008/footer-mail.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/footer-mail.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/MailButton.ico",
+      "sourceSha256": "c41a48c42ddaea6ad271a010330a76b5d3b812f2fee86ac45a2fd3092b2a56bb",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "20bdead9f2e2ba6ed667e1bb111d431b08b286ed50563a676a95a391d2663d50",
+      "bytes": 420,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "footer-pet",
+      "runtimePath": "themes/xp/qq2008/footer-pet.png",
+      "output": "public/assets/themes/xp/qq2008/footer-pet.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/footer-pet.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/OpenPet.ico",
+      "sourceSha256": "686402b4e4f152d44cbc5fb17e67f9f129c0264ffd0d69c95665b8816dc8320b",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "70129bbe12f6bd07f01ddd997156d7189864d5f6d35375783dfd1ff03dc12dca",
+      "bytes": 847,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "footer-browser",
+      "runtimePath": "themes/xp/qq2008/footer-browser.png",
+      "output": "public/assets/themes/xp/qq2008/footer-browser.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/footer-browser.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/TTButton.ico",
+      "sourceSha256": "fec33c8b10eceebb1c2cfd038bdc34e70256831329f77a5b501f994eea90a16d",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "da7062478dcec6ab575287ed51545f9e2f3c102dadcbf3d529f57a604f5a224a",
+      "bytes": 728,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "search",
+      "runtimePath": "themes/xp/qq2008/search.png",
+      "output": "public/assets/themes/xp/qq2008/search.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/search.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/SearchButton.ico",
+      "sourceSha256": "bf923f25de6075433bd9dd3557f7250a44cfdfa902b0179bd1d33747bb38594b",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "d392103ea9753c36344e1888ae0a745e482884ecfe1e1e0e8b5b8eb7a5ff3bb9",
+      "bytes": 625,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "toolbar-sms",
+      "runtimePath": "themes/xp/qq2008/toolbar-sms.png",
+      "output": "public/assets/themes/xp/qq2008/toolbar-sms.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/toolbar-sms.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMBigToolbarMQQ.ico",
+      "sourceSha256": "bcd9e82007e4c1c3683e21d69b3f585d6d387aea615efe1858875f6203171909",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "6b43044e9a4d5a6ffda3eca25307b33fcaaff2d172862126059479e8be95e817",
+      "bytes": 991,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "toolbar-video",
+      "runtimePath": "themes/xp/qq2008/toolbar-video.png",
+      "output": "public/assets/themes/xp/qq2008/toolbar-video.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/toolbar-video.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMBigToolbarVideo.ico",
+      "sourceSha256": "38e03c35d2a9bf0fb652b65dccc49f890b93b98ef0b59b6ae211e3003a7640fc",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "f6aff766ce51713db41b81a2a3abbf644ac11e2a41cc5fc580a2e6ba93f4c64e",
+      "bytes": 981,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "toolbar-voice",
+      "runtimePath": "themes/xp/qq2008/toolbar-voice.png",
+      "output": "public/assets/themes/xp/qq2008/toolbar-voice.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/toolbar-voice.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMBigToolbarQQtalk.ico",
+      "sourceSha256": "9995ed643a70e817481f9e416eefd37f0e782ecb61dfe8e0b3831e324b160ca5",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "c59a4238872f07204d3992212cb9f64abe63335c5cd2933c757be83f96dcb4f4",
+      "bytes": 1439,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "toolbar-file",
+      "runtimePath": "themes/xp/qq2008/toolbar-file.png",
+      "output": "public/assets/themes/xp/qq2008/toolbar-file.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/toolbar-file.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMBigToolbarSendFile.ico",
+      "sourceSha256": "ba0eaa393d7ef050bf686b54ce3f362c8f54afada5870255fe957278ca0f3cb4",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "12e85a51317a41f80ba44f980fd5025358158c35cef2edf8d15e688f315eb091",
+      "bytes": 913,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "toolbar-invite",
+      "runtimePath": "themes/xp/qq2008/toolbar-invite.png",
+      "output": "public/assets/themes/xp/qq2008/toolbar-invite.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/toolbar-invite.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMBigToolbarInvite.ico",
+      "sourceSha256": "83e2d00ae59811a458c38b076cee281d2a439425b7cacc07d25db4bdf7bf7820",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "8610f7b730d0b591f2a186c6219b6fb6357f7ed4c20b76f7555e3451f90d580e",
+      "bytes": 1083,
+      "width": 24,
+      "height": 24,
+      "note": "Original ICO frame 24x24; no shortcut overlay. "
+    },
+    {
+      "id": "format-font",
+      "runtimePath": "themes/xp/qq2008/format-font.png",
+      "output": "public/assets/themes/xp/qq2008/format-font.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/format-font.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMSmallToolbarFont.ico",
+      "sourceSha256": "80911597420869b0f43f237f8f27baf383865ea4494017e47c559348aa42ebb4",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "f4a729c9f393a8f2cf2ab359b8bca46a92c40bd6bb4d7caef3b52c764b516fee",
+      "bytes": 699,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "format-face",
+      "runtimePath": "themes/xp/qq2008/format-face.png",
+      "output": "public/assets/themes/xp/qq2008/format-face.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/format-face.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMSmallToolbarFace.ico",
+      "sourceSha256": "949b9642fd7c3f5c0052cbccec83f8386773b0d1648f6323f8c2ae3c06911153",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "7239ef12cdbcd7065098d4d903747841e53bfc59ed83e621d83be57f78e2526b",
+      "bytes": 803,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "format-music",
+      "runtimePath": "themes/xp/qq2008/format-music.png",
+      "output": "public/assets/themes/xp/qq2008/format-music.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/format-music.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMSmallToolbarScene.ico",
+      "sourceSha256": "596ca60e3005320728d3043a422d4addaf5d385e735b9b50ea8fd80fe90d63a4",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "462f130752682a3ec00a5a88a90d809bcc9f3af4ededc3f9ebf02f85da630fa1",
+      "bytes": 480,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "format-shake",
+      "runtimePath": "themes/xp/qq2008/format-shake.png",
+      "output": "public/assets/themes/xp/qq2008/format-shake.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/format-shake.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMSmallToolbarShakeWin.ico",
+      "sourceSha256": "dc81537474d2accf99cee0d3ae7741714f403db6471f08a4909aac0c4eacb90f",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "bb11b0863f203ff548f4945695ac4e1a378aca1fb7a7869db275bbdf2fc386bf",
+      "bytes": 728,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "format-picture",
+      "runtimePath": "themes/xp/qq2008/format-picture.png",
+      "output": "public/assets/themes/xp/qq2008/format-picture.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/format-picture.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/IMSmallToolbarPicture.ico",
+      "sourceSha256": "d57f997fb3b4bae1c0b53296c6134e750d6f7fbf5d872649c19ef92256f0890f",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "3b64fc5b1afcb12ade390c89694b80422eb57f34395e6b227402349bb1acbf5a",
+      "bytes": 667,
+      "width": 16,
+      "height": 16,
+      "note": "Original ICO frame 16x16; no shortcut overlay. "
+    },
+    {
+      "id": "frame-top",
+      "runtimePath": "themes/xp/qq2008/frame-top.png",
+      "output": "public/assets/themes/xp/qq2008/frame-top.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/frame-top.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMBorderTop.bmp",
+      "sourceSha256": "c227cbee6e5591c054b0fa8c0170aa064563aa78bf6c95d1f2c4fb89063ba7fc",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "96e3fa953b4459cd40431ae811717d87b68eb139f38ca5913822adede70789da",
+      "bytes": 332,
+      "width": 50,
+      "height": 24,
+      "note": null
+    },
+    {
+      "id": "frame-left",
+      "runtimePath": "themes/xp/qq2008/frame-left.png",
+      "output": "public/assets/themes/xp/qq2008/frame-left.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/frame-left.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMBorderLeft.bmp",
+      "sourceSha256": "adbf45d26a863f5466753e1b1332638eb487b063cb2e0e7e5f8cb2aa025fad55",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "54c9011fe948a454b569c50c730f382525be4b31f286e37398f86588713a5c8a",
+      "bytes": 84,
+      "width": 6,
+      "height": 6,
+      "note": null
+    },
+    {
+      "id": "frame-right",
+      "runtimePath": "themes/xp/qq2008/frame-right.png",
+      "output": "public/assets/themes/xp/qq2008/frame-right.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/frame-right.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMBorderRight.bmp",
+      "sourceSha256": "299cbc6ba3b357f7cf16fb55d17224eb1bc11d1e9d8b2e23a7b0d58431e9419c",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "ade0b5ce9428a2d42e0b9f2ecb336ef537ecf016fd6d7fa29f491701f115ccca",
+      "bytes": 87,
+      "width": 6,
+      "height": 6,
+      "note": null
+    },
+    {
+      "id": "frame-bottom",
+      "runtimePath": "themes/xp/qq2008/frame-bottom.png",
+      "output": "public/assets/themes/xp/qq2008/frame-bottom.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/frame-bottom.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMBorderBottom.bmp",
+      "sourceSha256": "443432e9dcc5df4ab7143a0a037367b2762d7457d5e4e61f663ba40289acae9b",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "51071511ecda6a8190883959e7ad16e5fabe87ddeb728bb9e5968f415cac2035",
+      "bytes": 254,
+      "width": 50,
+      "height": 8,
+      "note": null
+    },
+    {
+      "id": "main-header-left",
+      "runtimePath": "themes/xp/qq2008/main-header-left.png",
+      "output": "public/assets/themes/xp/qq2008/main-header-left.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/main-header-left.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/BackgroundTitleLeft2.bmp",
+      "sourceSha256": "0eb8f6aa896de26e8fe96bd7bb860ff727460a3f205e5e5277ccae7efb404523",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "0c57a7af9688e28a6f5451f7d8ea53fad03c159ace54fe33b091f1fcc771db2a",
+      "bytes": 1019,
+      "width": 63,
+      "height": 67,
+      "note": null
+    },
+    {
+      "id": "main-header-right",
+      "runtimePath": "themes/xp/qq2008/main-header-right.png",
+      "output": "public/assets/themes/xp/qq2008/main-header-right.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/main-header-right.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/BackgroundTitleRight2.bmp",
+      "sourceSha256": "018bc6b02b5d88fc1eb978487f38b00da49601f231e559e1241ca955e742b659",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "9488062bc8c4c5d25d522d050e3f5d65a56340ec0b96b2085bdaae3815425753",
+      "bytes": 5463,
+      "width": 115,
+      "height": 67,
+      "note": null
+    },
+    {
+      "id": "main-footer",
+      "runtimePath": "themes/xp/qq2008/main-footer.png",
+      "output": "public/assets/themes/xp/qq2008/main-footer.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/main-footer.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/ToolBarBackground.bmp",
+      "sourceSha256": "5903e26c604913e7846caa4bbf09fc34b1826ecd16bd3fc99004ac51d5a50fd1",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "5d487807efc68b233cbbd942bc014582c2801b94227184fd985835d0c78355f7",
+      "bytes": 4256,
+      "width": 255,
+      "height": 68,
+      "note": null
+    },
+    {
+      "id": "main-side-selected",
+      "runtimePath": "themes/xp/qq2008/main-side-selected.png",
+      "output": "public/assets/themes/xp/qq2008/main-side-selected.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/main-side-selected.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/barback_over.bmp",
+      "sourceSha256": "c0747b483ade722ffc3abdf28d18b7c289d65d433027846b39042e63834d96e3",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "3c655f327aa16a63130b71a6c57a0bfadcefeb76d9fb001cbf8f48ec6aad04d8",
+      "bytes": 629,
+      "width": 34,
+      "height": 35,
+      "note": null
+    },
+    {
+      "id": "main-side-normal",
+      "runtimePath": "themes/xp/qq2008/main-side-normal.png",
+      "output": "public/assets/themes/xp/qq2008/main-side-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/main-side-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/barback_normal.bmp",
+      "sourceSha256": "da698e2585f2671ab4a92b452a0d4bdc8ffcefe862fe1393c87dbbf5304a696c",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "1c12db33fdfd5c57d9545afd1384040604b51600657bec20b613dadba16dbc64",
+      "bytes": 274,
+      "width": 34,
+      "height": 35,
+      "note": null
+    },
+    {
+      "id": "roster-tab-normal",
+      "runtimePath": "themes/xp/qq2008/roster-tab-normal.png",
+      "output": "public/assets/themes/xp/qq2008/roster-tab-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/roster-tab-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/FolderButton_Normal.bmp",
+      "sourceSha256": "daa59e220cc25a1f8fff8245b6a22104739bb459330df6f30411eee8bde584ab",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "09c2a5673576d1d7ce401715f94812042bbafc8266be2b025280ed42290ac266",
+      "bytes": 308,
+      "width": 30,
+      "height": 22,
+      "note": null
+    },
+    {
+      "id": "roster-tab-hover",
+      "runtimePath": "themes/xp/qq2008/roster-tab-hover.png",
+      "output": "public/assets/themes/xp/qq2008/roster-tab-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/roster-tab-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/FolderButton_Hover.bmp",
+      "sourceSha256": "8e87e4e2b593f6578da619de8dfc0324e49f4dce031a17a33a8c11091d6fc74f",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "4e802790874d977244648b5a543d72123be8b80e5bfa3cb130785e5bc2f2d013",
+      "bytes": 368,
+      "width": 30,
+      "height": 22,
+      "note": null
+    },
+    {
+      "id": "chat-toolbar",
+      "runtimePath": "themes/xp/qq2008/chat-toolbar.png",
+      "output": "public/assets/themes/xp/qq2008/chat-toolbar.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/chat-toolbar.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMBigToolBarBackground.bmp",
+      "sourceSha256": "a03b90e78b028ec64fefb6cf68d09c36292d9b9f583e7dc2b8f55b56b3200ef7",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "a97bf3d085561d715090ac2db3a656d6af004fbb4ebd9603e6fc46c516b89cdb",
+      "bytes": 3541,
+      "width": 250,
+      "height": 40,
+      "note": null
+    },
+    {
+      "id": "chat-formatbar",
+      "runtimePath": "themes/xp/qq2008/chat-formatbar.png",
+      "output": "public/assets/themes/xp/qq2008/chat-formatbar.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/chat-formatbar.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMSmallToolbarBackground.bmp",
+      "sourceSha256": "defc5191cb52309d6eccbcf4329ace0cf1a1f2b715f2b31a906e8169ad709fd0",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "97d163fc8c6d6b56b0f64936cf857600c71d9fe7460392048c5521cc2503e99c",
+      "bytes": 220,
+      "width": 22,
+      "height": 22,
+      "note": null
+    },
+    {
+      "id": "chat-contactbar",
+      "runtimePath": "themes/xp/qq2008/chat-contactbar.png",
+      "output": "public/assets/themes/xp/qq2008/chat-contactbar.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/chat-contactbar.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMFriendInfoBackground.bmp",
+      "sourceSha256": "9df050d909612448a261974b4f01ce504f7fe99eed445d33d176a4e04572a1b3",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "20f7affef0cc9adbfae7c8b933c66c822b83de41932117683020bb20ce4bd5db",
+      "bytes": 287,
+      "width": 35,
+      "height": 26,
+      "note": null
+    },
+    {
+      "id": "chat-tab-selected",
+      "runtimePath": "themes/xp/qq2008/chat-tab-selected.png",
+      "output": "public/assets/themes/xp/qq2008/chat-tab-selected.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/chat-tab-selected.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/menuBarCheck.bmp",
+      "sourceSha256": "4d0ea5202427a9f2aecee712eabe3239bdb5f9521279f1680b4072965781fdf6",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "f8e0d22785573ad531a9c203b3c5fde890070789685446d85a60cacf7861f2a4",
+      "bytes": 359,
+      "width": 40,
+      "height": 22,
+      "note": null
+    },
+    {
+      "id": "chat-tabbar",
+      "runtimePath": "themes/xp/qq2008/chat-tabbar.png",
+      "output": "public/assets/themes/xp/qq2008/chat-tabbar.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/chat-tabbar.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/menuBarBk.bmp",
+      "sourceSha256": "17a340f8423bd0d39c26e936b43ee0c982eef9c2bbfb3dc7d139fd579c1d9596",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "839a9dca4cbb34f36bb36285ae22062ba0fd024937df3fa3a5db13e7f3a0e928",
+      "bytes": 156,
+      "width": 20,
+      "height": 22,
+      "note": null
+    },
+    {
+      "id": "show-heading",
+      "runtimePath": "themes/xp/qq2008/show-heading.png",
+      "output": "public/assets/themes/xp/qq2008/show-heading.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/show-heading.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMSidebarButton_Normal.bmp",
+      "sourceSha256": "6e70e173e0fcc3769cf40813a44d106cbcd4450de16cc5c83f7ba412bbdf72fb",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "a73015381a43d74baafe9e351d73683ece58225259ea1a1aa1ee6c3267eeda98",
+      "bytes": 292,
+      "width": 50,
+      "height": 20,
+      "note": null
+    },
+    {
+      "id": "menu-normal",
+      "runtimePath": "themes/xp/qq2008/menu-normal.png",
+      "output": "public/assets/themes/xp/qq2008/menu-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/menu-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/MenuButton_Normal.bmp",
+      "sourceSha256": "1a1a527f6d081d717be2d6dea21df6c242e4a98a657c96fb49c63baab3c75d76",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "6518febd152ea251f5679d87977e9f714ff8208dd55422e90ed6a1f16c9b72f8",
+      "bytes": 2676,
+      "width": 54,
+      "height": 34,
+      "note": null
+    },
+    {
+      "id": "menu-hover",
+      "runtimePath": "themes/xp/qq2008/menu-hover.png",
+      "output": "public/assets/themes/xp/qq2008/menu-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/menu-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/MenuButton_Hover.bmp",
+      "sourceSha256": "3373de3e1e0c506eac27cb91d2ca1b485b51fd47d62f0bedf724c32f8efc0edb",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "984d76dfd38e20666fe5298cae74402d0dfd09607b388647d4681fd14a147afb",
+      "bytes": 2913,
+      "width": 54,
+      "height": 34,
+      "note": null
+    },
+    {
+      "id": "menu-pressed",
+      "runtimePath": "themes/xp/qq2008/menu-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/menu-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/menu-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/MenuButton_Down.bmp",
+      "sourceSha256": "1adaf480ee929841390836988550ecc90bf237e33a5fa015b06344f61b901de0",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "3a24356fca68d4ccc7061283f3bdd75581e55d9a0556615d7d3dbdf1c032db5c",
+      "bytes": 2926,
+      "width": 54,
+      "height": 34,
+      "note": null
+    },
+    {
+      "id": "button-normal",
+      "runtimePath": "themes/xp/qq2008/button-normal.png",
+      "output": "public/assets/themes/xp/qq2008/button-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/button-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMButton_Normal.bmp",
+      "sourceSha256": "2a487e229a3beb3c5007cda9bfc6decc82f83234266912888bc8bfedc3e17cec",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "61024220e31e7cef64fc2a9a83d496dac0943f3b0bc8c6e8a3908bd464604cec",
+      "bytes": 355,
+      "width": 45,
+      "height": 20,
+      "note": null
+    },
+    {
+      "id": "button-hover",
+      "runtimePath": "themes/xp/qq2008/button-hover.png",
+      "output": "public/assets/themes/xp/qq2008/button-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/button-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMButton_Hover.bmp",
+      "sourceSha256": "12d9c37679f9b35a1c3aaef95558ab1bbac92d3f934cbaceeadac064ca65bcb7",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "85766bf22fc6b6ea3b01e39b2292d24f0b92510c3f1219af3f102f318e6d0db2",
+      "bytes": 367,
+      "width": 45,
+      "height": 20,
+      "note": null
+    },
+    {
+      "id": "button-pressed",
+      "runtimePath": "themes/xp/qq2008/button-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/button-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/button-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMButton_Down.bmp",
+      "sourceSha256": "9db6d82da44b64f82d256e08fee98b50b5632d5170ff6aca7fb56f64c0e63466",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "64fd80083b88b69a6ab53a2e9051ef67c9e3f16646539c06f565da533d965595",
+      "bytes": 503,
+      "width": 45,
+      "height": 20,
+      "note": null
+    },
+    {
+      "id": "button-default",
+      "runtimePath": "themes/xp/qq2008/button-default.png",
+      "output": "public/assets/themes/xp/qq2008/button-default.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/button-default.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMButton_Default.bmp",
+      "sourceSha256": "9334bbccf39e41de2c88f319b83614e4fd34481a306e0304ae99665c3fa168df",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "229936078df9da55e6dee99805aaa23fefea684fe9d4e4daac5364433163c019",
+      "bytes": 387,
+      "width": 45,
+      "height": 20,
+      "note": null
+    },
+    {
+      "id": "caption-minimize-normal",
+      "runtimePath": "themes/xp/qq2008/caption-minimize-normal.png",
+      "output": "public/assets/themes/xp/qq2008/caption-minimize-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-minimize-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMMinButton_Normal.bmp",
+      "sourceSha256": "3c7d5fd03d4ca7a00d5f9f6d7071bc7a1c61eba4f172dedae1b14ac337dd4f33",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "03d63bba83983ab71c733cfbd33a783e6af9584ec781e76e9db8e06491d77ca7",
+      "bytes": 423,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-minimize-hover",
+      "runtimePath": "themes/xp/qq2008/caption-minimize-hover.png",
+      "output": "public/assets/themes/xp/qq2008/caption-minimize-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-minimize-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMMinButton_Hover.bmp",
+      "sourceSha256": "6cf36f8e252633419f5e35d2aa5b27fbc522a1b0d5cf481888b0465e98aab930",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "b1b4face66a443c19b2d40dec5b3a475fe3761a29a438adbd61d6880ed83e9b8",
+      "bytes": 437,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-minimize-pressed",
+      "runtimePath": "themes/xp/qq2008/caption-minimize-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/caption-minimize-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-minimize-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMMinButton_Down.bmp",
+      "sourceSha256": "6c32fbebc3f826ecbe4c747bbe9f8a737e5d5e3441b2ab709788e09cab2a9341",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "df69989c51868364ed0986e6d18f9af656e80113bf1406467b86d0bf1fe86045",
+      "bytes": 454,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-maximize-normal",
+      "runtimePath": "themes/xp/qq2008/caption-maximize-normal.png",
+      "output": "public/assets/themes/xp/qq2008/caption-maximize-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-maximize-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMMaxButton_Normal.bmp",
+      "sourceSha256": "24fb549890b3056ad500bcc985dd5c3570a21ed2c710b7d55e0fc08ffbec1089",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "4edc817c3c3a7d508703084470ea51a100c95e87f1f6216567aa7e67ac6921d4",
+      "bytes": 415,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-maximize-hover",
+      "runtimePath": "themes/xp/qq2008/caption-maximize-hover.png",
+      "output": "public/assets/themes/xp/qq2008/caption-maximize-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-maximize-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMMaxButton_Hover.bmp",
+      "sourceSha256": "809e488de5f2973d0ed417400007d8fc3f1efaad0fb6208b06fca9881b29af03",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "be380b824d246c9d8a42c44a1bb443abe9dd42725885f30530fcc16eab6a4cd2",
+      "bytes": 413,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-maximize-pressed",
+      "runtimePath": "themes/xp/qq2008/caption-maximize-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/caption-maximize-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-maximize-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMMaxButton_Down.bmp",
+      "sourceSha256": "5e652e9db34d96d3eb02825c9645903b9ef24b9962e35671e0d2ff4e9c0fcd4d",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "c8ddba2d120b2169f5c33646b62a479050df0a65d14db519f76f1e860b0c8562",
+      "bytes": 420,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-restore-normal",
+      "runtimePath": "themes/xp/qq2008/caption-restore-normal.png",
+      "output": "public/assets/themes/xp/qq2008/caption-restore-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-restore-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMRestoreButton_Normal.bmp",
+      "sourceSha256": "6e48cccc5375f3a64325f0e1d71a680682a0f0377066637777c3522da702135e",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "14180dfe8b88d15b016ae56e5a64beea62c95a6a109926f260e4d9cd84145519",
+      "bytes": 459,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-restore-hover",
+      "runtimePath": "themes/xp/qq2008/caption-restore-hover.png",
+      "output": "public/assets/themes/xp/qq2008/caption-restore-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-restore-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMRestoreButton_Hover.bmp",
+      "sourceSha256": "85ceb85d2083f4d00022f4c3944971ea6490314d093fcd428296c8539483d57b",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "ea9c1309407c5124a6fa2c79037e9021d688da4d75e46b9aed567f6c0f5dfed7",
+      "bytes": 455,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-restore-pressed",
+      "runtimePath": "themes/xp/qq2008/caption-restore-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/caption-restore-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-restore-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMRestoreButton_Down.bmp",
+      "sourceSha256": "3964816e94635f4bff5c698453507a84fd9267278e72e1f500ec17bceb5e89ba",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "95279a53bbee082c432532ce7acdf742aa7f0690c123d229411f502bcfa08b18",
+      "bytes": 460,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-close-normal",
+      "runtimePath": "themes/xp/qq2008/caption-close-normal.png",
+      "output": "public/assets/themes/xp/qq2008/caption-close-normal.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-close-normal.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMCloseButton_Normal.bmp",
+      "sourceSha256": "731b903001831baf8f519741f27b5e23920d164a34915a0c6370ecf49ac4c354",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "f76f650acefb7cda4585037fe982e8a14f34fbeff83a03c0c435d2f97716805f",
+      "bytes": 575,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-close-hover",
+      "runtimePath": "themes/xp/qq2008/caption-close-hover.png",
+      "output": "public/assets/themes/xp/qq2008/caption-close-hover.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-close-hover.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMCloseButton_Hover.bmp",
+      "sourceSha256": "3151c5a85241c5e16145f54ee0170ec836a615093bdc6e2d1f49bf32f0a0e29e",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "2ed598bb097a6299652e72ccce76962226b7bcf6dd7842ab01b1841fd1c507b0",
+      "bytes": 600,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "caption-close-pressed",
+      "runtimePath": "themes/xp/qq2008/caption-close-pressed.png",
+      "output": "public/assets/themes/xp/qq2008/caption-close-pressed.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/caption-close-pressed.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted-duplicates/IMCloseButton_Down.bmp",
+      "sourceSha256": "097535986ca289941377f9810d1064c011b660f83c44c847070885cf89ec0f25",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "58f3beeb84874c9db052748a659ac4ab9082194d5f7e64fccd0afd1d6c833158",
+      "bytes": 609,
+      "width": 31,
+      "height": 23,
+      "note": null
+    },
+    {
+      "id": "password-keyboard",
+      "runtimePath": "themes/xp/qq2008/password-keyboard.png",
+      "output": "public/assets/themes/xp/qq2008/password-keyboard.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/password-keyboard.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/LoginCtrlRes.dll",
+      "sourceSha256": "0b9bb5342ff03f39489129de8005d4e4f4758e421e8866fca7a2da7a0b85c1f0",
+      "resource": {
+        "type": 2,
+        "id": 16103,
+        "language": 2052,
+        "sha256": "b14d0bb461ed0ef2866f1e94dae4f25d2f11af399b69c17199903882220d44d2",
+        "bytes": 702
+      },
+      "derivation": {
+        "format": "PNG",
+        "scale": 1,
+        "colorKey": "#ff00ff"
+      },
+      "sha256": "795ac367700c66538416b0c28f38ac9f8dbb0d9ba53bc98ec4d30ba00948cd34",
+      "bytes": 563,
+      "width": 16,
+      "height": 16,
+      "note": null
+    },
+    {
+      "id": "face-smile",
+      "runtimePath": "themes/xp/qq2008/face-smile.png",
+      "output": "public/assets/themes/xp/qq2008/face-smile.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/face-smile.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/0.gif",
+      "sourceSha256": "a13508c4a175b6d972857fc2fe1e718fab4fc0d4ba5d7f4c66aa6933dfdf0824",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "2c11fe475acf8a5d7cac0d7f6e39ffd3d26c31a57f7774afdb2066276018ebe8",
+      "bytes": 1224,
+      "width": 24,
+      "height": 24,
+      "note": "First frame of the original QQ2008 emoji; the message keeps the readable bracket label."
+    },
+    {
+      "id": "face-handshake",
+      "runtimePath": "themes/xp/qq2008/face-handshake.png",
+      "output": "public/assets/themes/xp/qq2008/face-handshake.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/face-handshake.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/81.gif",
+      "sourceSha256": "f67a509dd59cde9412ca38459f2198b4d6371a73750e5a286b5155484aa67e43",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "401a7b5c5db0bdcd344d7a74045f42f6c0dc8149b1baa25c736df9dd3188af45",
+      "bytes": 1060,
+      "width": 24,
+      "height": 24,
+      "note": "First frame of the original QQ2008 emoji; the message keeps the readable bracket label."
+    },
+    {
+      "id": "face-bye",
+      "runtimePath": "themes/xp/qq2008/face-bye.png",
+      "output": "public/assets/themes/xp/qq2008/face-bye.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/face-bye.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/103.gif",
+      "sourceSha256": "2e61da6a9bf7917f35efc10b0af067d7f29348235e07e055cbde2b9fd42d74b5",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "e95cac55f1f9f12fccfd531c99a913d11fbbba4947e035744d63cd0e753d61bd",
+      "bytes": 767,
+      "width": 24,
+      "height": 24,
+      "note": "First frame of the original QQ2008 emoji; the message keeps the readable bracket label."
+    },
+    {
+      "id": "face-question",
+      "runtimePath": "themes/xp/qq2008/face-question.png",
+      "output": "public/assets/themes/xp/qq2008/face-question.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/face-question.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/32.gif",
+      "sourceSha256": "b5f4843a8a3a05a3278b81571f8c12de5f430fae882213b490d6a982cc54028b",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "d885fbc980b0ce3e6e6caa995d44c22ffa805bc52e87d1cbf59e8eb30aa3c292",
+      "bytes": 1287,
+      "width": 24,
+      "height": 24,
+      "note": "First frame of the original QQ2008 emoji; the message keeps the readable bracket label."
+    },
+    {
+      "id": "face-laugh",
+      "runtimePath": "themes/xp/qq2008/face-laugh.png",
+      "output": "public/assets/themes/xp/qq2008/face-laugh.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/face-laugh.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/13.gif",
+      "sourceSha256": "bc95034afe6f2d45474187a2f3dc75afa93299f0e1571ec75eac14ecb562d818",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "b530128671ab75c8aa3e492a7c7db66baabbd2d239860eef60dae362cfc0e096",
+      "bytes": 1187,
+      "width": 24,
+      "height": 24,
+      "note": "First frame of the original QQ2008 emoji; the message keeps the readable bracket label."
+    },
+    {
+      "id": "face-strong",
+      "runtimePath": "themes/xp/qq2008/face-strong.png",
+      "output": "public/assets/themes/xp/qq2008/face-strong.png",
+      "runtimeUrl": "/assets/themes/xp/qq2008/face-strong.png",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/qq2008/extracted/79.gif",
+      "sourceSha256": "e565d1055bf9a446e876f4db1b55a5c49f79a533bb91e34947460c5b6796b311",
+      "resource": null,
+      "derivation": {
+        "format": "PNG",
+        "scale": 1
+      },
+      "sha256": "8d1464a991140fc7e2ed9e562c92616a20499a284463cc2bf964446a58299fd6",
+      "bytes": 860,
+      "width": 24,
+      "height": 24,
+      "note": "First frame of the original QQ2008 emoji; the message keeps the readable bracket label."
+    }
+  ]
+}

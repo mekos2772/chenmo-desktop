@@ -1,0 +1,73 @@
+.power-on,.boot-black,.power-message,.boot-login,.boot-lock,.power-exit,.time-change{font:18px/1.45 'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif;color:white;user-select:none;position:absolute;inset:0;overflow:hidden;background:#000;isolation:isolate;box-sizing:border-box}
+.power-on.series-root{inset:50% auto auto 50%;color:#fff}
+.power-on:is([data-boot=power],[data-boot=kernel],[data-boot=welcome],[data-boot=update]),.power-exit,.time-change,.boot-black,.power-message{cursor:none}
+.power-exit,.time-change{z-index:9999999;pointer-events:auto}
+.power-exit .power-message{animation:turn-off 2.85s ease both}
+@keyframes turn-off{0%{opacity:.2}13%,78%{opacity:1}100%{opacity:0}}
+.boot-black{display:grid;justify-items:center;animation:screen-lit .43s ease-out both}
+@keyframes screen-lit{from{opacity:0}to{opacity:1}}
+.boot-mark{position:absolute;width:107px;height:107px;top:37.7%;color:#1192e7;animation:screen-lit .7s ease both}
+.boot-black[data-system=win8] .boot-mark{color:#0c9cdc;width:111px;height:111px}
+.boot-black[data-system=win11] .boot-mark{color:#0879e8;width:105px;height:105px}
+.boot-spin{display:inline-block;position:relative;width:36px;height:36px;flex:none}
+.boot-black>.boot-spin{position:absolute;top:77%;animation:screen-lit .6s .45s both}
+.boot-spin i{position:absolute;inset:0;animation:boot-orbit 2.5s infinite cubic-bezier(.18,.52,.73,.38);opacity:0}
+.boot-spin i:before{content:'';position:absolute;left:50%;bottom:0;width:4px;height:4px;border-radius:50%;background:currentColor}
+.boot-spin i:nth-child(2){animation-delay:.135s}.boot-spin i:nth-child(3){animation-delay:.27s}.boot-spin i:nth-child(4){animation-delay:.405s}.boot-spin i:nth-child(5){animation-delay:.54s}
+@keyframes boot-orbit{0%{transform:rotate(-30deg);opacity:0}5%{opacity:1}40%{transform:rotate(329deg)}78%{opacity:1}90%,100%{transform:rotate(721deg);opacity:0}}
+.spin-win11 i,.spin-win7 i{display:none}
+.spin-win11:after{content:'';position:absolute;inset:0;border:3px solid #fff;border-left-color:transparent;border-bottom-color:transparent;border-radius:50%;animation:boot-ring 1.12s cubic-bezier(.4,.24,.6,.83) infinite}
+@keyframes boot-ring{to{transform:rotate(360deg)}}
+.spin-win7{width:27px;height:27px;box-shadow:0 0 4px #013e69,inset 0 0 3px #004991;border-radius:50%}
+.spin-win7:after{content:'';position:absolute;inset:0;background:conic-gradient(#155999,#e6fdff,#3ebdec,#07639e,#d2faff,#155999);mask:radial-gradient(transparent 40%,#000 46% 61%,transparent 68%);animation:boot-ring .85s linear infinite}
+.boot-black[data-system=win7] p{position:absolute;top:64%;margin:0;font-size:22px;color:#f6f5f5;letter-spacing:.3px}
+.boot-black[data-system=win7] small{position:absolute;bottom:7.6%;font:15px 'Segoe UI',Arial;color:#9f9f9f}
+.boot-seven-orbit{width:112px;height:112px;position:absolute;top:43%;transform:translateY(-50%)}
+.boot-seven-orbit .boot-flag{width:100%;filter:drop-shadow(0 0 7px #fff6);animation:seven-flag 4.8s ease both}
+@keyframes seven-flag{0%,48%{opacity:0;transform:scale(.48);filter:blur(8px)}67%{opacity:1;filter:drop-shadow(0 0 16px #ffe8be) brightness(1.55)}83%,100%{opacity:1;transform:scale(1);filter:drop-shadow(0 0 7px #fff4)}}
+.boot-seven-orbit i{position:absolute;left:50%;top:50%;width:10px;height:10px;background:#fff;border-radius:50%;transform-origin:0 0;box-shadow:0 0 6px 2px,0 0 15px 5px,0 0 40px 7px;animation:gather 3.22s ease-in-out both}
+.boot-seven-orbit i:nth-child(1){--bearing:225deg;color:#ff4e25}.boot-seven-orbit i:nth-child(2){--bearing:315deg;color:#9eda30}.boot-seven-orbit i:nth-child(3){--bearing:135deg;color:#1597ef}.boot-seven-orbit i:nth-child(4){--bearing:45deg;color:#ffca12}
+@keyframes gather{0%{opacity:0;transform:rotate(calc(var(--bearing) - 280deg)) translate(180px) scale(.24)}24%{opacity:.8}54%{transform:rotate(calc(var(--bearing) - 90deg)) translate(73px) scale(.63)}82%{opacity:1;transform:rotate(var(--bearing)) translate(29px)}100%{transform:rotate(var(--bearing)) translate(24px) scale(2);opacity:0}}
+.power-message,.boot-login{display:flex;align-items:center;justify-content:center;gap:20px;background:#0067b5;font-size:23px;font-weight:300}
+.power-message:not([data-system=win7]){flex-direction:column}.power-message[data-system=win8]{background:#135870}.power-message[data-system=win11]{background:#101012}
+.power-message[data-system=xp]{background:linear-gradient(#01339e 0 10%,#c8e0ff 10.15%,#6393eb 10.32%,#5177d9 86%,#f7a253 86.15%,#16379d 86.5%);align-items:end;padding-right:42%;font:23px var(--xp-font);text-shadow:1px 2px #2c4bad}
+.power-message[data-system=xp] strong{font-weight:400}
+.power-message[data-system=win7],.boot-login[data-system=win7]{background:radial-gradient(ellipse at 93% 98%,#b1e4aa 0,#62c7bc66 23%,transparent 48%),radial-gradient(ellipse at 12% 15%,#60bfdf,transparent 52%),radial-gradient(ellipse at 55% 68%,#1898c5,#07558d 70%,#063368);text-shadow:1px 2px 4px #034}
+[data-system=win7]:is(.boot-login,.power-message):before,[data-system=win7]:is(.boot-login,.power-message):after{content:'';position:absolute;border-radius:50%;width:1630px;height:612px;top:10px;left:-222px;transform:rotate(16deg);border-bottom:2px solid #cef7ff6e;box-shadow:1px 100px 100px -100px #f3ffff69;z-index:-1}
+[data-system=win7]:is(.boot-login,.power-message):after{top:34px;left:-155px;transform:rotate(-29deg);opacity:.58}
+.boot-edition{position:absolute;left:50%;bottom:49px;transform:translateX(-50%);display:flex;align-items:center;gap:9px;font:28px 'Segoe UI',Arial;letter-spacing:-1px;color:#fff}
+.boot-edition small{font:17px 'Microsoft YaHei','PingFang SC',sans-serif;margin-top:8px}.boot-edition svg{width:44px;filter:drop-shadow(0 0 1px white)}
+.boot-lock,.boot-login{animation:screen-lit .42s ease both}
+.boot-lock[data-system=win10],.boot-login[data-system=win10]{background:center / cover url('/assets/series/shell/win10.jpg')}
+.boot-lock[data-system=win11],.boot-login[data-system=win11]{background:center 46% / cover url('/assets/series/shell/win11.jpg')}
+.boot-lock[data-system=win10]:before,.boot-lock[data-system=win11]:before,.boot-login[data-system=win10]:before,.boot-login[data-system=win11]:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0410202b,transparent 52%,#03132791);z-index:-1}
+.boot-lock[data-system=win11]:before{background:linear-gradient(#152a4985,#1227451a 50%,#06112755)}
+.boot-login[data-system=win10]:before,.boot-login[data-system=win11]:before{background:#081b316b;backdrop-filter:blur(23px)}
+.boot-user{display:flex;flex-direction:column;align-items:center;gap:15px;min-height:325px}
+.boot-user button,.boot-off,.boot-lock button{font:inherit;color:white;background:none;border:0;cursor:pointer;outline-offset:7px}
+.boot-user button{display:flex;align-items:center;flex-direction:column;gap:18px;min-width:190px;font-weight:400;font-size:32px;text-shadow:0 2px 4px #122e49}
+.boot-user button:disabled{cursor:none}.boot-user button:focus-visible{outline:none}.boot-portrait{display:block;width:162px;height:162px;border-radius:100%;overflow:hidden;background:#909ca7;box-shadow:0 1px 6px #0002}
+.boot-portrait img{display:block;width:100%;height:100%;object-fit:cover}
+.boot-login[data-system=win7] .boot-user{min-height:193px}.boot-login[data-system=win7] .boot-user button{font-size:22px;gap:13px}
+.boot-login[data-system=win7] .boot-portrait{box-sizing:border-box;width:135px;height:135px;border:1px solid #d9e8f8;border-radius:10px;background:linear-gradient(#f6feffda,#fff3 48%,#b9efff80);padding:7px;box-shadow:0 2px 7px #092e4d88,inset 0 0 0 1px #096596}
+.boot-login[data-system=win7] img{border-radius:5px}.boot-login[data-system=win7] button:is(:hover,:focus-visible) .boot-portrait{box-shadow:0 0 20px #e2f7ff,inset 0 0 0 1px #319aca}
+.boot-login[data-system=win11] .boot-portrait{width:144px;height:144px}
+.boot-enter{font-size:16px;padding:6px 32px;background:#ffffff3b;border:1px solid #ffffff6b;text-shadow:none}
+[data-system=win11] .boot-enter{border-radius:5px;background:#ffffffda;color:#14202a;padding-inline:54px}
+.boot-user button:is(:hover,:focus-visible) .boot-enter{outline:2px solid #eee8}.boot-welcome{display:flex;align-items:center;gap:14px;font-size:20px}.boot-welcome .boot-spin{width:24px;height:24px}
+.boot-off{position:absolute;right:34px;bottom:33px;padding:10px;display:grid;place-items:center}.boot-off:hover{background:#fff3}
+[data-system=win7] .boot-off{padding:4px 14px;background:linear-gradient(#fba792,#b9270c 52%,#9d2005 54%,#e45725);border:1px solid #5c4341;border-radius:5px;box-shadow:0 1px #ffffffab,inset 0 0 0 1px #ffffff7d}
+.lock-date{position:absolute;bottom:96px;left:67px;display:flex;flex-direction:column;font:300 36px/1.5 'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;text-shadow:0 2px 7px #04142a55}
+.lock-date strong{font:200 108px/1.22 'Segoe UI','Helvetica Neue',Arial;letter-spacing:-3px}
+.boot-lock[data-system=win11] .lock-date{left:0;right:0;top:124px;text-align:center;font-size:22px;font-weight:400}.boot-lock[data-system=win11] strong{font-size:89px;font-weight:500}
+.boot-lock button{position:absolute;inset:0;display:flex;align-items:end;justify-content:center;outline:0;padding-bottom:29px;font-size:15px;text-shadow:1px 1px 4px #000}
+.boot-lock button span{animation:hint-in 1.2s 1.8s both}@keyframes hint-in{from{opacity:0}to{opacity:.85}}
+.time-change .boot-lock{animation:day-passes var(--hold) ease-in-out both}
+.time-change .lock-date{bottom:111px}.time-change .lock-date small{font-size:22px;letter-spacing:3px;margin-top:12px}
+.time-change :is([data-system=xp],[data-system=win7]) .lock-date{inset:0;align-items:center;justify-content:center;font-size:23px;color:#cedad9;letter-spacing:2px}
+.time-change :is([data-system=xp],[data-system=win7]) .lock-date strong{font-size:65px;letter-spacing:.08em;line-height:1.8;color:#efefed}
+@keyframes day-passes{0%,100%{opacity:0}19%,83%{opacity:1}}
+.series-surface.just-on .series-shell{animation:screen-lit .65s ease both}
+.series-surface.just-on .series-window-frame{animation:desktop-restore .38s ease .86s backwards}
+@keyframes desktop-restore{from{opacity:0;transform:translateY(6px);pointer-events:none}to{opacity:1;transform:none;pointer-events:auto}}
+@media(prefers-reduced-motion:reduce){.boot-seven-orbit i,.boot-spin i{display:none}.boot-seven-orbit .boot-flag,.series-surface.just-on .series-window-frame,.boot-spin:after{animation:none}}

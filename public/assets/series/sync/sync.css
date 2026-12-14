@@ -1,0 +1,235 @@
+.sy-sync{--sy-bg:#f3f3f3;--sy-line:#d4d4d4;--sy-ink:#202020;--sy-dim:#666;--sy-blue:#0078d4;box-sizing:border-box;width:100%;height:100%;min-height:0;position:relative;display:flex;overflow:hidden;background:var(--sy-bg);color:var(--sy-ink);font:13px/1.45 "Segoe UI","Microsoft YaHei",sans-serif}
+.sy-story-chat{width:100%;height:100%;min-height:0;overflow:hidden}
+.sy-chat-foot{padding:3px 13px;font-size:11px;color:#888}
+.sy-photo__image{display:block;width:100%;height:min(64vh,510px);min-height:0;overflow:hidden;background:#ececec}
+.sy-photo__image .photo-canvas{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;margin:auto}
+.sy-compare{flex-direction:column}
+.sy-compare__pair{display:grid;flex:1;min-height:0;grid-template-columns:1fr 1fr;gap:16px;padding:18px;overflow:auto}
+.sy-compare__pair figure{display:flex;min-width:0;min-height:0;flex-direction:column;gap:8px;margin:0;padding:10px;border:1px solid #d7d7d7;background:white}
+.sy-compare__pair figcaption,.sy-compare__pair small{color:#555}
+.sy-compare__pair .photo-frame{display:grid;flex:1;min-height:250px;place-items:center;overflow:hidden;background:#e8e8e8}
+.sy-compare__pair .photo-canvas{width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain}
+.sy-compare__empty{display:grid;flex:1;min-height:250px;place-items:center;color:#888;background:#eee}
+.sy-compare>footer{flex:none;padding:12px 18px;border-top:1px solid #ddd;color:#666;background:#fafafa}
+.sy-resign{max-width:760px;margin:38px auto;padding:38px 46px;background:#fff;border:1px solid #ddd;box-shadow:0 3px 12px #0001;font:15px/1.8 "Microsoft YaHei",sans-serif}
+.sy-resign h2{margin:0 0 28px;font-size:22px;font-weight:500}
+.sy-resign p{margin:15px 0}
+.sy-resign small{display:block;margin-top:40px;color:#777}
+.sy-sync *{box-sizing:border-box}
+.sy-sync button,.sy-sync input,.sy-sync select,.sy-sync textarea{font:inherit;color:inherit}
+.sy-sync button{cursor:pointer}
+.sy-sync button:disabled{opacity:.46;cursor:default}
+.sy-appbar{height:42px;flex:0 0 42px;display:flex;align-items:center;justify-content:space-between;padding:0 9px 0 14px;background:#fff;border-bottom:1px solid #e4e4e4}
+.sy-appbar>div{display:flex;align-items:center;gap:10px}
+.sy-appbar>div>b{font-size:17px;color:#0078d4}
+.sy-appbar button{border:0;background:transparent;min-width:34px;height:30px}
+.sy-appbar button:hover{background:#eaeaea}
+.sy-state{font-size:12px;color:#555}
+.sy-state--good{color:#107c10}
+.sy-state--offline{color:#a80000}
+.sy-onedrive{display:grid;grid-template:42px 1fr/185px 1fr;grid-template-areas:"head head" "nav main"}
+.sy-onedrive>.sy-appbar{grid-area:head}
+.sy-onedrive__nav{grid-area:nav;border-right:1px solid #ddd;background:#f6f6f6;padding:9px 8px;display:flex;flex-direction:column;gap:4px}
+.sy-onedrive__nav button{border:0;background:none;text-align:left;padding:8px 10px;min-height:34px}
+.sy-onedrive__nav button span{display:inline-block;width:27px;color:#0078d4}
+.sy-onedrive__nav button:hover,.sy-onedrive__nav button.is-current{background:#e5f1fb}
+.sy-onedrive__nav hr{width:100%;border:0;border-top:1px solid #ddd}
+.sy-onedrive__navfoot{margin-top:auto;display:flex;flex-direction:column;gap:5px;color:#555;font-size:12px}
+.sy-onedrive__navfoot progress{width:100%;height:4px}
+.sy-onedrive__main{grid-area:main;min-width:0;min-height:0;overflow:auto;padding:0 22px 8px}
+.sy-onedrive__crumb{height:50px;display:flex;align-items:center;gap:12px;color:#444}
+.sy-onedrive__crumb b{color:#777}
+.sy-onedrive__toolbar,.sy-explorer__toolbar{display:flex;gap:6px;padding:8px 0;border-bottom:1px solid #ddd}
+.sy-sync:not(.sy-files) button:not(.sy-cloudfile button){min-height:30px}
+.sy-sync button:hover:not(:disabled){filter:brightness(.96)}
+.sy-onedrive__toolbar button,.sy-onedrive__import button,.sy-onedrive__notice button,.sy-onedrive__main>button{background:#fff;border:1px solid #b9b9b9;padding:5px 12px}
+.sy-onedrive__toolbar button:hover,.sy-onedrive__import button:hover{border-color:#0078d4}
+.sy-onedrive__breadcrumbnote{display:grid;gap:4px;padding:13px 0;font-size:12px}
+.sy-onedrive__breadcrumbnote b{font-weight:600}
+.sy-onedrive__breadcrumbnote span,.sy-cloudfile small{color:#666}
+.sy-onedrive__list{border-top:1px solid #ddd}
+.sy-cloudfile{min-height:62px;display:flex;align-items:center;gap:12px;padding:7px 8px;border-bottom:1px solid #e5e5e5}
+.sy-cloudfile:hover,.sy-cloudfile.is-picked{background:#eaf4fd}
+.sy-cloudfile input,.sy-onedrive__import input,.sy-format input{accent-color:#0078d4}
+.sy-cloudfile__thumb{width:42px;height:42px;display:grid;place-items:center;background:#e7e9eb;color:#477e9c;font-size:23px}
+.sy-cloudfile__copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.sy-cloudfile__copy b{font-weight:500}
+.sy-cloudfile__copy small{font-size:11px}
+.sy-cloudfile__state{color:#107c10!important}
+.sy-iconbutton{border:0;background:transparent;width:32px;height:32px;color:#555}
+.sy-onedrive__import{display:grid;gap:9px;margin:14px 0;padding:12px;border:1px solid #d5d5d5;background:#fff}
+.sy-onedrive__import>div{display:grid;gap:4px}
+.sy-onedrive__import p{margin:0;color:#555;font-size:12px}
+.sy-onedrive__import label{display:flex;align-items:center;gap:7px}
+.sy-onedrive__notice{display:flex;flex-direction:column;gap:6px;margin:14px 0;padding:12px;background:#fff;border:1px solid #ddd;font-size:12px}
+.sy-onedrive__notice b{font-size:13px}
+.sy-onedrive__foot{display:flex;justify-content:space-between;padding-top:9px;color:#777;font-size:11px}
+.sy-onedrive__hint{padding:18px;color:#666}
+.sy-clip,.sy-phone,.sy-document,.sy-format,.sy-update,.sy-status,.sy-photo,.sy-transfer{flex-direction:column}
+.sy-clip__toolbar{display:flex;gap:6px;padding:8px 12px;border-bottom:1px solid #ddd}
+.sy-clip__toolbar button,.sy-clip__entry button{border:1px solid #ccc;background:#fff;padding:4px 9px}
+.sy-clip__settings{display:flex;flex-direction:column;gap:14px;padding:20px;max-width:520px}
+.sy-clip__settings h3{margin:0}
+.sy-clip__settings label{display:flex;align-items:center;gap:8px}
+.sy-clip__settings p,.sy-clip__settings small{color:#666;margin:0}
+.sy-clip__items{overflow:auto;padding:12px 16px}
+.sy-clip__current,.sy-clip__entry{padding:12px;margin-bottom:10px;background:#fff;border:1px solid #ddd}
+.sy-clip__current>span,.sy-clip__historyhead{display:flex;justify-content:space-between;font-size:12px;color:#555}
+.sy-clip__current p,.sy-clip__entry p{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+.sy-clip__current small,.sy-clip__historyhead span{color:#777}
+.sy-clip__historyhead{padding:8px 0}
+.sy-clip__entry{display:flex;justify-content:space-between;align-items:flex-start}
+.sy-clip__empty{margin-top:12px;padding:20px;background:#fff;color:#555}
+.sy-phone{padding-bottom:0}
+.sy-phone h3{margin:22px 24px 6px;font-size:14px;font-weight:500}
+.sy-phone__device{display:flex;align-items:center;gap:14px;margin:20px 22px 4px;padding:16px;background:#fff;border:1px solid #ddd}
+.sy-phone__device>div:nth-child(2){display:flex;flex-direction:column;flex:1}
+.sy-phone__device>div:nth-child(2) span,.sy-phone__device small,.sy-phone__empty{font-size:12px;color:#666}
+.sy-phone__glyph{font-size:29px;color:#3283ad}
+.sy-phone__empty{margin:4px 24px}
+.sy-phone__notice{display:grid;grid-template-columns:1fr auto;gap:3px;margin:8px 22px;padding:12px;background:#fff;border:1px solid #ddd}
+.sy-phone__notice span{grid-column:1/-1}
+.sy-phone__notice small,.sy-phone footer{color:#777;font-size:11px}
+.sy-phone footer{margin-top:auto;border-top:1px solid #ddd;padding:9px 14px}
+.sy-transfer{padding:0 18px 15px}
+.sy-transfer h3{font-weight:500;margin:18px 0 5px}
+.sy-transfer>p{font-size:12px;color:#555}
+.sy-transfer__bar,.sy-update__bar{height:7px;background:#e0e0e0}
+.sy-transfer__bar i,.sy-update__bar i{display:block;height:100%;background:#1683cf;transition:width .18s}
+.sy-transfer__paths{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#555;padding:11px 0}
+.sy-transfer ul{font-size:12px;line-height:1.9;overflow:auto;flex:1}
+.sy-transfer li.is-done{color:#107c10}
+.sy-transfer__files{border:1px solid #ddd;padding:10px;margin:10px 0;overflow:auto}
+.sy-transfer__choices{display:flex;justify-content:flex-end;gap:4px;margin-top:auto}
+.sy-transfer__files>div{padding:4px}
+.sy-transfer button{align-self:flex-end;padding:5px 12px;background:#fff;border:1px solid #aaa;margin-left:6px}
+.sy-photo{background:#282828;color:#eee}
+.sy-photo .sy-appbar{background:#f9f9f9;color:#222}
+.sy-photo__surface{display:flex;flex:1;min-height:0;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:15px;text-align:center}
+.sy-photo__image{flex:1;min-height:80px;width:min(95%,750px);display:grid;place-items:center;background:linear-gradient(135deg,#d7d3c8,#e8e3d5 42%,#aab8c0);color:#8b8c80;font-size:74px}
+.sy-photo__surface p{margin:0;height:18px;color:#eee}
+.sy-photo__surface.is-read-fault:after{content:"2026";position:absolute;right:16%;top:31%;font:32px/1 monospace;color:#bfc6b0;letter-spacing:7px;transform:scaleY(2.4);opacity:.8}
+.sy-document{padding:0}
+.sy-document>textarea{flex:1;width:100%;resize:none;border:0;padding:16px;background:#fff;font-family:Consolas,"Microsoft YaHei",monospace;font-size:14px;line-height:1.7;white-space:pre-wrap}
+.sy-document>footer{display:flex;align-items:center;justify-content:space-between;padding:7px 10px;border-top:1px solid #ddd;font-size:11px;color:#666}
+.sy-document footer>div{display:flex;gap:6px}
+.sy-document button{background:#fff;border:1px solid #aaa;padding:4px 10px}
+.sy-format{padding-bottom:12px;overflow:auto}
+.sy-format__drive{display:grid;grid-template-columns:180px 1fr;gap:8px;align-items:center;padding:5px 18px}
+.sy-format__drive:first-of-type{margin-top:12px}
+.sy-format__drive b{font-weight:500}
+.sy-format__drive select{width:max-content;min-width:190px}
+.sy-format__quick{display:flex;align-items:center;gap:6px;margin:6px 18px}
+.sy-format__backup{padding:9px 18px;border-top:1px solid #ddd}
+.sy-format__backup>p{font-size:12px;color:#555}
+.sy-format__backup>div{max-height:150px;overflow:auto}
+.sy-format__backup label{display:flex;gap:7px;padding:3px 0;font-size:12px}
+.sy-format__backup button{margin-top:7px;padding:4px 10px;border:1px solid #aaa;background:#fff}
+.sy-format__actions{display:flex;justify-content:flex-end;gap:8px;padding:9px 18px}
+.sy-format__actions button,.sy-format__running button,.sy-status footer button{padding:5px 14px;background:#fff;border:1px solid #999}
+.sy-format__safe{padding:0 18px;color:#a4262c;margin:0}
+.sy-format__running{padding:18px;display:flex;flex-direction:column;gap:12px}
+.sy-format__running progress{width:100%;height:16px}
+.sy-format__running button{align-self:flex-end;min-width:90px}
+.sy-format__fragment{border-left:2px solid #777;padding:8px 12px;font-family:Consolas,monospace;color:#444;line-height:1.7}
+.sy-update>nav{display:flex;flex-direction:column;gap:12px;width:180px;padding:22px 16px;color:#555}
+.sy-update{display:grid;grid-template:42px 1fr/190px 1fr;grid-template-areas:"head head" "nav main"}
+.sy-update>.sy-appbar{grid-area:head}
+.sy-update>nav{grid-area:nav}
+.sy-update>main{grid-area:main;overflow:auto;padding:15px 22px}
+.sy-update h2{font-size:23px;font-weight:400}
+.sy-update__card{max-width:670px;padding:18px;background:#fff;border:1px solid #ddd}
+.sy-update__card>b{font-size:17px;font-weight:500}
+.sy-update__card p{color:#555}
+.sy-update__card button,.sy-update__actions button{margin-top:12px;padding:6px 12px;border:1px solid #aaa;background:#fff}
+.sy-update__bar{margin:16px 0}
+.sy-update__actions{display:flex;gap:8px}
+.sy-status{padding-bottom:10px}
+.sy-status>main{padding:22px}
+.sy-status>main h3{font-weight:500}
+.sy-status>main p{color:#555}
+.sy-status>main button{margin:5px;border:1px solid #bbb;background:#fff;padding:4px 9px}
+.sy-status>footer{margin-top:auto;padding:9px 14px;border-top:1px solid #ddd;display:flex;justify-content:flex-end;gap:7px}
+.sy-sync__shade{position:absolute;inset:0;z-index:5;background:#0004;display:grid;place-items:center;padding:14px}
+.sy-sync__dialog{max-width:min(450px,100%);width:100%;background:#fafafa;border:1px solid #8a8a8a;box-shadow:0 6px 24px #0004;padding:18px}
+.sy-sync__dialog h3{font-size:15px;font-weight:500;margin:0 0 10px}
+.sy-sync__dialog p{color:#555}
+.sy-sync__dialog button{margin:4px;padding:5px 11px;background:#fff;border:1px solid #aaa}
+.sy-note{display:flex;flex-direction:column;gap:9px;min-height:280px}
+.sy-note textarea{flex:1;min-height:150px;resize:vertical;padding:9px;border:1px solid #aaa;background:#fff;font-family:Consolas,"Microsoft YaHei",monospace;line-height:1.65}
+.sy-note>div:last-child{display:flex;justify-content:flex-end;gap:5px}
+.sy-files>.series-folder{min-width:0;flex:1}
+.sy-cloudfile__thumb{object-fit:cover}
+.sy-sheet{display:grid;grid-template-rows:auto auto minmax(125px,1fr) auto auto auto;background:#fff;overflow:auto}
+.sy-sheet__tabs,.sy-sheet__tools,.sy-sheet__formula,.sy-sheet__note,.sy-sheet__footer,.sy-sheet__actions{display:flex;align-items:center;padding:0 12px;gap:12px}
+.sy-sheet__tabs{background:#217346;color:#fff;height:34px;gap:1px}
+.sy-sheet__tabs b{font-weight:400;padding:7px 15px}
+.sy-sheet__tabs b.is-selected{background:#f4f4f4;color:#217346}
+.sy-sheet__tools{height:55px;background:#f4f4f4;border-bottom:1px solid #d3d3d3;color:#454545}
+.sy-sheet__tools span{border-right:1px solid #ddd;padding:5px 16px 5px 3px;white-space:nowrap}
+.sy-sheet__tools button{margin-left:auto;border:none;background:none}
+.sy-sheet__formula{height:38px;padding:5px 10px;gap:8px;background:#eee}
+.sy-sheet__formula span{border:1px solid #d1d1d1;background:white;padding:2px 9px;min-width:80px}
+.sy-sheet__formula span+ b{font:italic bold 15px Georgia;color:#777}
+.sy-sheet__formula span:nth-child(3){flex:1}
+.sy-sheet__formula small{color:#565656}
+.sy-sheet__grid-wrap{overflow:auto;min-width:0;background:linear-gradient(#dfdfdf 1px,transparent 1px) left top/100% 26px,linear-gradient(90deg,#dfdfdf 1px,transparent 1px) 35px top/ calc((100% - 35px)/6) 100%}
+.sy-sheet__grid{border-collapse:collapse;width:100%;min-width:715px;table-layout:fixed;background:white;text-align:center}
+.sy-sheet__grid :is(th,td){height:26px;padding:0 5px;border:1px solid #dcdcdc;white-space:nowrap;font-weight:400}
+.sy-sheet__grid th{background:#eee;font-size:12px;color:#333}
+.sy-sheet__grid tr>th:first-child{width:35px}
+.sy-sheet__grid thead tr:last-child th:not(:first-child),.sy-sheet__grid .is-total{background:#deebf7;font-weight:600}
+.sy-sheet__grid .is-editable{background:#fff2cc;padding:0}
+.sy-sheet__grid input{background:transparent;border:none;outline:none;width:100%;height:25px;text-align:center}
+.sy-sheet__grid input:focus{outline:2px solid #217346;outline-offset:-1px;background:#fff}
+.sy-sheet__note{min-height:38px;background:#fffae2;border-block:1px solid #e8dfb8;font-size:12px}
+.sy-sheet__status,.sy-sheet__footer span{margin-left:auto}
+.sy-sheet__footer{background:#f3f3f3;border-bottom:1px solid #dadada;color:#626262}
+.sy-sheet__tabs-bottom button{background:transparent;border:0;border-right:1px solid #dadada;padding:4px 14px}
+.sy-sheet__tabs-bottom button.is-selected{background:white;border-bottom:3px solid #217346;color:#217346;font-weight:600}
+.sy-sheet__actions{padding:9px 12px;gap:7px;flex-wrap:wrap}
+.sy-sheet__actions button,.sy-life button,.sy-calendar button,.sy-file-picker button{border:1px solid #bbb;background:#fafafa;color:#242424;padding:5px 11px;font:inherit;cursor:pointer}
+.sy-sheet__actions button:hover{border-color:#217346;background:#edf8ef}
+.sy-sheet__notice{color:#217346;font-size:12px;flex:1;min-width:130px}
+.sy-life,.sy-calendar,.sy-file-picker{height:100%;width:100%;background:#fff;color:#262626;font:14px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;overflow:auto;position:relative}
+.sy-life,.sy-file-picker{display:flex;flex-direction:column}
+.sy-life>header,.sy-file-picker>header,.sy-calendar>header{display:flex;align-items:center;gap:20px;background:#0078d4;color:white;padding:8px 18px;min-height:44px}
+.sy-life>header button,.sy-file-picker>header button,.sy-calendar>header button{background:none;border:none;color:inherit;margin-left:auto}
+.sy-life__columns,.sy-life__weekend{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ddd;min-height:0}
+.sy-life__weekend{grid-template-columns:39% 1fr}
+.sy-life__columns>section,.sy-life__weekend>section{background:white;overflow:auto;padding:12px 22px}
+.sy-life h3{font-weight:500;font-size:17px;margin:12px 0}
+.sy-life textarea{display:block;width:100%;height:160px;resize:vertical;font:14px/1.65 Consolas,"Microsoft YaHei",monospace;color:#222;background:white;border:1px solid #bbb;padding:8px;box-sizing:border-box}
+.sy-life button{margin:6px 6px 2px 0}
+.sy-life button:hover,.sy-calendar button:hover,.sy-file-picker button:hover{outline:1px solid #0078d4}
+.sy-life label,.sy-life small,.sy-life [role=status]{display:block;margin-top:9px}
+.sy-life label input{accent-color:#0078d4;margin-right:8px}
+.sy-life p{color:#555}
+.sy-life table{border-collapse:collapse;width:100%}
+.sy-life td,.sy-life th{border:1px solid #ddd;padding:6px 8px;text-align:left}
+.sy-life th{background:#e3f1e8}
+.sy-life figure{margin:6px 0}
+.sy-life figure .photo-frame{height:155px}
+.sy-life__chair .photo-frame{height:300px}
+.sy-life .photo-canvas{object-fit:contain;width:100%;height:100%}
+.sy-life>footer{padding:6px 20px;background:#f1f1f1;color:#555;font-size:12px}
+.sy-calendar{display:grid;grid-template:48px 1fr / 55% 45%;font-size:13px}
+.sy-calendar>header{grid-column:1/3;justify-content:flex-start;gap:8px}
+.sy-calendar>header button{margin:0;font-size:19px}
+.sy-calendar>header button:last-child{font-size:13px;margin-left:auto}
+.sy-calendar__days{display:grid;grid-template-columns:repeat(7,1fr);grid-auto-rows:43px;gap:2px;padding:20px 12px}
+.sy-calendar__days>*{display:grid;place-items:center}
+.sy-calendar__days .is-today{background:#0078d4;color:white}
+.sy-calendar__agenda{padding:28px 18px;background:#f5f5f5;border-left:1px solid #ddd;overflow:auto}
+.sy-calendar__agenda h3{font-weight:400;font-size:20px;margin:12px 0}
+.sy-calendar__agenda p{margin:12px 0 22px}
+.sy-calendar__agenda button{margin-bottom:8px}
+.sy-calendar__agenda small{display:block;padding-top:16px;border-top:1px solid #ccc;color:#666}
+.sy-file-picker>p,.sy-file-picker label,.sy-file-picker>footer{padding:12px 18px;margin:0}
+.sy-file-picker label{display:flex;align-items:center;gap:12px}
+.sy-file-picker label.is-selected{background:#d2ebff}
+.sy-file-picker label small{margin-left:auto;color:#555}
+.sy-file-picker>footer{margin-top:auto;display:flex;justify-content:flex-end;gap:12px;background:#eee}
+.sy-reboot{position:absolute;inset:0;background:#0068b8;color:white;display:flex;align-items:center;justify-content:center;flex-direction:column;font:22px 'Segoe UI','Microsoft YaHei',sans-serif}
+.sy-reboot i{width:38px;height:38px;border-radius:50%;border:4px dotted white;border-left-color:transparent;animation:sy-spin 1.6s linear infinite}
+@keyframes sy-spin{to{transform:rotate(360deg)}}

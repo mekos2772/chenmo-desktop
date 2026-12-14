@@ -1,0 +1,172 @@
+/* Original Windows XP SP3 Luna Blue RT_BITMAP artwork.
+   Resource/state/crop hashes: assets/source/themes/xp/luna-original-manifest.json.
+   CSS only stretches the original theme's nine-grid margins; no chrome is redrawn. */
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) {
+  --luna-caption: url('/assets/themes/xp/luna-original/frame-caption-active.png');
+  --luna-left: url('/assets/themes/xp/luna-original/frame-left-active.png');
+  --luna-right: url('/assets/themes/xp/luna-original/frame-right-active.png');
+  --luna-bottom: url('/assets/themes/xp/luna-original/frame-bottom-active.png');
+  --luna-minimize: url('/assets/themes/xp/luna-original/caption-minimize-active.png');
+  --luna-minimize-hover: url('/assets/themes/xp/luna-original/caption-minimize-hover.png');
+  --luna-minimize-pressed: url('/assets/themes/xp/luna-original/caption-minimize-pressed.png');
+  --luna-minimize-disabled: url('/assets/themes/xp/luna-original/caption-minimize-disabled.png');
+  --luna-maximize: url('/assets/themes/xp/luna-original/caption-maximize-active.png');
+  --luna-maximize-hover: url('/assets/themes/xp/luna-original/caption-maximize-hover.png');
+  --luna-maximize-pressed: url('/assets/themes/xp/luna-original/caption-maximize-pressed.png');
+  --luna-maximize-disabled: url('/assets/themes/xp/luna-original/caption-maximize-disabled.png');
+  --luna-restore: url('/assets/themes/xp/luna-original/caption-restore-active.png');
+  --luna-restore-hover: url('/assets/themes/xp/luna-original/caption-restore-hover.png');
+  --luna-restore-pressed: url('/assets/themes/xp/luna-original/caption-restore-pressed.png');
+  --luna-restore-disabled: url('/assets/themes/xp/luna-original/caption-restore-disabled.png');
+  --luna-close: url('/assets/themes/xp/luna-original/caption-close-active.png');
+  --luna-close-hover: url('/assets/themes/xp/luna-original/caption-close-hover.png');
+  --luna-close-pressed: url('/assets/themes/xp/luna-original/caption-close-pressed.png');
+  --luna-close-disabled: url('/assets/themes/xp/luna-original/caption-close-disabled.png');
+  padding: 3px 4px 4px;
+  border: 0;
+  border-radius: 7px 7px 0 0;
+  background: var(--luna-left) left 29px / 5px calc(100% - 29px) no-repeat,
+    var(--luna-right) right 29px / 5px calc(100% - 29px) no-repeat,
+    var(--luna-bottom) left bottom / 100% 5px no-repeat;
+  box-shadow: none;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)):not(.focused) {
+  --luna-caption: url('/assets/themes/xp/luna-original/frame-caption-inactive.png');
+  --luna-left: url('/assets/themes/xp/luna-original/frame-left-inactive.png');
+  --luna-right: url('/assets/themes/xp/luna-original/frame-right-inactive.png');
+  --luna-bottom: url('/assets/themes/xp/luna-original/frame-bottom-inactive.png');
+  --luna-minimize: url('/assets/themes/xp/luna-original/caption-minimize-inactive.png');
+  --luna-minimize-hover: url('/assets/themes/xp/luna-original/caption-minimize-inactive-hover.png');
+  --luna-minimize-pressed: url('/assets/themes/xp/luna-original/caption-minimize-inactive-pressed.png');
+  --luna-minimize-disabled: url('/assets/themes/xp/luna-original/caption-minimize-inactive-disabled.png');
+  --luna-maximize: url('/assets/themes/xp/luna-original/caption-maximize-inactive.png');
+  --luna-maximize-hover: url('/assets/themes/xp/luna-original/caption-maximize-inactive-hover.png');
+  --luna-maximize-pressed: url('/assets/themes/xp/luna-original/caption-maximize-inactive-pressed.png');
+  --luna-maximize-disabled: url('/assets/themes/xp/luna-original/caption-maximize-inactive-disabled.png');
+  --luna-restore: url('/assets/themes/xp/luna-original/caption-restore-inactive.png');
+  --luna-restore-hover: url('/assets/themes/xp/luna-original/caption-restore-inactive-hover.png');
+  --luna-restore-pressed: url('/assets/themes/xp/luna-original/caption-restore-inactive-pressed.png');
+  --luna-restore-disabled: url('/assets/themes/xp/luna-original/caption-restore-inactive-disabled.png');
+  --luna-close: url('/assets/themes/xp/luna-original/caption-close-inactive.png');
+  --luna-close-hover: url('/assets/themes/xp/luna-original/caption-close-inactive-hover.png');
+  --luna-close-pressed: url('/assets/themes/xp/luna-original/caption-close-inactive-pressed.png');
+  --luna-close-disabled: url('/assets/themes/xp/luna-original/caption-close-inactive-disabled.png');
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login))::before {
+  content: ''; position: absolute; inset: 0 0 auto; height: 29px; pointer-events: none;
+  border: 0 solid transparent;
+  border-image: var(--luna-caption) 9 35 17 28 fill / 9px 35px 17px 28px stretch;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) > .window-titlebar {
+  position: relative; z-index: 1; height: 26px; min-height: 26px; flex-basis: 26px;
+  margin: 0; padding: 0 0 1px 1px; background: none; border-radius: 0;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .window-titlebar strong {
+  color: #fff; font-family: var(--xp-caption-font, var(--xp-font)); text-shadow: 1px 1px #0a1883;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)):not(.focused) .window-titlebar strong {
+  color: #d8e4f8; text-shadow: none;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)).maximized {
+  --luna-caption: url('/assets/themes/xp/luna-original/frame-maximized-active.png');
+  padding: 0 3px 4px; border-radius: 0;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)).maximized:not(.focused) {
+  --luna-caption: url('/assets/themes/xp/luna-original/frame-maximized-inactive.png');
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)).maximized > .window-titlebar {
+  height: 29px; min-height: 29px; flex-basis: 29px; padding-top: 3px;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .window-controls button {
+  width: 21px; height: 21px; padding: 0; border: 0; border-radius: 0;
+  background: var(--caption-normal) center / 21px 21px no-repeat;
+  box-shadow: none; filter: none; opacity: 1;
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .win-btn-min {
+  --caption-normal: var(--luna-minimize); --caption-hover: var(--luna-minimize-hover);
+  --caption-pressed: var(--luna-minimize-pressed); --caption-disabled: var(--luna-minimize-disabled);
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .win-btn-max {
+  --caption-normal: var(--luna-maximize); --caption-hover: var(--luna-maximize-hover);
+  --caption-pressed: var(--luna-maximize-pressed); --caption-disabled: var(--luna-maximize-disabled);
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .win-btn-restore {
+  --caption-normal: var(--luna-restore); --caption-hover: var(--luna-restore-hover);
+  --caption-pressed: var(--luna-restore-pressed); --caption-disabled: var(--luna-restore-disabled);
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .win-btn-close {
+  --caption-normal: var(--luna-close); --caption-hover: var(--luna-close-hover);
+  --caption-pressed: var(--luna-close-pressed); --caption-disabled: var(--luna-close-disabled);
+}
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .window-controls button:hover:not(:disabled) { background-image: var(--caption-hover); }
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .window-controls button:active:not(:disabled) { background-image: var(--caption-pressed); }
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .window-controls button:disabled { background-image: var(--caption-disabled); }
+:is(.xp-window:not(.qq-window), .xp-window.qq-window:has(.oo-client-login)) .window-controls button span { display: none; }
+.window-resize-grip { background: url('/assets/themes/xp/luna-original/resize-grip.png') right bottom / 16px 17px no-repeat; }
+
+.taskbar {
+  background: none; box-shadow: none;
+  border: 0 solid transparent;
+  border-image: url('/assets/themes/xp/luna-original/taskbar-background.png') 15 0 11 0 fill / 15px 0 11px 0 stretch;
+}
+.start-button {
+  border: 0 solid transparent; border-radius: 0; background: none; box-shadow: none;
+  border-image: url('/assets/themes/xp/luna-original/start-button-normal.png') 13 52 14 6 fill / 13px 52px 14px 6px stretch;
+  text-shadow: 2px 2px #454c10;
+}
+.start-button:hover { filter: none; border-image-source: url('/assets/themes/xp/luna-original/start-button-hover.png'); }
+.start-button:active, .start-button.open { filter: none; border-image-source: url('/assets/themes/xp/luna-original/start-button-pressed.png'); }
+.taskbar-divider {
+  width: 6px; height: 16px; border: 0;
+  background: url('/assets/themes/xp/luna-original/taskbar-gripper.png') center no-repeat;
+}
+.task-button {
+  border: 0 solid transparent; border-radius: 0; background: none; box-shadow: none;
+  border-image: url('/assets/themes/xp/luna-original/task-button-normal.png') 15 5 8 17 fill / 15px 5px 8px 17px stretch;
+}
+.task-button:hover { background: none; border-image-source: url('/assets/themes/xp/luna-original/task-button-hover.png'); }
+.task-button:active { border-image-source: url('/assets/themes/xp/luna-original/task-button-pressed.png'); }
+.task-button:disabled { border-image-source: url('/assets/themes/xp/luna-original/task-button-disabled.png'); }
+.task-button.active { background: none; box-shadow: none; border-image-source: url('/assets/themes/xp/luna-original/task-button-checked.png'); }
+.task-button.active:hover { border-image-source: url('/assets/themes/xp/luna-original/task-button-hot-checked.png'); }
+.tray {
+  border: 0 solid transparent; background: none; box-shadow: none;
+  border-image: url('/assets/themes/xp/luna-original/taskbar-tray.png') 12 10 12 34 fill / 12px 10px 12px 34px stretch;
+}
+.start-menu { border: 0; border-radius: 7px 7px 0 0; background: none; }
+.start-menu > header {
+  height: 64px; padding: 4px 8px; background: none; box-shadow: none;
+  border: 0 solid transparent;
+  border-image: url('/assets/themes/xp/luna-original/start-user-panel.png') 62 60 0 59 fill / 62px 60px 0 59px stretch;
+  text-shadow: 2px 2px #09428b;
+}
+.start-menu .user-avatar {
+  width: 55px; height: 55px; padding: 8px 6px 6px 8px; border: 0; border-radius: 0; box-shadow: none;
+  background: url('/assets/themes/xp/luna-original/start-user-tile.png') center / 55px 55px no-repeat;
+}
+.start-menu .start-orange-bar { height: 0; background: none; }
+.start-menu .start-columns { grid-template-columns: 205px 1fr; }
+.start-left-col {
+  border: 0 solid transparent; background: none;
+  border-image: url('/assets/themes/xp/luna-original/start-programs.png') 3 153 0 2 fill / 3px 153px 0 2px stretch;
+}
+.start-right-col {
+  border: 0 solid transparent; background: none;
+  border-image: url('/assets/themes/xp/luna-original/start-places.png') 3 7 1 172 fill / 3px 7px 1px 172px stretch;
+}
+.start-columns hr { background: url('/assets/themes/xp/luna-original/start-programs-separator.png') center / 100% 2px no-repeat; height: 2px; }
+.start-right-col hr { background-image: url('/assets/themes/xp/luna-original/start-places-separator.png'); }
+.start-all-programs > button {
+  border: 0 solid transparent;
+  border-image: url('/assets/themes/xp/luna-original/start-more-programs.png') 0 0 1 3 fill / 0 0 1px 3px stretch;
+}
+.start-green-arrow { display: inline-block; width: 16px; height: 24px; font-size: 0; background: url('/assets/themes/xp/luna-original/start-more-arrow.png') center no-repeat; }
+.start-all-programs > button:hover .start-green-arrow { background-image: url('/assets/themes/xp/luna-original/start-more-arrow-hover.png'); }
+.start-programs-menu {
+  border: 0 solid transparent; background: none;
+  border-image: url('/assets/themes/xp/luna-original/start-group-menu.png') 3 5 4 6 fill / 3px 5px 4px 6px stretch;
+}
+.start-menu > footer {
+  background: none; border: 0 solid transparent;
+  border-image: url('/assets/themes/xp/luna-original/start-footer.png') 0 47 38 49 fill / 0 47px 38px 49px stretch;
+}

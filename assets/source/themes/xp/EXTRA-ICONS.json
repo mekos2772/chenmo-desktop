@@ -1,0 +1,57 @@
+[
+ {
+  "name": "nav-back",
+  "source": "windowsIcons/back.png",
+  "sha256": "61dad80dd52b14a52a23f29bbb67f1ca44c43a178fd5dbe3b4e9396d929c34ee"
+ },
+ {
+  "name": "nav-forward",
+  "source": "windowsIcons/forward.png",
+  "sha256": "becf03ee6422cb3ed713df8e6b71f042aa462ed34c1743e548ace9619c3ed24e"
+ },
+ {
+  "name": "nav-up",
+  "source": "windowsIcons/up.png",
+  "sha256": "745a1645ea24b43817e5d0ec661f9a55b083019b725454b38fdfce4dc96a5765"
+ },
+ {
+  "name": "nav-go",
+  "source": "windowsIcons/290.png",
+  "sha256": "da75e1356a1c2cd4ba83bd770fadd77961242288edca5059e030b5eb7d552a77"
+ },
+ {
+  "name": "xp-flag",
+  "source": "windowsIcons/windows.png",
+  "sha256": "71c8b4114797cf5c42d0f6e5ab7d3ec81bc73e7c10dd68911fc26796af2e7a9c"
+ },
+ {
+  "name": "start-btn",
+  "source": "windowsIcons/start.png",
+  "sha256": "43b9dadd77bffce7621091865a2c9d5546d190237b95ac24de5c84f4a639afc2"
+ },
+ {
+  "name": "all-programs",
+  "source": "windowsIcons/all-programs.ico",
+  "sha256": "4a344fd4cec7639fd800ec24d324d7af04d96b3425de628bbf3489fdbf8332b6"
+ },
+ {
+  "name": "user-avatar",
+  "source": "windowsIcons/user.png",
+  "sha256": "b433dd05647fc0fbe7aed834cc674ea34889cde0b4c8595fd98f7afbf4524455"
+ },
+ {
+  "name": "card-dropdown",
+  "source": "windowsIcons/dropdown.png",
+  "sha256": "b8fe49e74e111c6544734453ce196b829bf9566c21c558fba40bc1a65481cd21"
+ },
+ {
+  "name": "card-pullup",
+  "source": "windowsIcons/pullup.png",
+  "sha256": "5de252c0004577968775d10bb81c3b744301957abf90e92e43a428129ad9f59b"
+ },
+ {
+  "name": "error",
+  "source": "windowsIcons/897(32x32).png",
+  "sha256": "a129766698e55a1b8d5c569c4f9b9ae7baef387940978c4dbea26028f6c54da7"
+ }
+]

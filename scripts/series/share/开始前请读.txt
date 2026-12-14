@@ -1,0 +1,39 @@
+windows.old　陈默的桌面
+2008 — 2026　　九章内部试玩版
+
+六月六日，明天高考。大勇刚在 QQ 上问你，考完还去不去网吧。
+戴上耳机，把音量调低一点。桌面上可以双击、右键、拖动窗口。
+
+启动
+
+解压整个压缩包。电脑需要 Python 3.9 或更新版本，以及桌面浏览器。推荐 Chrome。
+macOS 可双击 play.command，Windows 可双击 play.bat。已安装 Python 的电脑也能在解压目录打开终端，执行以下命令。
+
+    macOS 或 Linux    python3 launch.py
+    Windows           py -3 launch.py
+
+游戏会在浏览器中打开。需要手动打开时，请用 http://127.0.0.1:5173/ 。
+如果本机的原试玩地址已在运行，可以直接打开原地址。若需要独立进度，请用另一个浏览器，或在启动命令后加 --port 5175 。
+运行窗口要保持打开。结束后在该窗口按 Ctrl+C。直接双击网页会导致资源加载失败。
+
+游戏和存档
+
+第一晚点显示器开机，再点陈默的头像。模拟的账号备忘在桌面上。所有登录框都只填游戏里给出的信息。浏览器提示保存密码时可以拒绝。
+第一晚关机后稍等，选择六月九日。以后每章都从一张书桌开始。看一眼日期、地点和桌上的东西，点显示器或平板上的电源键。Windows 7 点陈默的头像，8.1 在锁屏上滑，10 和 11 先点锁屏再登录。第八章点“继续重启”，等更新完成。
+第二章起，开机动画中按 Esc 可略过动画。进桌面后用 Esc 看当前安排。多数章节从开始菜单关机，另一些用暂停菜单或日历进入下一时段。中途保存后点“继续游戏”会回到原来的窗口。
+按 Esc 可暂停，调整音量、字幕和降低惊吓强度。第一次玩建议在桌面全屏显示。画面有突然靠近的脸、短暂图像错位和模拟系统故障。
+同一浏览器和同一地址保留本轮进度。重新开始会结束当前这一局。清除网站数据、更换端口或关闭无痕窗口会导致看不到原来的进度。末章有两种选择，最终确认后本轮无法反悔。
+需要提示时，请打开同目录的九章通关指引。先读第一张表，后半部分有剧透。
+
+声音和素材
+
+游戏中的电脑、文件、相机、声音、磁盘、升级、聊天和网络均为本地模拟。没有真实的远程协助、摄像、录音、磁盘操作或账号连接。部分界面、声音和影像经合成或重绘。照片中的人物选区采用预制蒙版，可手动修改。
+此版本仅供项目内部非商业体验。Windows、QQ、微信、应用图标、字体与系统音等第三方资源的权利归各自权利人。未核实公开分发或商业发行许可。请勿公开传播游戏包。
+《风吹进来》为项目原创器乐。另有 Cool Rock 与 Delay Rock，作者 Kevin MacLeod，按 CC BY 4.0 使用。音频经游戏音量控制。
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100279
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100262
+https://creativecommons.org/licenses/by/4.0/
+电视远声取自 BBC Voice Project 的 Prof Monica Grady BBC Radio4 The Life Scientific 16 Oct 2012，经过裁剪、滤波、混响、衰减和循环处理，按 CC BY 3.0 使用。
+https://commons.wikimedia.org/wiki/File:Prof_Monica_Grady_BBC_Radio4_The_Life_Scientific_16_Oct_2012_b01n9z0l.flac
+https://creativecommons.org/licenses/by/3.0/
+咳嗽和风扇声来自 Joseph SARDIN / BigSoundBank #0488 与 #0126，CC0。呼吸来自 hugh / PDSounds，公有领域。两段英语练习使用同一合成声音。

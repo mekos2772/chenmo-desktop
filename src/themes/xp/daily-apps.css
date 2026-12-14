@@ -1,0 +1,126 @@
+/* Compact native-size applications. The host scales the complete 1024×768 desktop. */
+.notepad-app,
+.image-viewer,
+.oo-chat,
+.mines-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  font: 12px/16px var(--xp-font);
+}
+
+/* Notepad uses an ordinary white edit surface, no document padding or cards. */
+.notepad-app { background: #ece9d8; }
+.notepad-app > .app-menu-bar { flex: none; }
+.notepad-editor {
+  display: block;
+  flex: 1 1 0;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 2px 3px;
+  border: 1px solid;
+  border-color: #7f9db9 #fff #fff #7f9db9;
+  border-radius: 0;
+  resize: none;
+  background: #fff;
+  color: #000;
+  font: 12px/16px var(--xp-font);
+  tab-size: 8;
+  user-select: text;
+  outline: none;
+}
+.notepad-editor::selection { background: #316ac5; color: #fff; }
+.notepad-status {
+  display: flex;
+  flex: 0 0 20px;
+  align-items: center;
+  height: 20px;
+  min-width: 0;
+  padding: 1px 3px;
+  border-top: 1px solid #aca899;
+  background: #ece9d8;
+  color: #000;
+  white-space: nowrap;
+}
+.notepad-status > span { padding: 0 4px; }
+.notepad-status > span:first-child { flex: 1; }
+.notepad-status > span:last-child { min-width: 148px; border-left: 1px solid #aca899; }
+
+/* Windows Picture and Fax Viewer: original shimgvw.dll 16px toolbar images. */
+.image-viewer { background: #fff; }
+.image-canvas {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  background: #fff;
+}
+.image-canvas .image-photo {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-origin: center;
+}
+.missing-image { padding: 12px; color: #333; text-align: center; line-height: 20px; }
+.image-toolbar {
+  display: flex;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  height: 30px;
+  padding: 2px 5px;
+  border-top: 1px solid #aca899;
+  background: #ece9d8;
+}
+.image-toolbar button {
+  display: grid;
+  place-items: center;
+  flex: 0 0 25px;
+  width: 25px;
+  min-width: 25px;
+  height: 25px;
+  padding: 3px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: #000;
+  box-shadow: none;
+}
+.image-toolbar button:hover:not(:disabled) { border-color: #cecec3 #84847b #84847b #cecec3; }
+.image-toolbar button:active:not(:disabled) { border-color: #84847b #fff #fff #84847b; }
+.image-toolbar button img { display: block; pointer-events: none; }
+.image-toolbar .toolbar-separator { align-self: center; width: 2px; height: 20px; margin: 0 4px; border-left: 1px solid #aca899; border-right: 1px solid #fff; }
+.image-zoom-label { min-width: 30px; margin-left: 7px; color: #333; font-size: 11px; }
+.image-status { flex: 0 0 19px; height: 19px; padding: 1px 5px; border-top: 1px solid #c1c8d2; background: #ece9d8; color: #333; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+
+/* winmine.exe: 16px cell bitmaps and original 13×23 LED digits. */
+.mines-shell { background: #c0c0c0; }
+.mines-shell > .app-menu-bar { flex: none; background: #ece9d8; }
+.mines-app { display: flex; flex: 1 1 0; flex-direction: column; align-items: center; justify-content: flex-start; min-height: 0; padding: 7px; background: #c0c0c0; }
+.mines-frame { flex: none; padding: 7px; border: 3px solid; border-color: #fff #808080 #808080 #fff; background: #c0c0c0; }
+.mines-toolbar { display: flex; align-items: center; justify-content: space-between; min-height: 38px; margin-bottom: 7px; padding: 3px 5px; border: 2px solid; border-color: #808080 #fff #fff #808080; background: #c0c0c0; }
+.mines-led { display: inline-flex; padding: 1px; gap: 0; border: 1px solid; border-color: #808080 #fff #fff #808080; background: #000; }
+.mines-led img { display: block; width: 13px; height: 23px; image-rendering: pixelated; }
+.mines-face { display: grid; place-items: center; width: 24px; height: 24px; min-width: 24px; margin: 0 5px; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.mines-face img { display: block; width: 24px; height: 24px; image-rendering: pixelated; }
+.mines-face:active { background: url('/assets/themes/xp/mines-original/face-pressed.png') center/24px 24px no-repeat; }
+.mines-face:active img { visibility: hidden; }
+.mines-grid { display: grid; grid-template-columns: repeat(9, 16px); grid-template-rows: repeat(9, 16px); border: 3px solid; border-color: #808080 #fff #fff #808080; }
+.mine-cell { display: grid; place-items: center; width: 16px; height: 16px; min-width: 16px; min-height: 16px; margin: 0; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.mine-cell.revealed, .mine-cell.revealed.blank { border: 0; box-shadow: none; background: transparent; }
+.mine-cell img { display: block; width: 16px; height: 16px; image-rendering: pixelated; }
+.mine-cell:focus-visible { position: relative; outline: 1px dotted #000; outline-offset: -3px; z-index: 1; }
+.mines-result { margin: 5px 0 0; color: #000; font-size: 12px; line-height: 16px; }

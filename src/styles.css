@@ -1,0 +1,6 @@
+@import './themes/xp/foundation.css';
+@import './themes/xp/shell.css';
+@import './themes/xp/files.css';
+@import './themes/xp/daily-apps.css';
+
+.asset-missing { margin: auto; padding: 16px; color: #666; font: 12px/16px var(--xp-font); text-align: center; }

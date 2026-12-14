@@ -1,0 +1,107 @@
+/* Startup and network views consume the shell's 1024×768 coordinate system. */
+.xp-startup { position: absolute; inset: 0; z-index: 850; width: 1024px; height: 768px; overflow: hidden; user-select: none; color: #fff; background: #000; font: 12px/16px var(--xp-font); }
+.xp-startup-off { display: grid; place-items: center; }
+.xp-machine-power { display: flex; align-items: center; gap: 12px; border: 0; background: transparent; color: #ddd; padding: 12px; }
+.xp-machine-power:hover { color: #fff; }
+.xp-machine-power:focus-visible { outline: 1px dotted #fff; outline-offset: 3px; }
+.xp-wake-surface { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #000; color: transparent; cursor: none; }
+.xp-wake-surface:focus-visible { outline: none; }
+/* The complete native 640×480 kernel bitmap is uniformly scaled by 1.6. */
+.xp-boot-original { display: block; width: 1024px; height: 768px; image-rendering: pixelated; }
+.xp-boot-progress { position: absolute; left: 411.2px; top: 566.4px; width: 195.2px; height: 14.4px; overflow: hidden; }
+.xp-boot-progress > img { position: absolute; left: -35.2px; top: 0; width: 35.2px; height: 14.4px; image-rendering: pixelated; animation: xp-boot-blocks 2s linear infinite; }
+@keyframes xp-boot-blocks { to { transform: translateX(230.4px); } }
+/* Colors, original bitmaps and font metrics come from logonui UIFILE 1000. */
+.xp-logon-screen { display: flex; flex-direction: column; background: rgb(90,126,220); }
+.xp-logon-top { position: relative; flex: 0 0 80px; background: rgb(0,48,156); }
+.xp-logon-top::after { content: ''; position: absolute; bottom: 0; height: 2px; left: 0; right: 0; background: url('/assets/themes/xp/startup-original/logon-divider-top.png') left top / 100% 2px no-repeat; }
+.xp-logon-main { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; background: rgb(90,126,220) url('/assets/themes/xp/startup-original/logon-glow.png') left top no-repeat; }
+.xp-logon-bottom { position: relative; flex: 0 0 96px; display: flex; align-items: center; justify-content: space-between; padding: 20px 25px; background: linear-gradient(90deg,rgb(57,52,173),rgb(0,48,156)); }
+.xp-logon-bottom::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: url('/assets/themes/xp/startup-original/logon-divider-bottom.png') left top / 100% 2px no-repeat; }
+.xp-logon-message { position: absolute; right: calc(50% + 22px); top: 50%; color: rgb(239,247,255); font: italic bold 36pt/64px var(--xp-font); font-synthesis: style weight; text-shadow: 2px 3px rgb(49,81,181); white-space: nowrap; transform: translateY(-50%); }
+.xp-logon-screen[aria-label="正在注销…"] .xp-logon-message, .xp-logon-screen[aria-label="Windows 正在重新启动…"] .xp-logon-message { right: 25%; font: 24px/36px var(--xp-font); }
+.xp-logon-brand { position: absolute; width: 344px; right: calc(50% + 20px); display: flex; flex-direction: column; align-items: flex-end; gap: 20px; }
+.xp-logon-brand img { width: 137px; height: 86px; }
+.xp-logon-brand p { margin: 0; padding-right: 20px; color: rgb(239,247,255); font: 14pt/25px var(--xp-font); }
+.xp-logon-rule { position: absolute; left: 50%; top: 50%; width: 1px; height: 340px; background: url('/assets/themes/xp/startup-original/logon-divider-vertical.png') no-repeat; transform: translateY(-50%); }
+.xp-logon-accounts { position: absolute; left: calc(50% + 26px); width: 308px; }
+.xp-logon-account { width: 308px; height: 72px; display: flex; align-items: center; gap: 7px; padding: 7px; border: 0; border-radius: 0; background: transparent; color: rgb(239,247,255); font: 14pt/24px var(--xp-font); text-align: left; }
+.xp-logon-account:hover, .xp-logon-account:focus-visible { background: url('/assets/themes/xp/startup-original/logon-account-selected.png') no-repeat; outline: none; }
+.xp-logon-avatar { width: 58px; height: 58px; flex: none; padding: 5px; background: url('/assets/themes/xp/startup-original/logon-avatar-normal.png') no-repeat; }
+.xp-logon-account:hover .xp-logon-avatar, .xp-logon-account:focus-visible .xp-logon-avatar { background-image: url('/assets/themes/xp/startup-original/logon-avatar-selected.png'); }
+.xp-logon-avatar img { display: block; width: 48px; height: 48px; object-fit: cover; }
+.xp-logon-power { border: 0; background: transparent; color: #fff; display: flex; align-items: center; gap: 2px; min-height: 26px; padding: 0; font: 14pt/26px var(--xp-font); }
+.xp-logon-power:hover, .xp-logon-power:focus-visible { text-decoration: underline; outline: none; }
+.xp-logon-footer-copy { width: 325px; padding-left: 18px; font: 9pt/19px var(--xp-font); color: #fff; }
+
+/* These are content surfaces: native title bars and modality belong to DesktopWindow. */
+.broadband-app { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; overflow: auto; padding: 12px; background: #ece9d8; color: #000; font: 12px/16px var(--xp-font); }
+.broadband-banner { display: block; flex: none; align-self: center; width: 319px; height: 137px; max-width: 100%; object-fit: contain; margin-bottom: 20px; }
+.broadband-fields { display: flex; flex-direction: column; gap: 8px; }
+.broadband-fields > label { display: grid; grid-template-columns: 78px 1fr; align-items: center; gap: 4px; }
+.broadband-fields input, .broadband-property-panel input:not([type="checkbox"]):not([type="radio"]) { min-width: 0; width: 100%; height: 23px; border: 1px solid #7f9db9; border-radius: 0; padding: 2px 5px; background: #fff; }
+.broadband-fields input[type="password"] { font: 13px var(--xp-font); letter-spacing: 1px; }
+.broadband-fields input:focus-visible { outline: 1px solid #346abb; outline-offset: 0; }
+.broadband-app fieldset { min-width: 0; padding: 10px 12px 12px; margin: 8px 0; }
+.broadband-app legend { padding: 0 4px; }
+.broadband-remember { border: 0 !important; margin: 18px 0 10px !important; padding: 0 !important; }
+.broadband-remember label, .broadband-property-panel fieldset > label { display: flex; align-items: center; gap: 0; min-height: 22px; line-height: 16px; }
+.broadband-remember label:not(:first-child) { padding-left: 16px; }
+.broadband-app input[type="radio"] { margin: 0 6px 0 0; }
+.broadband-actions { display: flex; justify-content: flex-end; gap: 6px; margin-top: auto; padding-top: 13px; flex: none; }
+.broadband-actions .xp-button { min-width: 0; flex: 0 1 74px; padding: 2px 7px; white-space: nowrap; }
+.broadband-tabs { display: flex; align-items: flex-end; min-height: 25px; flex: none; padding-left: 2px; }
+.broadband-tabs > button { position: relative; min-width: 48px; height: 23px; padding: 3px 11px; border: 0 solid transparent; border-radius: 0; background: none; border-image: url('/assets/themes/xp/luna-original/tab-item-normal.png') 6 fill / 6px stretch; }
+.broadband-tabs > button:hover:not(:disabled) { border-image-source: url('/assets/themes/xp/luna-original/tab-item-hover.png'); }
+.broadband-tabs > button[aria-selected="true"] { z-index: 1; height: 25px; margin-bottom: -1px; border-image-source: url('/assets/themes/xp/luna-original/tab-item-selected.png'); }
+.broadband-tabs > button:focus-visible { border-image-source: url('/assets/themes/xp/luna-original/tab-item-focused.png'); }
+.broadband-property-panel, .broadband-status-panel { flex: 1; min-height: 0; padding: 13px 12px; margin-top: -1px; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/tab-pane.png') 2 4 4 2 fill / 2px 4px 4px 2px stretch; background: url('/assets/themes/xp/luna-original/tab-body.png') left top repeat-x; overflow: auto; }
+.broadband-property-panel > p { margin: 5px 0 12px; line-height: 18px; }
+.broadband-device { display: flex; align-items: center; height: 56px; padding: 5px 9px; border: 1px solid #7f9db9; background: #fff; }
+.broadband-property-panel fieldset > label:has(input:not([type="checkbox"]):not([type="radio"])) { display: grid; gap: 7px; }
+.broadband-property-note { color: #333; line-height: 18px; }
+.broadband-protocols { min-height: 116px; padding: 7px; border: 1px solid #7f9db9; background: white; }
+.broadband-protocols label { display: flex; align-items: center; min-height: 25px; }
+.broadband-status { padding: 10px; }
+.broadband-status-connection { display: flex; align-items: flex-start; gap: 18px; }
+.broadband-app dl { display: grid; flex: 1; grid-template-columns: 78px 1fr; gap: 7px 10px; margin: 0; }
+.broadband-app dt, .broadband-app dd { margin: 0; line-height: 16px; overflow-wrap: anywhere; }
+.broadband-activity { display: grid; grid-template-columns: 58px 1fr 40px 1fr; align-items: center; justify-items: center; gap: 7px 0; text-align: center; }
+.broadband-activity > :nth-child(4n + 1) { justify-self: start; }
+.broadband-status-actions { flex: none; display: flex; align-items: center; gap: 7px; padding-top: 12px; }
+.broadband-status-actions > span { flex: 1; }
+.broadband-status-actions .xp-button { min-width: 67px; padding: 2px 8px; }
+.broadband-progress-app { padding: 22px 16px 14px; }
+.broadband-progress-copy { display: flex; align-items: center; gap: 16px; min-height: 95px; }
+.broadband-progress-copy p { margin: 0; line-height: 21px; }
+.broadband-progress-app .broadband-actions { margin-top: 0; }
+.broadband-error { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0 13px; }
+.broadband-error > .xp-icon { margin-top: 3px; }
+.broadband-error strong { font-weight: normal; }
+.broadband-error p { margin: 5px 0 0; line-height: 18px; }
+.broadband-credentials:has(.broadband-error) .broadband-banner { display: none; }
+.broadband-credentials:has(.broadband-error) .broadband-remember { margin-top: 12px !important; }
+
+.network-connections-app { flex: 1; min-height: 0; min-width: 0; display: flex; flex-direction: column; background: #fff; }
+.network-connections-toolbar { flex: none; }
+.network-connections-app .explorer-addressbar .address-dropdown { border: 0; background: url('/assets/themes/xp/luna-original/combo-button-normal.png') center / 100% 100% no-repeat; }
+.network-connections-list { position: relative; flex: 1; min-width: 0; padding: 13px 15px; overflow: auto; background: #fff; }
+.network-connection-entry { display: flex; gap: 9px; align-items: center; margin: 13px 0; width: 285px; max-width: 100%; min-height: 68px; padding: 7px; border: 1px solid transparent; color: #000; background: transparent; text-align: left; }
+.network-connection-entry > span { display: flex; flex-direction: column; min-width: 0; gap: 3px; }
+.network-connection-entry strong { font-weight: bold; }
+.network-connection-entry small { color: #777; font-size: 12px; line-height: 15px; overflow-wrap: anywhere; }
+.network-connection-entry.selected { color: #fff; background: #316ac5; border-color: #2456a4; }
+.network-connection-entry.selected small { color: #fff; }
+.network-connection-entry:focus-visible { outline: 1px dotted #666; outline-offset: -4px; }
+.network-connection-menu { left: 75px; top: 108px; }
+
+/* App's final save/close phases use the same original logon resources. */
+.xp-shutdown-screen { background: rgb(90,126,220); }
+.xp-shutdown-screen > .xp-shutdown-bar:first-child { height: 80px; background: rgb(0,48,156); }
+.xp-shutdown-screen > .xp-shutdown-bar:first-child::after { background: url('/assets/themes/xp/startup-original/logon-divider-top.png') left top / 100% 2px no-repeat; }
+.xp-shutdown-screen > .xp-shutdown-bar:last-child { height: 96px; background: linear-gradient(90deg,rgb(57,52,173),rgb(0,48,156)); }
+.xp-shutdown-screen > .xp-shutdown-bar:last-child::before { background: url('/assets/themes/xp/startup-original/logon-divider-bottom.png') left top / 100% 2px no-repeat; }
+.xp-shutdown-screen > .xp-shutdown-mid { background: rgb(90,126,220) url('/assets/themes/xp/startup-original/logon-glow.png') left top no-repeat; }
+.xp-shutdown-screen .xp-shutdown-content { font: 14pt/25px var(--xp-font); }
+
+@media (prefers-reduced-motion: reduce) { .xp-boot-progress > img { animation: none; transform: translateX(115.2px); } }

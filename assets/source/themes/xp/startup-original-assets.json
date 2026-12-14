@@ -1,0 +1,1010 @@
+{
+  "schemaVersion": 1,
+  "sourceUrl": "https://archive.org/download/en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974_202206/en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974.iso",
+  "sources": {
+    "logonui": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/logonui-ex_/logonui.exe",
+      "bytes": 514560,
+      "sha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713"
+    },
+    "ntoskrnl": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/ntoskrnl-ex_/ntoskrnl.exe",
+      "bytes": 2188928,
+      "sha256": "6005a1a1db35481612ef76856a609954990f058bfc42dfa7b0d43402bf3f3dcf"
+    },
+    "rasdlg": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/rasdlg-dl_/rasdlg.dll",
+      "bytes": 658432,
+      "sha256": "ec21ed13e526617697cd8e6d79fc706cbda0af36c02c05b39e8603b217e406bc"
+    },
+    "netshell": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/netshell-dl_/netshell.dll",
+      "bytes": 1703936,
+      "sha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02"
+    },
+    "wscui": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/wscui-cp_/wscui.cpl",
+      "bytes": 148480,
+      "sha256": "534a15487b422a1131cab929d85df16cbdec4be718adc7dc4b6ffc54184a5658"
+    },
+    "hnetcfg": {
+      "path": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/hnetcfg-dl_/hnetcfg.dll",
+      "bytes": 344064,
+      "sha256": "f34db3b3dd65f0135f1f7005703b824d2c9b17f7a43062f1ffbec53b3b26efc3"
+    }
+  },
+  "assets": [
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-glow.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-glow.png",
+      "width": 219,
+      "height": 207,
+      "mode": "RGBA",
+      "bytes": 11935,
+      "sha256": "630411649a84bb67173d2e4562e0f38f8e7c0c86673c9f42251ce2dd02f0d3d3",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 100,
+      "languageId": 1033,
+      "resourceSha256": "2af5c1f0da830c75f40f76a57a176d2cc0947c5d4c38623e8e42f18c1be2fd03",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-go.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-go.png",
+      "width": 26,
+      "height": 26,
+      "mode": "RGBA",
+      "bytes": 1274,
+      "sha256": "410f527487beb0a993b11b67fb39ef90bcb651aff2d97df3d21ff30464a16479",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 103,
+      "languageId": 1033,
+      "resourceSha256": "54c676eced7072d21196a19a67519b3ce4a5ac029d55935d95e7fd2515643f97",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-go-focused.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-go-focused.png",
+      "width": 26,
+      "height": 26,
+      "mode": "RGBA",
+      "bytes": 1272,
+      "sha256": "b2a3f8c7908a3901aa07556e03c9b4d63091a9eb2f9be5bb30afeefc8f3fb35a",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 104,
+      "languageId": 1033,
+      "resourceSha256": "518c7e886ebce1fa15c2e7c94d3005094b9ee13448173491f863f896a9bb9033",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-power.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-power.png",
+      "width": 26,
+      "height": 26,
+      "mode": "RGBA",
+      "bytes": 1468,
+      "sha256": "8f43e1b39221ece872874e2fb02c3d8c982fb354376ef8eada196ba49db53c0f",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 107,
+      "languageId": 1033,
+      "resourceSha256": "c24b208c9bbbccc25a5f26076d5c2853567ad74e89cc1f303df2b7a095ce0092",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-account-selected.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-account-selected.png",
+      "width": 308,
+      "height": 72,
+      "mode": "RGBA",
+      "bytes": 6304,
+      "sha256": "6a79735f0cbad9426bd6e2ac7a667a0fbbabb541921151e2d08b4d07d28de56c",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 112,
+      "languageId": 1033,
+      "resourceSha256": "672a99c37cf7915322cad3ded33188802995d16a2e3e782151f993a6c0873064",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": "#ff00ff",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-avatar-normal.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-avatar-normal.png",
+      "width": 58,
+      "height": 58,
+      "mode": "RGBA",
+      "bytes": 577,
+      "sha256": "f268616b71d3beb2e7281a41a62225033b13d4bba5fd4e31b265838661238eb7",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 113,
+      "languageId": 1033,
+      "resourceSha256": "03627f13fe5b330a527e841ff867bb15f5a759b1029ad22e4b34f390fed799a7",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-avatar-selected.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-avatar-selected.png",
+      "width": 58,
+      "height": 58,
+      "mode": "RGBA",
+      "bytes": 670,
+      "sha256": "3ec4d740e2efa86e8ba7115962fcdc807b86e5d5db3756304fcd2d4c70b0d1dc",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 119,
+      "languageId": 1033,
+      "resourceSha256": "e0a0631e6811c32cebd524259c40f2348d1105e68db1c86b2f11ae4da035a7c7",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-brand.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-brand.png",
+      "width": 137,
+      "height": 86,
+      "mode": "RGBA",
+      "bytes": 8863,
+      "sha256": "82708a8218257a728986429a39aaa5a9e24d960e5b21a127763d83752bfa5269",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 123,
+      "languageId": 1033,
+      "resourceSha256": "ba3277d211efbf47f90332d060435764365d0b73a32f8ea7e38f3f4d6edf437f",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-divider-vertical.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-divider-vertical.png",
+      "width": 1,
+      "height": 340,
+      "mode": "RGBA",
+      "bytes": 283,
+      "sha256": "e906a4a9fe9117cef6c4b7c9e240c51369259e1006b10c61e5cc0fabb73dd23f",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 124,
+      "languageId": 1033,
+      "resourceSha256": "0aa98181f24a02cbfd7b19818373afef0ff75ab8c798acfaae12bae7505ea5a9",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-divider-top.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-divider-top.png",
+      "width": 800,
+      "height": 2,
+      "mode": "RGBA",
+      "bytes": 677,
+      "sha256": "647e83dd9574f0d3fcd67c914858c1ad0635a83ab1881cb7db29565bcb68d4d9",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 125,
+      "languageId": 1033,
+      "resourceSha256": "2d62cc97a5b3b9dafb0b245c5e57dc59e8640a4fb70a3845936f05be8812e000",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/logon-divider-bottom.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/logon-divider-bottom.png",
+      "width": 800,
+      "height": 3,
+      "mode": "RGBA",
+      "bytes": 689,
+      "sha256": "7937028b8d585dbdbb83da3ac3f06dc903d1d40012060bbfdfaab68f17501fee",
+      "source": "logonui",
+      "sourceSha256": "032b6d1f541f180a2fe619664ef180d3fd748aef7e311ba925fced74e7ed4713",
+      "resourceType": 2,
+      "resourceId": 126,
+      "languageId": 1033,
+      "resourceSha256": "6f67c0fb81f58423a088a3bcc4b6927a9daada6c483eea3b44e056b91b8ea129",
+      "crop": null,
+      "derivation": {
+        "decode": "original DIB; preserve BGRA alpha",
+        "colorKey": null,
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/boot-screen.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/boot-screen.png",
+      "width": 640,
+      "height": 480,
+      "mode": "P",
+      "bytes": 6041,
+      "sha256": "2356be78b38aac3535c83c9a314ae2944f670556bd6ecbacce4a8f1141148fe6",
+      "source": "ntoskrnl",
+      "sourceSha256": "6005a1a1db35481612ef76856a609954990f058bfc42dfa7b0d43402bf3f3dcf",
+      "resourceType": 2,
+      "resourceId": 1,
+      "languageId": 1033,
+      "resourceSha256": "3ed9fb9f1573d2fbd6f9e6f16cc50b92d26225bc4b70b0907801779a50b323fc",
+      "crop": null,
+      "derivation": {
+        "decode": "4bpp indexed DIB restored using source-kernel boot palette",
+        "paletteFileOffset": 482567,
+        "paletteBytes": "0000000000151a200046464600d23e2d00016553000535b2007e7e7e0000928900fc7f5e00206bf700ffa68d0004dc8e001bbcf300bcbcbc00fcfcfc00ffffff",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/boot-progress.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/boot-progress.png",
+      "width": 22,
+      "height": 9,
+      "mode": "P",
+      "bytes": 881,
+      "sha256": "7b08d577e62d9899510c1abb50692d837c634aaf266e1d67173aa213746dd490",
+      "source": "ntoskrnl",
+      "sourceSha256": "6005a1a1db35481612ef76856a609954990f058bfc42dfa7b0d43402bf3f3dcf",
+      "resourceType": 2,
+      "resourceId": 8,
+      "languageId": 1033,
+      "resourceSha256": "5bcbd4f0e57d0ba689e8ff500e8f6a6d436e39b8459e570e6d53c01bbf0ea26b",
+      "crop": null,
+      "derivation": {
+        "decode": "4bpp indexed DIB restored using source-kernel boot palette",
+        "paletteFileOffset": 482567,
+        "paletteBytes": "0000000000151a200046464600d23e2d00016553000535b2007e7e7e0000928900fc7f5e00206bf700ffa68d0004dc8e001bbcf300bcbcbc00fcfcfc00ffffff",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-banner.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-banner.png",
+      "width": 319,
+      "height": 137,
+      "mode": "RGBA",
+      "bytes": 36435,
+      "sha256": "ff69d65527b3ef6a21b747323404b9465d0f41409672ee38598492fff013ae36",
+      "source": "rasdlg",
+      "sourceSha256": "ec21ed13e526617697cd8e6d79fc706cbda0af36c02c05b39e8603b217e406bc",
+      "resourceType": 2,
+      "resourceId": 1678,
+      "languageId": 1033,
+      "resourceSha256": "3b565af4831e00bdbc32a52a8f168b03b1a6a705e365a1b0abd35beb20245b8d",
+      "crop": null,
+      "derivation": {
+        "decode": "original indexed DIB",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-progress-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-progress-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 762,
+      "sha256": "32bca05624fd319c05fe5cb48e34b2f2c3675d05a84778f1e05a6825c8af4391",
+      "source": "rasdlg",
+      "sourceSha256": "ec21ed13e526617697cd8e6d79fc706cbda0af36c02c05b39e8603b217e406bc",
+      "resourceType": 14,
+      "resourceId": 563,
+      "languageId": 1033,
+      "resourceSha256": "d535a129604c5111b886e975487f5d10d8309eaaa757564859f9ea2b85e6a8bb",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          16,
+          16
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 26,
+        "iconResourceSha256": "80280ee849d427a9765080f418ea2a2aa303beccb82cd9c49930db12c4eedd55",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-progress-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-progress-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 2215,
+      "sha256": "1a5efbb3aed196e6a729c291e55ac2b2ec5b06a844696874bfe965586c63a0d9",
+      "source": "rasdlg",
+      "sourceSha256": "ec21ed13e526617697cd8e6d79fc706cbda0af36c02c05b39e8603b217e406bc",
+      "resourceType": 14,
+      "resourceId": 563,
+      "languageId": 1033,
+      "resourceSha256": "d535a129604c5111b886e975487f5d10d8309eaaa757564859f9ea2b85e6a8bb",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 25,
+        "iconResourceSha256": "77230a1b3e770e18541b74fff190147b80c3de7566500670f912022672702225",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-progress-48.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-progress-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 4211,
+      "sha256": "9ea1ee23aaa0ea2064696c1018a6ad49c4d7411b773538d4b5393fa3ecc7a2d7",
+      "source": "rasdlg",
+      "sourceSha256": "ec21ed13e526617697cd8e6d79fc706cbda0af36c02c05b39e8603b217e406bc",
+      "resourceType": 14,
+      "resourceId": 563,
+      "languageId": 1033,
+      "resourceSha256": "d535a129604c5111b886e975487f5d10d8309eaaa757564859f9ea2b85e6a8bb",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          48,
+          48
+        ],
+        "outputSize": [
+          48,
+          48
+        ],
+        "iconResourceId": 24,
+        "iconResourceSha256": "8a1ceb3d2f90c8d8950536284238794fc8607aba637d715b27c4f41f109d6922",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-connected-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-connected-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 224,
+      "sha256": "d74a3ffa018cbd3e3491e4ec239a6ec6c73f4ca1320347ae5441cb6cfd6b537b",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 142,
+      "languageId": 1033,
+      "resourceSha256": "8e8dae6fc02a4961c2b621194a3dea721b9b4ff35656fd0d78fe4bc7bf994ad5",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 175,
+        "iconResourceSha256": "994f93d91d362c620e278a84b484c0ae5bae39d8eb923a8d4d5634d90e56e86e",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": "nearest"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-connected-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-connected-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 405,
+      "sha256": "637467036a14949ed4e41727af5cbe8ba308d40d38a10fb37a655cc429d9c78e",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 142,
+      "languageId": 1033,
+      "resourceSha256": "8e8dae6fc02a4961c2b621194a3dea721b9b4ff35656fd0d78fe4bc7bf994ad5",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 175,
+        "iconResourceSha256": "994f93d91d362c620e278a84b484c0ae5bae39d8eb923a8d4d5634d90e56e86e",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-connected-48.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-connected-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 505,
+      "sha256": "67440d5ff7588edeb53147e25f15d4745bb54f8989da3576a03c740c13d9b27a",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 142,
+      "languageId": 1033,
+      "resourceSha256": "8e8dae6fc02a4961c2b621194a3dea721b9b4ff35656fd0d78fe4bc7bf994ad5",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          48,
+          48
+        ],
+        "iconResourceId": 175,
+        "iconResourceSha256": "994f93d91d362c620e278a84b484c0ae5bae39d8eb923a8d4d5634d90e56e86e",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": "nearest"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-disconnected-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-disconnected-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 204,
+      "sha256": "09e6449cb9be7631785e80fbc90a620170767c7ed3f57b2cf910cf62ae2b64be",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 143,
+      "languageId": 1033,
+      "resourceSha256": "a83a59ee45cd00594edfadf8b2020ab597c3e9a698dc4990004d3cd28abed3d0",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 177,
+        "iconResourceSha256": "628f9ad06b3191565daed3c52b82338a4a901c53cc874bf0ed2818c11dff1dd8",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": "nearest"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-disconnected-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-disconnected-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 360,
+      "sha256": "26ba92d56daf45e9966c44c11bc0fb2e4a16ea260efe011f050ede9ec87cd764",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 143,
+      "languageId": 1033,
+      "resourceSha256": "a83a59ee45cd00594edfadf8b2020ab597c3e9a698dc4990004d3cd28abed3d0",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 177,
+        "iconResourceSha256": "628f9ad06b3191565daed3c52b82338a4a901c53cc874bf0ed2818c11dff1dd8",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/broadband-disconnected-48.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/broadband-disconnected-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 457,
+      "sha256": "fdd1b984f1dd80698f77ff8488eb0bd70dd0a402dfb3c2e8d02c21162bbdd94f",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 143,
+      "languageId": 1033,
+      "resourceSha256": "a83a59ee45cd00594edfadf8b2020ab597c3e9a698dc4990004d3cd28abed3d0",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          48,
+          48
+        ],
+        "iconResourceId": 177,
+        "iconResourceSha256": "628f9ad06b3191565daed3c52b82338a4a901c53cc874bf0ed2818c11dff1dd8",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": "nearest"
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/tray-connected-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/tray-connected-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 620,
+      "sha256": "27659d7c8ac87fa2369299e297ffc70b31265e6c07953541b7a4af815cab8c42",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 190,
+      "languageId": 1033,
+      "resourceSha256": "b328f8ec97a778457bbd0584945320bfe98e16f1f1b6b13f5577ceae3136830f",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          16,
+          16
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 214,
+        "iconResourceSha256": "740aabfc7a76d7cd1851d2b4e2f83b17a6e5d96dfa80ed685c348a6783df6d47",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/tray-idle-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/tray-idle-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 511,
+      "sha256": "e00ea4bb205c09b1518f6af69145f094013b7cbe866b862280c1a10ae3a1ec02",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 193,
+      "languageId": 1033,
+      "resourceSha256": "8a1bcc1abfe5f01536a5302c549f634480254b1e6f9a34e69a10aae550f4834c",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          16,
+          16
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 223,
+        "iconResourceSha256": "475e4db48562f3e5ad49e9ed81eb33db3254dd21d387b106bd251add207090c6",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/tray-disconnected-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/tray-disconnected-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 598,
+      "sha256": "d224137d6e2776a68d7364bf38e2a348fc011596b2ab64fd0c65113968f41c5c",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 195,
+      "languageId": 1033,
+      "resourceSha256": "ad0288e05aab969ba07d24f7b648e2ccd859c707ec6dcf8527e1b7e9a69e5408",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          16,
+          16
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 239,
+        "iconResourceSha256": "2b52fe4e08f4d4844dffd277a96df88376c8d116be0fdaf964de3a94f72952a7",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/network-folder-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/network-folder-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 884,
+      "sha256": "c755a71cb564302e976a42046a5fe6f4c6da3f3b67446a5346f60b9e507b2d63",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1116,
+      "languageId": 1033,
+      "resourceSha256": "59bc37531dcb12ded7123e1dceeceda838b685c1ee069a1d38d5b6e0da255083",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          16,
+          16
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 306,
+        "iconResourceSha256": "477d15d085f64297c707b18f4c5945fb528e65c3b05963c48ce4bb1c7c962904",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/network-folder-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/network-folder-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 2514,
+      "sha256": "0c49ba3f605bb95f7558e5123d5a072579cb302cd6afe4cdfa42acf036eea449",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1116,
+      "languageId": 1033,
+      "resourceSha256": "59bc37531dcb12ded7123e1dceeceda838b685c1ee069a1d38d5b6e0da255083",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 304,
+        "iconResourceSha256": "998419257e3189d43b472251f861e108e06a263cb064b030a09f2d5fb4c0c92b",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/network-folder-48.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/network-folder-48.png",
+      "width": 48,
+      "height": 48,
+      "mode": "RGBA",
+      "bytes": 4396,
+      "sha256": "4687f4e0e5fb06902fbfaf0a4c36de24d957a6d5bff26861b3a336955d38386a",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1116,
+      "languageId": 1033,
+      "resourceSha256": "59bc37531dcb12ded7123e1dceeceda838b685c1ee069a1d38d5b6e0da255083",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          48,
+          48
+        ],
+        "outputSize": [
+          48,
+          48
+        ],
+        "iconResourceId": 303,
+        "iconResourceSha256": "c0484a1c527d5ca9b0f822a1afe73c49655cb13c37996794e099bb81c0a4982c",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/security-shield-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/security-shield-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 1692,
+      "sha256": "25e8c12f21f8b807b458ea0f84c5df3b755bc686180e91d47754743692a63a2c",
+      "source": "wscui",
+      "sourceSha256": "534a15487b422a1131cab929d85df16cbdec4be718adc7dc4b6ffc54184a5658",
+      "resourceType": 14,
+      "resourceId": 200,
+      "languageId": 1033,
+      "resourceSha256": "4a2d022975e1b62b89e1e757b73f563b68b21b71edf8cac8dbbf062b2cb2d2fe",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 5,
+        "iconResourceSha256": "c920f3bb5edfe8162ea2704bb2f0d1541313e6eafac24cd8a8fab94d043eb18f",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/network-adapter-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/network-adapter-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 1261,
+      "sha256": "37419c7fe537ecab96b667b22dca8a63e2ee33817fd43e25fb9d92db7d05f58e",
+      "source": "hnetcfg",
+      "sourceSha256": "f34db3b3dd65f0135f1f7005703b824d2c9b17f7a43062f1ffbec53b3b26efc3",
+      "resourceType": 14,
+      "resourceId": 62,
+      "languageId": 1033,
+      "resourceSha256": "aea8c214c0b0f1d5b36debf8989361fe0b737993a9a9535856a22bc1cc68b604",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 10,
+        "iconResourceSha256": "3603f3019f590b1e8bf10ee904a14e746cf16faf450a8e9095bb73c4cf18e46e",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/activity-idle-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/activity-idle-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 1778,
+      "sha256": "48afce9d4a8c9a784d475c9d00c54828c3a1931a2655ebb78c352ec3b99b3447",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1916,
+      "languageId": 1033,
+      "resourceSha256": "73821d89ef9e68a4228aee068fed8f8ba477af19b48452e80b7117aff46f05d7",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 119,
+        "iconResourceSha256": "cca0beea24d146e9974d5d41d610c8d980bb35defba75f16fd7a8673d6dd5b20",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/activity-received-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/activity-received-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 1752,
+      "sha256": "cbacca7b60b3c596ba6f70e13e4f3b41a8674e4bc703b97341e0e9b5621a32db",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1917,
+      "languageId": 1033,
+      "resourceSha256": "0f5fcfbf3992866bc251d9055389b832f2f865e7d6a9f1ce63b3a9169143d2e8",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 126,
+        "iconResourceSha256": "6d8da9131b703cbe6ddc6a8271f3da5b02c10482ca705dfac9db78d588162aca",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/activity-sent-32.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/activity-sent-32.png",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "bytes": 1784,
+      "sha256": "2f2fdb5e37039f9cb06b07a04d2b139d4ce774ea1fb3d8dd000423dcc7bd4c2b",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1918,
+      "languageId": 1033,
+      "resourceSha256": "74a28bd8f844d70573a4e24bd611e77f0af3dfe5e3948fb968c955e2fbb13bbe",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          32,
+          32
+        ],
+        "outputSize": [
+          32,
+          32
+        ],
+        "iconResourceId": 131,
+        "iconResourceSha256": "20830c920e63549b7d11d0744184feefa7f05c5b994c8b10231dd22722bf6793",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    },
+    {
+      "output": "public/assets/themes/xp/startup-original/network-properties-16.png",
+      "runtimeUrl": "/assets/themes/xp/startup-original/network-properties-16.png",
+      "width": 16,
+      "height": 16,
+      "mode": "RGBA",
+      "bytes": 572,
+      "sha256": "563d4631223283ba32de4de00af4b7882cc94b5c38590f87d81b241ba5e490cd",
+      "source": "netshell",
+      "sourceSha256": "3c0bfa381cbc2c55b58a8942a7148a6c27e244d26313efb4708dd5858c689e02",
+      "resourceType": 14,
+      "resourceId": 1610,
+      "languageId": 1033,
+      "resourceSha256": "fbad94ab082cd28543cc4d6c2e100e853b539b35a95ccbc55a39069cbdc41612",
+      "crop": null,
+      "derivation": {
+        "nativeSize": [
+          16,
+          16
+        ],
+        "outputSize": [
+          16,
+          16
+        ],
+        "iconResourceId": 349,
+        "iconResourceSha256": "a12bf8cd9278d81fb938409be62119e58e223066a5976d3f3f6f65a7051c7d57",
+        "decode": "original ICO with alpha and AND mask",
+        "resample": false
+      }
+    }
+  ],
+  "originalParameters": {
+    "bootPalette": {
+      "fileOffset": 482567,
+      "bytes": "0000000000151a200046464600d23e2d00016553000535b2007e7e7e0000928900fc7f5e00206bf700ffa68d0004dc8e001bbcf300bcbcbc00fcfcfc00ffffff"
+    },
+    "logonUIFILE": {
+      "resourceType": "UIFILE",
+      "resourceId": 1000,
+      "languageId": 1033,
+      "mainRgb": [
+        90,
+        126,
+        220
+      ],
+      "topRgb": [
+        0,
+        48,
+        156
+      ],
+      "bottomGradientRgb": [
+        [
+          57,
+          52,
+          173
+        ],
+        [
+          0,
+          48,
+          156
+        ]
+      ],
+      "topHeight": 80,
+      "brandSize": [
+        137,
+        86
+      ],
+      "avatarSize": [
+        58,
+        58
+      ],
+      "selectorSize": [
+        308,
+        72
+      ],
+      "originalLayout": "top80rp,bottom options padding25/20/25/20; product137x86; rightpanel384rp; separator1x340"
+    }
+  }
+}

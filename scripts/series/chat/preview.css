@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+html, body, #root { width: 100%; height: 100%; margin: 0; }
+body { min-width: 360px; color: #273441; background: #eef2f5; font: 13px/1.45 "Segoe UI", "Microsoft YaHei UI", sans-serif; }
+button { font: inherit; }
+.preview-page { display: flex; flex-direction: column; width: min(1370px,100%); height: 100%; min-height: 700px; margin: 0 auto; padding: 20px 26px 17px; }
+.preview-top { display: flex; align-items: center; justify-content: space-between; min-height: 84px; gap: 20px; }
+.preview-eyebrow { margin: 0 0 3px; color: #66829a; font-size: 9px; font-weight: 700; letter-spacing: .15em; }
+.preview-top h1 { margin: 0; color: #233746; font-size: 24px; font-weight: 650; letter-spacing: -.03em; }
+.preview-subtitle { margin: 5px 0 0; color: #788793; font-size: 11px; }
+.preview-status { display: flex; align-items: center; gap: 11px; color: #607180; font-size: 11px; }
+.preview-status > span { display: inline-flex; align-items: center; gap: 6px; }
+.preview-status > span::before { width: 7px; height: 7px; content: ""; border-radius: 50%; background: #3eae72; }
+.preview-status > span.is-offline::before { background: #9ca6ae; }
+.preview-status button { min-height: 32px; padding: 0 11px; color: #4d6577; background: #fff; border: 1px solid #d8e0e5; border-radius: 5px; cursor: pointer; }
+.preview-status button:hover { background: #f9fbfc; }
+.preview-tabs { display: flex; align-items: center; gap: 7px; min-height: 45px; margin-top: 6px; padding-bottom: 10px; }
+.preview-tabs button { min-height: 29px; padding: 0 12px; color: #617281; background: #f8fafb; border: 1px solid #dce3e8; border-radius: 15px; cursor: pointer; font-size: 11px; }
+.preview-tabs button:hover { background: #fff; }
+.preview-tabs button.is-active { color: white; background: #327fae; border-color: #327fae; }
+.preview-stage { display: grid; flex: 1; min-height: 0; padding: 14px; place-items: center; background: linear-gradient(145deg,#e3eaef,#eff3f6 47%,#e7edf1); border: 1px solid #dce4e9; border-radius: 9px; }
+.preview-window { display: flex; flex-direction: column; width: min(1060px,100%); height: min(660px,100%); min-height: 400px; overflow: hidden; background: #fff; border: 1px solid #b8c4cc; border-radius: 6px; box-shadow: 0 16px 48px rgb(39 57 71 / 20%),0 2px 5px rgb(39 57 71 / 12%); }
+.preview-window--qq08 { width: min(630px,100%); height: min(528px,100%); }
+.preview-window--qq12 { width: min(660px,100%); height: min(510px,100%); }
+.preview-window--qq14 { width: min(820px,100%); height: min(570px,100%); }
+.preview-titlebar { display: flex; flex: 0 0 35px; align-items: center; justify-content: space-between; padding-left: 10px; color: #33495b; background: linear-gradient(#f9fbfd,#e3ebf1); border-bottom: 1px solid #c5d0d8; font-size: 11px; }
+.preview-titlebar > span:first-child { display: flex; align-items: center; gap: 7px; }
+.preview-title-icon { display: grid; width: 18px; height: 18px; place-items: center; color: white; background: #1981c1; border-radius: 4px; font-size: 11px; font-weight: 700; }
+.preview-title-icon--wechat, .preview-title-icon--wechat4 { background: #20ae63; }
+.preview-caption { display: flex; align-self: stretch; }
+.preview-caption i { display: grid; width: 37px; place-items: center; color: #50616e; border-left: 1px solid rgb(0 0 0 / 5%); font-size: 13px; font-style: normal; }
+.preview-caption i:last-child { color: #fff; background: #dc605a; }
+.preview-window > .series-chat { flex: 1; height: auto; min-height: 0; }
+.preview-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; min-height: 42px; padding-top: 9px; color: #71808a; font-size: 10px; }
+.preview-foot b { color: #405565; font-weight: 650; }
+@media (max-width: 700px) {
+  .preview-page { min-height: 650px; padding: 12px 10px; }
+  .preview-top { min-height: 82px; }
+  .preview-top h1 { font-size: 20px; }
+  .preview-subtitle { max-width: 42ch; font-size: 10px; }
+  .preview-status { flex-direction: column; align-items: flex-end; gap: 5px; }
+  .preview-tabs { flex-wrap: wrap; }
+  .preview-stage { padding: 5px; }
+  .preview-window { min-height: 380px; }
+  .preview-foot { align-items: flex-start; flex-direction: column; gap: 3px; }
+}

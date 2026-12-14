@@ -1,0 +1,3033 @@
+{
+  "source": "Windows XP SP3 original PE resources; extraction log in artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso",
+  "assets": [
+    {
+      "runtimePath": "themes/xp/shell-original/folder-16.png",
+      "sha256": "9c63792a68c76bb04ec2d3f6ba1f22a03c5948d62a5aefe69f0396c2a71ab2ec",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        4,
+        1033
+      ],
+      "resourceId": 26,
+      "resourceSha256": "3b4cb11b67b625810f82506b2623c4b6f353937b9ecc8bed86d67b399521e942",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 416
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-24.png",
+      "sha256": "3a9feef72c5cf3dc22feb0163b22aa1e575c732d924cff9599fbed6a50c5d298",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        4,
+        1033
+      ],
+      "resourceId": 25,
+      "resourceSha256": "6763e2219bb9efbc5ae8b775d27edd35e59b96a54ceee096ecc4ae79a0abeff2",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 964
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-32.png",
+      "sha256": "8db84adcd8a14f0a0280ef95d4d27c0c0c700c7fa7ca97c8f1c9c5cbc039e5b4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        4,
+        1033
+      ],
+      "resourceId": 24,
+      "resourceSha256": "a85b9e2eae5f2475ad4c2a23e83f91390f8053bdc56c83cd6b621908f6e8e738",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1287
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-48.png",
+      "sha256": "1156c53d15f4607b44cd9516b1f0a4679178e92465f1c67fbbdad28b6f452bf2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        4,
+        1033
+      ],
+      "resourceId": 23,
+      "resourceSha256": "b37db3fcf779b568b2d44edac50af9b7d1e8aa5d32e82e38283a002894d1b705",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1866
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-open-16.png",
+      "sha256": "fb338eb754b639f9a5573e32a153362282c323eefbd3e3092ac0a744c059e47e",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        5,
+        1033
+      ],
+      "resourceId": 37,
+      "resourceSha256": "bf695419ace9645480820b1fb501c01486813d97ed73a5f79746140a51cfe1d4",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 423
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-open-32.png",
+      "sha256": "653fb624c6e2b37569c58a42f3c69dc329c9a0fdc572872c32809aca8112281f",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        5,
+        1033
+      ],
+      "resourceId": 36,
+      "resourceSha256": "c97ececacae3c14e7d97fd8e6257f3056382e51c5ea554fe71cc99d23fd793a3",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1374
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-open-48.png",
+      "sha256": "06f0b753470412ba832336430ab26530a1dff4357637dbdf65ef2cdac9a5a5b4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        5,
+        1033
+      ],
+      "resourceId": 35,
+      "resourceSha256": "f86a5aecb8bbe9310697fddd66fa444d7b70a1c9191d87af3df225bad922336e",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2003
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/drive-16.png",
+      "sha256": "f446a268b427f532b8ad5c921e8e38c9d04e53aecdf3808dd1e2980df1914290",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        8,
+        1033
+      ],
+      "resourceId": 57,
+      "resourceSha256": "703da2b87941e64ae2a4f6befc3382f96562271245849ad1567f84390762c14a",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 366
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/drive-32.png",
+      "sha256": "9e5ed4f8145e1356517d7a52db40b7e0cb4e3b13651b31cf9d9ed587df40016b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        8,
+        1033
+      ],
+      "resourceId": 56,
+      "resourceSha256": "d1df54eb0b93e1c26dbf57ca13b1975f2cde34602b24a3fa073e47281f0fddac",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1138
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/drive-48.png",
+      "sha256": "94cbbb19e1cfbbd93c40864d08a46533cba61fad48fa45a2dc51bc9b9f9b3113",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        8,
+        1033
+      ],
+      "resourceId": 55,
+      "resourceSha256": "8a22668183ee54d54405cbdf22a36192717595bd81c805e2d4168f09e89b04c9",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1994
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/computer-16.png",
+      "sha256": "831b07131f0924ee83cf2d89c6d16bcc4d05a7581afb6c382e1a210de02e87d6",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        16,
+        1033
+      ],
+      "resourceId": 126,
+      "resourceSha256": "a3d3bd38904d4e6ecc973c23709761ef6978e2b099cf66578a19219b308b584a",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 765
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/computer-24.png",
+      "sha256": "de3a206124a2c464b0a35357e5b824ec977f0d78f0539c13e5a433f2405730b6",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        16,
+        1033
+      ],
+      "resourceId": 125,
+      "resourceSha256": "2c2793584ef5d4feea71a215e4eb7246dff18e0f38fa5add5eb00b18abcd2bf1",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1629
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/computer-32.png",
+      "sha256": "92bee8d01c6ad583b6b65a881f4e99f5b9c0accd79ed9f039ae134e77d795a86",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        16,
+        1033
+      ],
+      "resourceId": 124,
+      "resourceSha256": "50f15b297b8e5cf0b929daa9d3345736b696ba5f9ec76dc4c61280fd2b484b4b",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2311
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/computer-48.png",
+      "sha256": "6a69a13c3e85deca7cb148e524f845cffc470bc0d1fc5b8c2fc8fc4f45e9d909",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        16,
+        1033
+      ],
+      "resourceId": 123,
+      "resourceSha256": "b8f75bf141983963e242e2bf4b16f0d378e24310270a0dc2f5c0cd02c8f57bd4",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3975
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/network-places-16.png",
+      "sha256": "c755a71cb564302e976a42046a5fe6f4c6da3f3b67446a5346f60b9e507b2d63",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        18,
+        1033
+      ],
+      "resourceId": 145,
+      "resourceSha256": "4d73755b80278e338abc86828ea2b3392897b2c038b249b0e3a7a1db62d969aa",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 884
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/network-places-24.png",
+      "sha256": "e97e8b40320ad85129e5b9e2b257cb94b87631d7e81df8cf843966e59fd8aed1",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        18,
+        1033
+      ],
+      "resourceId": 144,
+      "resourceSha256": "9682fea84c8f3399ba8d8b073a51ec0ac6998498f71077b667325ebfe84958fb",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1427
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/network-places-32.png",
+      "sha256": "0c49ba3f605bb95f7558e5123d5a072579cb302cd6afe4cdfa42acf036eea449",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        18,
+        1033
+      ],
+      "resourceId": 143,
+      "resourceSha256": "998419257e3189d43b472251f861e108e06a263cb064b030a09f2d5fb4c0c92b",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2514
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/network-places-48.png",
+      "sha256": "4687f4e0e5fb06902fbfaf0a4c36de24d957a6d5bff26861b3a336955d38386a",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        18,
+        1033
+      ],
+      "resourceId": 142,
+      "resourceSha256": "c0484a1c527d5ca9b0f822a1afe73c49655cb13c37996794e099bb81c0a4982c",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 4396
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/control-panel-16.png",
+      "sha256": "4dbe50e26186f9afdacd5e77ec8ff29e8d600de546d34fd16d81745c85d1659d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 185,
+      "resourceSha256": "2dbdf5c6d7bccd4480ddbf7d7bf05dcae87156fdeccad925818a0349f24d8d1f",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 815
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/control-panel-24.png",
+      "sha256": "d9b0519a4231075fd585bac6c793ebade427e838ef29bb90843a61b0fa05bee4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 184,
+      "resourceSha256": "676b560f5f3082910067189e819e81a729edc89d376750dea52a865e1374bbf6",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1472
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/control-panel-32.png",
+      "sha256": "fe6b81ecc3f1fdffc7b54e9fb7855590a2bd59f73ebacfff38442351e4cbef6d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 183,
+      "resourceSha256": "888207de5e4f1d07475cc37e1d0a1650b2ec0f8dc5dc18f2eae1683392d81f71",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2219
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/control-panel-48.png",
+      "sha256": "76aecad328bc5e56ba35ac7e53a8d1531f6201845b2449c01da71d54661f08cb",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 182,
+      "resourceSha256": "6f773c86440a8af5852e69df011d688d24ee43237bca1611072e02e67362c59f",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2819
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/search-16.png",
+      "sha256": "7cfc3855cbc4e46ddca60e9a3fffb29be55677766567eb1c8cd2cb2fdaa7fc15",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        23,
+        1033
+      ],
+      "resourceId": 197,
+      "resourceSha256": "a6656c3365bb174c4244a76ed168b5106857a94b646280709bb92aeb8d627056",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 656
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/search-24.png",
+      "sha256": "df50242f53136d5aaefcb9a6e0866dd09a8aba4a4815fca01215b140477e52a3",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        23,
+        1033
+      ],
+      "resourceId": 196,
+      "resourceSha256": "8d777935fec0e5a8bf3ed5fa8995c4faed0ea2ec25a418e3aa3fe9906cb67f83",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1054
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/search-32.png",
+      "sha256": "66c9ab2f6447dcf4e83a9a360f830c56aa11b150ebdcf60c1db546e7b61ec779",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        23,
+        1033
+      ],
+      "resourceId": 195,
+      "resourceSha256": "86d7f811dca1d28b9e6c6db66b45e243494388dc024ef847e57b858904b3bce8",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1549
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/search-48.png",
+      "sha256": "ac40e9a20642512091f8f330e28dc35c2703cdaf0eb3eab2b19d069117cbc0e3",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        23,
+        1033
+      ],
+      "resourceId": 194,
+      "resourceSha256": "ee561d236be72eef2337889094d908a59d5e07c600d56739782e537d61436456",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2520
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/help-16.png",
+      "sha256": "0d5449de74777d281e5fd0953debc77014b113e53e5588b303c962787b41bc26",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        24,
+        1033
+      ],
+      "resourceId": 209,
+      "resourceSha256": "852d7d456e6b2a883d72b57665f0b2ef9d84bf16ade82d837ba3f3a92d6954a8",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 859
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/help-24.png",
+      "sha256": "cb4fbc24a5da3120e2b438120498a68b003047111327f90481c911dd98679c81",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        24,
+        1033
+      ],
+      "resourceId": 208,
+      "resourceSha256": "b72a16efaddf6d6510242d63cead952f7c5a4ccc872b365d346e75795085dde1",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1625
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/help-32.png",
+      "sha256": "6d3b2ee6c98876d0129eabb40d81c2d6c940de3a030b51e51de096fba9879fe5",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        24,
+        1033
+      ],
+      "resourceId": 207,
+      "resourceSha256": "589fc89db0292b9b5d6febc62e907e3fa0fb1dbab5a31dfc3c569afd45025fef",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2483
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/help-48.png",
+      "sha256": "317957fed2687148a6cbfc648f397193032a693fc7d2f5e019d9cfbd308db3e4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        24,
+        1033
+      ],
+      "resourceId": 206,
+      "resourceSha256": "34a0879cd5e7056f7b2bf200ba4a4ef8d0824aeb2e774860c053367be8dd9ff0",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 4020
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/run-16.png",
+      "sha256": "463a4e3c4e8cb5f9a7ff268353a29dd78c4f34f62758ce35d763a608c88c180b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        25,
+        1033
+      ],
+      "resourceId": 220,
+      "resourceSha256": "95b3491969f7e0b417beb85c4ab9928aa3bfdc080fdad7928804f967c242dd30",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 558
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/run-24.png",
+      "sha256": "9adc11dad8884066b24358d718a737a3813c4dbeda0f0f355afe4caf8d900722",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        25,
+        1033
+      ],
+      "resourceId": 219,
+      "resourceSha256": "34fffdf2f7c87ed47474f224473297c7fc51dccdf88f921ab670876fa9a88673",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 946
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/run-32.png",
+      "sha256": "d2c7dbfd18e3133e63f9292789c3be70bc21e660d401a47fbe1f4300e275c5cb",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        25,
+        1033
+      ],
+      "resourceId": 218,
+      "resourceSha256": "8f8ef838ffe256cb446077895c499aa903c3475a0f0646bce5834f43dd00aefe",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1044
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/run-48.png",
+      "sha256": "edd2f0daa30c7553473313112dcf58ff14e3f02e3d1f7e618d10322bbba9d00b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        25,
+        1033
+      ],
+      "resourceId": 217,
+      "resourceSha256": "e42618215d9207d9e4f57a5c20aba3145cf2a1429da37b0bf5294cf5b619b579",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1648
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/shutdown-16.png",
+      "sha256": "38eceaa0e6168b486fc43f99372551ab9df8f74aa79dd7348cc95d24570f7607",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        28,
+        1033
+      ],
+      "resourceId": 244,
+      "resourceSha256": "a601f901dda1ec5422264b7c08fe8fd0f5654ba358802c2b1da331c8507ac77a",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 709
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/shutdown-24.png",
+      "sha256": "dd5412358ef1b063ab5ac3153ecf3eeddbb9aa1b17c2f06de4265925a5d6d068",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        28,
+        1033
+      ],
+      "resourceId": 243,
+      "resourceSha256": "f0eab823cd3a25555d43c11ff2b6fac12edb9738691e075c9d3530f0ec6ed64e",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1285
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/shutdown-32.png",
+      "sha256": "78739601379a512dd22b649860ba369a575bdc8c785e00e170b037169675fa4c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        28,
+        1033
+      ],
+      "resourceId": 242,
+      "resourceSha256": "8d470fa3a3d01f283903f78522955d0a808c451ae3a745444cebbfc645fc7610",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1968
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/shutdown-48.png",
+      "sha256": "0304769818cdfa723fa2c04b47eb753a93b9476a1d66f643e4b328564c2c9cd0",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        28,
+        1033
+      ],
+      "resourceId": 241,
+      "resourceSha256": "91d15b966907b251f8b39339f29fe814e841bcdfb9092ca010cd7f17b0237127",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3466
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/logoff-16.png",
+      "sha256": "651504bef5f4dbcfc480a2d2894ee6af40892ff9a16d43ecedbd49910c9d3c8a",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        45,
+        1033
+      ],
+      "resourceId": 341,
+      "resourceSha256": "acdc8c5f59bbe67c25df1c87aff3bba7ae030958c69c269fc12da86c89fdce6a",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 724
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/logoff-24.png",
+      "sha256": "107b93576a8abc530a9524d32f2f6a40874ab43afad62c9f8d7eba2556d7a3f4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        45,
+        1033
+      ],
+      "resourceId": 340,
+      "resourceSha256": "f22e17b5f4fec0034cdd3ce99ba09f75391c93f9dde98917e382521fc17cb076",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1316
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/logoff-32.png",
+      "sha256": "c726b980a40ea060070063372aac3e648370382bd0ea04a4fad0d3a1e254899c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        45,
+        1033
+      ],
+      "resourceId": 339,
+      "resourceSha256": "7d50c0a15e78f3dbb3701b004669dac5da74d67d97bdcb7589114d005f97306c",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1983
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/logoff-48.png",
+      "sha256": "77f9414d5fb606841048659b6d0eadd681b1f35becdf1151b51141fe31c93596",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        45,
+        1033
+      ],
+      "resourceId": 338,
+      "resourceSha256": "7fae6ba506d8086d1c5e807b3b9a770a1077c0f64e032ee967d805d07e42ad5b",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3697
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/shortcut-overlay-16.png",
+      "sha256": "89e57fb319e80ddc745a307a15cc3d84ce3db178dffffc6ead8b98869d1076cc",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        30,
+        1033
+      ],
+      "resourceId": 255,
+      "resourceSha256": "a70c788292def2d3f9d197f035f8a56a0e801e1cad22a621c1ecf4bd7b47bb70",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 4,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 135
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/shortcut-overlay-32.png",
+      "sha256": "30b5da19ea04b97c44be3324b8383df8064d1211b49180f93a0178bbc19e193e",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        30,
+        1033
+      ],
+      "resourceId": 254,
+      "resourceSha256": "02f725be6428eb2a5c3f643679d23c69a055e5115917a6cee83579644a1487f1",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 4,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 164
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/recycle-16.png",
+      "sha256": "7832db99055f9327064c6199aac46f8ba1f044423e39ff11ac180937085723a3",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        32,
+        1033
+      ],
+      "resourceId": 266,
+      "resourceSha256": "2a0800722592afb165a7632e3026c804349c526c2b792d129b25f40a2550c3ce",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 711
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/recycle-32.png",
+      "sha256": "66dd6674b93735e59f125ef997b3cdffb2f6ca6dfe1345d416788c62a8c84c8c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        32,
+        1033
+      ],
+      "resourceId": 265,
+      "resourceSha256": "9fb9498cdbfb5d23138324c9c4aa60b970a92788038ff3ac403696f82ef53e8d",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1801
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/recycle-48.png",
+      "sha256": "1ab317ce703340f11fe54b0b2782578ee74c17579f565a34b0692955ecfdcc32",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        32,
+        1033
+      ],
+      "resourceId": 264,
+      "resourceSha256": "c2a868f5a66c876b3ed692b5efe4804a1ad02c1a461a825b71dd38ee512d550a",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3054
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/recycle-full-16.png",
+      "sha256": "8f8ba4c07e23f0dc75554a846355e9dfb2d187a118da7a7ae9db502f91100926",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        33,
+        1033
+      ],
+      "resourceId": 275,
+      "resourceSha256": "06400ac42bcdb6d4b5458b4bc03e88b0da0bad92979bd16ea64f3562402f1c4f",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 747
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/recycle-full-32.png",
+      "sha256": "c51828656017c40894cfc509b43fbf909fc69810a55263c820731035aaff9c7f",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        33,
+        1033
+      ],
+      "resourceId": 274,
+      "resourceSha256": "d263683e4c5ca5d44a8ccdea17ce20cc6e0dc0c5f4daccace0a27994f51e1509",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2053
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/recycle-full-48.png",
+      "sha256": "602ae34e62e89d842e69b2eca03b1e300c39d945f78da8bc8e7d464467eaf85c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        33,
+        1033
+      ],
+      "resourceId": 273,
+      "resourceSha256": "a41cfedb78b01586ffea743ce3609cb8ee52de029b49cb571e5b858fc7cea5cb",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3764
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/desktop-16.png",
+      "sha256": "1589fa1d67eca6298c8f4ba37fd7d6c8d249088cbc156b3c480d8f6ffaa478ab",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        35,
+        1033
+      ],
+      "resourceId": 499,
+      "resourceSha256": "dc9bf71bf04f0810513979283f2abcac18dc71c022b999d609f440c1a1c53181",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 669
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/desktop-32.png",
+      "sha256": "7ff938d9266d888f447eca9c98e1af6585f649959f4648cd0735d9ee87ed4bd8",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        35,
+        1033
+      ],
+      "resourceId": 498,
+      "resourceSha256": "11f9b4af0ac86c925eea63395dc0af51b5487f5890b284fe9b149042d8f1df8a",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1966
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/desktop-48.png",
+      "sha256": "7743f272613c288dbbc2283256839e278c983bf8cfcbbb8a732e4715d69cb5bd",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        35,
+        1033
+      ],
+      "resourceId": 497,
+      "resourceSha256": "1222737643103fa2c9025df5369515d4f24cf5f6a01f894f6b12fe49d3fea89a",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3116
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/documents-16.png",
+      "sha256": "9711224af81fe00f3104853a8ef7c6fee0883a22db1f994605e6ad2b1bbec6de",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        235,
+        1033
+      ],
+      "resourceId": 799,
+      "resourceSha256": "b4f34d96bd64b4a517a132dae33f0b9045ca951813cdf86a983fdecc08538745",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 454
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/documents-24.png",
+      "sha256": "fc93f6c1f8ad325eff3b3aa4f9195ccd5cfd32087a2a64c5eb16e2f3d347f185",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        235,
+        1033
+      ],
+      "resourceId": 798,
+      "resourceSha256": "698e9468ba4aac3320e031a313c2e4d9d4204cc7e3302b49c102981315ccffdd",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1455
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/documents-32.png",
+      "sha256": "e5851ba2af9b34a2eeee6fa215d0661f61e0e60a59e2fcb4241314ee1e6cf77e",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        235,
+        1033
+      ],
+      "resourceId": 797,
+      "resourceSha256": "1bb2d08b360eaff5efbfdb71e3578856fa18267d02f6652b8de6d3d6e339faa6",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1961
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/documents-48.png",
+      "sha256": "900de07e9b1f38fa2da17da457fb773dcdb00e62959868a9e4f92238ba0171a4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        235,
+        1033
+      ],
+      "resourceId": 796,
+      "resourceSha256": "20dad8681476e65195e352f1ecbe71b09d5779fc52805a7c798518fcd7e63fcc",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3243
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/pictures-16.png",
+      "sha256": "0b63c4dab8a45cb33397a11df38ba19fec69627077c48c5b1e0b39801ffd0e1a",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        236,
+        1033
+      ],
+      "resourceId": 811,
+      "resourceSha256": "61a6df5bdfd49872f5d73f90a0fd716292e85dc18542e4e1c50ba9bd174a3c52",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 539
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/pictures-24.png",
+      "sha256": "e9d6726f3fc18bc17ac40281ddd1fcb7a6bf2b56340abb2ae9adea566a1fab88",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        236,
+        1033
+      ],
+      "resourceId": 810,
+      "resourceSha256": "276104d207020423eacde646fa0ef2d90a0de46179d294cf852abecc6925853b",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1472
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/pictures-32.png",
+      "sha256": "034a4c2df83f0b0a2759f261b10e35585e2ff558b375fcfd384257d95f9fe303",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        236,
+        1033
+      ],
+      "resourceId": 809,
+      "resourceSha256": "8a8ae45e010086644249f96d56d1dad96b33db663b6f2965351dcd82b56af0b3",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2016
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/pictures-48.png",
+      "sha256": "ed0effe234ac2928bfc128675ae8ca4dcc09b81476194ca41552ac4fdabc8620",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        236,
+        1033
+      ],
+      "resourceId": 808,
+      "resourceSha256": "ffbc57343be90e3969594a08798ad88f0f43eee8e234315b07fe56aca4b2e11d",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3400
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/music-16.png",
+      "sha256": "2f29f710bb7fce6d57b2fb95e0ebd646da0ba0a6a26b96f95bf42c73fda606e2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        237,
+        1033
+      ],
+      "resourceId": 823,
+      "resourceSha256": "a033c5e7314b13eb1e9cdd48d1ea15fb05b72720b19d27b5cbd3c741656eed33",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 588
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/music-24.png",
+      "sha256": "c9e14bdf324cb1f11e9b07ee28669dba949b74800bc55d5829542a9b8781b258",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        237,
+        1033
+      ],
+      "resourceId": 822,
+      "resourceSha256": "cee8a72a710d6a55dc833f04dc88c6ed5750add2e76041e1d4a378cfada35079",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1464
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/music-32.png",
+      "sha256": "fee42f2e24516d4ffccd3060715f9fc3b0527eb3a6d1dd25ffd1db90259386c2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        237,
+        1033
+      ],
+      "resourceId": 821,
+      "resourceSha256": "42554c522642fbb9bb7da9a609b9299a9161d6872912a5c2a2dcec0efc66ff32",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1980
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/music-48.png",
+      "sha256": "f87304073c1f3c7c1af994c8363fc46978a1c1c1412b39db5e0ab6f40d1e7e11",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        237,
+        1033
+      ],
+      "resourceId": 820,
+      "resourceSha256": "82ca49409ca8aba4e82cb238215016abc4789ace6804d283161075a107cfcd96",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3161
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/audio-file-16.png",
+      "sha256": "f369b940574ada65f4775dc2676edcdf70f215aa466e3d585548c42faec2dbc9",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        225,
+        1033
+      ],
+      "resourceId": 754,
+      "resourceSha256": "69111fff456871630f4cd324c09a91e424293580a19425db68db3bce6ccb0306",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 566
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/audio-file-32.png",
+      "sha256": "a7eabb77490f45c7e38992ebc764c4a6bb8755910aec7a6f637bb67fcb5b55ca",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        225,
+        1033
+      ],
+      "resourceId": 753,
+      "resourceSha256": "d4ea449e9d47b557bfd850c7f14835428d1c4b3a91642610d31fcecbfc88e7b1",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1546
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/audio-file-48.png",
+      "sha256": "90ca3aefe0692728bd50844c5f6cd008d0daa76565ab036059b70e20ca6297f0",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        225,
+        1033
+      ],
+      "resourceId": 752,
+      "resourceSha256": "c4d42137649f1c36e3f2b011855b525080125fa610e267d6b484e61dd198a749",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2558
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/image-file-16.png",
+      "sha256": "58eca6c935080742bddfb53f6726ced0d0b7aa4ead44108c391f2e0001f23fe5",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        226,
+        1033
+      ],
+      "resourceId": 760,
+      "resourceSha256": "fa99f8c28b81b3558d9d15ec298f1229093248738ae84a065edd0ac5310676b8",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 8,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 237
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/image-file-32.png",
+      "sha256": "bdc3e9786f6ffc7703ddcceeca393f61da2154c6bc750343d4f4cc8d67a18164",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        226,
+        1033
+      ],
+      "resourceId": 758,
+      "resourceSha256": "3c04d7a9d77ec09a399db58737fa2b39c834f866fa3c346f6ebe7d3e32bc24d0",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 8,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 997
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/image-file-48.png",
+      "sha256": "eb2917251effdd2541690b5a706d09a32c6767dbdaf062e50f7c6dfd2fa73ced",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        226,
+        1033
+      ],
+      "resourceId": 759,
+      "resourceSha256": "e61f0846d796927f4e1cb503d4c0a899808c1fbc535ced4ce808a722a98f88f8",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 8,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1753
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/text-file-16.png",
+      "sha256": "ff3a4282b257c03199fb42270fcc6ad11bbce892ac6b828381e4c1ab53203b69",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        152,
+        1033
+      ],
+      "resourceId": 516,
+      "resourceSha256": "a5f54108dd3a3c41c63218fcccf578b650037d3a86ea4d3c16a44632e8d3ff36",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 486
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/text-file-32.png",
+      "sha256": "19ea1ea28cbe50f2e14212b15bf516db6f721bdadab8245e5426be61eeed9f15",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        152,
+        1033
+      ],
+      "resourceId": 515,
+      "resourceSha256": "5f3637329d25b645debd1dbfeb4209d46b00619612dcb007dedf3916bd2047ca",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1224
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/text-file-48.png",
+      "sha256": "5e9b67023e5867ae722dc37fbc3b366a4399bf7564d2acf50d6bffc913f83d7a",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        152,
+        1033
+      ],
+      "resourceId": 514,
+      "resourceSha256": "8ebdaae55ae52360e174d5d5eb77c3dbaf8002077080f6ba47cd9e2985925f88",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2322
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/printers-16.png",
+      "sha256": "156f9dfad287bc91da68489e9fa2cce12a3d827aa7379ba8e4a4bcffecb26601",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        17,
+        1033
+      ],
+      "resourceId": 134,
+      "resourceSha256": "d9699d352c99af5b29f7af08f64c2b493f99ecad080eb86de2534f2d48de362c",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 721
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/printers-32.png",
+      "sha256": "226e3f5c249576b1182e6f1b999ad423c32808cd7f153779fe7991c3b30c7feb",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        17,
+        1033
+      ],
+      "resourceId": 133,
+      "resourceSha256": "c535d8086d2341c0a844c5408d24e5f3498c97f95c93e6b1712306ba2852fc04",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1808
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/printers-48.png",
+      "sha256": "5c3409abe0cb8581ab60264430fc7daadb74b7f8658fe67c2cc28a7008d9b620",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        17,
+        1033
+      ],
+      "resourceId": 132,
+      "resourceSha256": "c510c61d013cdead5f1c5f25ba32d0ae4552f1ef2f45d338a4344cfc8b203f38",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2930
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/properties-16.png",
+      "sha256": "4dbe50e26186f9afdacd5e77ec8ff29e8d600de546d34fd16d81745c85d1659d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 185,
+      "resourceSha256": "2dbdf5c6d7bccd4480ddbf7d7bf05dcae87156fdeccad925818a0349f24d8d1f",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 815
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/properties-24.png",
+      "sha256": "d9b0519a4231075fd585bac6c793ebade427e838ef29bb90843a61b0fa05bee4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 184,
+      "resourceSha256": "676b560f5f3082910067189e819e81a729edc89d376750dea52a865e1374bbf6",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1472
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/properties-32.png",
+      "sha256": "fe6b81ecc3f1fdffc7b54e9fb7855590a2bd59f73ebacfff38442351e4cbef6d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 183,
+      "resourceSha256": "888207de5e4f1d07475cc37e1d0a1650b2ec0f8dc5dc18f2eae1683392d81f71",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2219
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/properties-48.png",
+      "sha256": "76aecad328bc5e56ba35ac7e53a8d1531f6201845b2449c01da71d54661f08cb",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        22,
+        1033
+      ],
+      "resourceId": 182,
+      "resourceSha256": "6f773c86440a8af5852e69df011d688d24ee43237bca1611072e02e67362c59f",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2819
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/favorite-16.png",
+      "sha256": "1eee0163980cef5fa8e0077a781290c2b44f50ea03e549c524044d39c24c23e1",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        44,
+        1033
+      ],
+      "resourceId": 329,
+      "resourceSha256": "78c65bbe8202b96168df7f13cb5edb1ab2a706ed6f0aafb1beb1a5cf6de2d070",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 896
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/favorite-24.png",
+      "sha256": "fb972333cb6cea7b3ef7c7a7af87180e5e0deccfdf12dbf0d971fed41805ffec",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        44,
+        1033
+      ],
+      "resourceId": 328,
+      "resourceSha256": "4c4855d428d6f8ee30594947e835ace7083242a31b6249fc8593885c9f592f9e",
+      "width": 24,
+      "height": 24,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1608
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/favorite-32.png",
+      "sha256": "1a7b50592ab015f3d12aa7008adeb572190b108dfd52d098c3bde5faf03da405",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        44,
+        1033
+      ],
+      "resourceId": 327,
+      "resourceSha256": "7ab89cac5193787410c6b0910bd586a58e1e8e748ad88df8cede7f3399586173",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2346
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/favorite-48.png",
+      "sha256": "e6a9466f229f3a6c58ae4825a3a6717e8ac5d9fe5d4619de4e3d4312945d231c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        44,
+        1033
+      ],
+      "resourceId": 326,
+      "resourceSha256": "99e3ff8716392701d756f19e24be6588c9f882c604cc9c09b844e7ef6d9e4e8a",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 4100
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/show-desktop-16.png",
+      "sha256": "1589fa1d67eca6298c8f4ba37fd7d6c8d249088cbc156b3c480d8f6ffaa478ab",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/explorer-ex_/explorer.exe",
+      "sourceSha256": "1e675cb7df214172f7eb0497f7275556038a0d09c6e5a3e6862c5e26885ef455",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        103,
+        1033
+      ],
+      "resourceId": 36,
+      "resourceSha256": "dc9bf71bf04f0810513979283f2abcac18dc71c022b999d609f440c1a1c53181",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 669
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/show-desktop-32.png",
+      "sha256": "7ff938d9266d888f447eca9c98e1af6585f649959f4648cd0735d9ee87ed4bd8",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/explorer-ex_/explorer.exe",
+      "sourceSha256": "1e675cb7df214172f7eb0497f7275556038a0d09c6e5a3e6862c5e26885ef455",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        103,
+        1033
+      ],
+      "resourceId": 35,
+      "resourceSha256": "11f9b4af0ac86c925eea63395dc0af51b5487f5890b284fe9b149042d8f1df8a",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1966
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/show-desktop-48.png",
+      "sha256": "7743f272613c288dbbc2283256839e278c983bf8cfcbbb8a732e4715d69cb5bd",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/explorer-ex_/explorer.exe",
+      "sourceSha256": "1e675cb7df214172f7eb0497f7275556038a0d09c6e5a3e6862c5e26885ef455",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        103,
+        1033
+      ],
+      "resourceId": 34,
+      "resourceSha256": "1222737643103fa2c9025df5369515d4f24cf5f6a01f894f6b12fe49d3fea89a",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3116
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/notepad-16.png",
+      "sha256": "f65892a02594b0799658c77e6aa9240e1ebf0801f6c6a6f1829bae202f6a8426",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/notepad-ex_/notepad.exe",
+      "sourceSha256": "865f34fe7ba81e9622ddbdfc511547d190367bbf3dad21ceb6da3eec621044f5",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        2,
+        1033
+      ],
+      "resourceId": 9,
+      "resourceSha256": "7e7c7f709e62d8827d00a33e1fc3e274cdfa41b32c38b7a83390ccc3aded8fc7",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 711
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/notepad-32.png",
+      "sha256": "5306d7f30fe17e44e28e920716654b82184d1decb964ff4dc2c20138800fcff7",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/notepad-ex_/notepad.exe",
+      "sourceSha256": "865f34fe7ba81e9622ddbdfc511547d190367bbf3dad21ceb6da3eec621044f5",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        2,
+        1033
+      ],
+      "resourceId": 8,
+      "resourceSha256": "5f1cc9ffc67b508318cee92b2bf0a0b9b32fe383eb10ce05b0c0b43d746bea00",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2404
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/notepad-48.png",
+      "sha256": "79424fbdd379c1ae30f077868c4b676971bf56deae67213d708593eed05ad5f0",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/notepad-ex_/notepad.exe",
+      "sourceSha256": "865f34fe7ba81e9622ddbdfc511547d190367bbf3dad21ceb6da3eec621044f5",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        2,
+        1033
+      ],
+      "resourceId": 7,
+      "resourceSha256": "539241168aea0932be7176e84ae24c967aa039fd6538d6e58dd7322aeb631476",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3888
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-manager-16.png",
+      "sha256": "7d8ae95551de58c84ea513d921ccb6aafbe097dc13b302a6b2f903b2a7bb8efa",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/taskmgr-ex_/taskmgr.exe",
+      "sourceSha256": "f899e8c466b518346d47c7cd56f6d4ae3eed38369b8e38b6badf0227b93e7f82",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        107,
+        1033
+      ],
+      "resourceId": 2,
+      "resourceSha256": "a0a4f6573e317e5ab0cb061a4a33f7a9ce7cf774e699d6ed831e681922ea6e46",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 4,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 228
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-manager-32.png",
+      "sha256": "dc751a5168fc150c8b546a5364e592d17b6f3e0683fdd6002bbdf6dd61772174",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/taskmgr-ex_/taskmgr.exe",
+      "sourceSha256": "f899e8c466b518346d47c7cd56f6d4ae3eed38369b8e38b6badf0227b93e7f82",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        107,
+        1033
+      ],
+      "resourceId": 1,
+      "resourceSha256": "4ad0c6e0da4b108d18e4460a6cb1243cfd980f1e29165c7ee1cf9fc822e9df3b",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 4,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 338
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/volume-control-16.png",
+      "sha256": "b3fe8135fdd687285565caa64c962e11756157c082e520290947d6a5d8fc9f37",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sndvol32-ex_/sndvol32.exe",
+      "sourceSha256": "760fbbecef10ebe18aa84b1eddbc2237efb914c29a4413fb3cb6a7c60759b4f6",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        300,
+        1033
+      ],
+      "resourceId": 8,
+      "resourceSha256": "08c4ad419dd97df649794b730cc660e74091835deb9f142006f598970866fedc",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 600
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/volume-control-32.png",
+      "sha256": "6c3510a5e8e77ce3b897b7930f09cbffb8dbae6b6cba76c0e59f2242f3e053c4",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sndvol32-ex_/sndvol32.exe",
+      "sourceSha256": "760fbbecef10ebe18aa84b1eddbc2237efb914c29a4413fb3cb6a7c60759b4f6",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        300,
+        1033
+      ],
+      "resourceId": 7,
+      "resourceSha256": "62876aa07f1e0602470e7df561fc353fb3a60fef56151496102405d7d004d9aa",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1490
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/volume-control-48.png",
+      "sha256": "1baf45e342e9c07cdcb6e8dfdc7563b4658b0b4e105a56feb9ae12cc07e1060b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sndvol32-ex_/sndvol32.exe",
+      "sourceSha256": "760fbbecef10ebe18aa84b1eddbc2237efb914c29a4413fb3cb6a7c60759b4f6",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        300,
+        1033
+      ],
+      "resourceId": 6,
+      "resourceSha256": "4fb22ca2343013dc39f97591d1cae708512b0040ec8d89cb0a03b343544aa7ed",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2321
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/volume-32.png",
+      "sha256": "833ce2bf544fdbabd1d57890262dc2a1307351327de943cca9ffccd5facbfe4d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/sndvol32-ex_/sndvol32.exe",
+      "sourceSha256": "760fbbecef10ebe18aa84b1eddbc2237efb914c29a4413fb3cb6a7c60759b4f6",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        301,
+        1033
+      ],
+      "resourceId": 23,
+      "resourceSha256": "f7610c8f726462d63d885cfb1d7dfc84f4d2f66e0a37b5bfdf8830a715add47e",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 4,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 215
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/paint-16.png",
+      "sha256": "fe2f08751f558bc2b61b39bc79129ac6e4ab28c6bd909ccb929540b5da63c9d2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/mspaint-ex_/mspaint.exe",
+      "sourceSha256": "4a8b0fd56eef260471a1284161ecbba3bb0cdd8b240b932a94b85077ae8c2f43",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        2,
+        1033
+      ],
+      "resourceId": 9,
+      "resourceSha256": "6a1c80b021e14fdc0736991d33a09cd6872f5af245ec11e27a3816e3eb70cf69",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 892
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/paint-32.png",
+      "sha256": "343e247fda7d339e5e6b153175352559480b1f77e3a5c3feef18414bbd0e3cf5",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/mspaint-ex_/mspaint.exe",
+      "sourceSha256": "4a8b0fd56eef260471a1284161ecbba3bb0cdd8b240b932a94b85077ae8c2f43",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        2,
+        1033
+      ],
+      "resourceId": 8,
+      "resourceSha256": "d47b6197eea4695e0f42c12589a649ccbf5ebedd5d219e09c3c93ca672166006",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2481
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/paint-48.png",
+      "sha256": "9f0b2f8362bd048006b72a3bad4066b0850483b884de9f8e5c2240d513c7cfda",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/mspaint-ex_/mspaint.exe",
+      "sourceSha256": "4a8b0fd56eef260471a1284161ecbba3bb0cdd8b240b932a94b85077ae8c2f43",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        2,
+        1033
+      ],
+      "resourceId": 7,
+      "resourceSha256": "f71e95de6eb54e43219e87f460f08fa3d987fe6e22d50639fc731366e651bf2a",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3748
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/calculator-16.png",
+      "sha256": "334921eea76fa8a8414d44e4db01e973578588bdb9aa922f1f4b264245e0e2ab",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/calc-ex_/calc.exe",
+      "sourceSha256": "37121ecb7c1e112b735bd21b0dfe3e526352ecb98c434c5f40e6a2a582380cdd",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        "SC",
+        1033
+      ],
+      "resourceId": 8,
+      "resourceSha256": "1c8835871d9a212cdd9220d56a7526ae20465bca1177682e641e59a178231966",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 796
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/calculator-32.png",
+      "sha256": "9dbc46b8281bd50dfe583640ed1e78a53f0f419b13215b75103125460aa4d36b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/calc-ex_/calc.exe",
+      "sourceSha256": "37121ecb7c1e112b735bd21b0dfe3e526352ecb98c434c5f40e6a2a582380cdd",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        "SC",
+        1033
+      ],
+      "resourceId": 7,
+      "resourceSha256": "429191ea8efab89b8b771768a63be125fa642c9e19cf249f1f1ec3cb2df1874c",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2070
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/calculator-48.png",
+      "sha256": "314b492b43f86f3b18ccbafb2f0cd9c22b6f40aedd8502ca36c7080848ef6615",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/calc-ex_/calc.exe",
+      "sourceSha256": "37121ecb7c1e112b735bd21b0dfe3e526352ecb98c434c5f40e6a2a582380cdd",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        "SC",
+        1033
+      ],
+      "resourceId": 6,
+      "resourceSha256": "e7d53e8d12f7e6e091d5128b3b3efdb58f4db2fa3b707a46da4d5a40cb92a2f6",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3718
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/wordpad-16.png",
+      "sha256": "8bd0c6d84320508d0043e9176264883aea178366b08f4949e02080f0b3b6e91c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/wordpad-ex_/wordpad.exe",
+      "sourceSha256": "c0343d0642c6f5efad0d74ea3c6a14b96b209d2413f060039f0874aaf998c7a4",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        128,
+        1033
+      ],
+      "resourceId": 8,
+      "resourceSha256": "f6a637546dd17b3e34e5ae1458dbc95e801597eed6eb32f0f0639b1d1a6e872e",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 839
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/wordpad-32.png",
+      "sha256": "98ecbbcd32fd71c8b147e4ddeae2d02e7788ee1f40d692a66e935662f6280494",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/wordpad-ex_/wordpad.exe",
+      "sourceSha256": "c0343d0642c6f5efad0d74ea3c6a14b96b209d2413f060039f0874aaf998c7a4",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        128,
+        1033
+      ],
+      "resourceId": 7,
+      "resourceSha256": "9f2cbbc8043f64f2d871c4c6c58e90074f59ac98b0a3549a4e2721b87b0414fa",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2368
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/wordpad-48.png",
+      "sha256": "2290c4126685caa39797c630ac24877de9dc02fdec5dfa64ee19238d925d0292",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/wordpad-ex_/wordpad.exe",
+      "sourceSha256": "c0343d0642c6f5efad0d74ea3c6a14b96b209d2413f060039f0874aaf998c7a4",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        128,
+        1033
+      ],
+      "resourceId": 6,
+      "resourceSha256": "c781fd9fd3104f8c51d812b65992bc4bf508028f9ca5d1a4c98c246afd0c9346",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 4119
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/minesweeper-16.png",
+      "sha256": "88cde243da314e25369162ca6e3c095655ed51e78a39310364008ff9ac8a311b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        100,
+        1033
+      ],
+      "resourceId": 8,
+      "resourceSha256": "c493c4248050514b068a5360718447bb68b798a4d323ccab2b2890c77526ed5d",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 895
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/minesweeper-32.png",
+      "sha256": "979d81095ceb7cd4addc348fb1a7f85d1231d68c20d6e6776f3202e16610d462",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        100,
+        1033
+      ],
+      "resourceId": 7,
+      "resourceSha256": "d41885e826cd36fe1c353e4a5b5816e9a2f9eac160ca7c1b38818d3021d33b9a",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2787
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/minesweeper-48.png",
+      "sha256": "1c88e444ce70b1487828964c60b010df389392d425025c2f1b4f6aaba8ceb737",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/winmine-ex_/winmine.exe",
+      "sourceSha256": "bcff89311d792f6428468e813ac6929a346a979f907071c302f418d128eaaf41",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        100,
+        1033
+      ],
+      "resourceId": 6,
+      "resourceSha256": "f0e35e890a2cb17c2862200529eb72f708e93810ab060d809ad70826d37334c5",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3769
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-information-16.png",
+      "sha256": "0c1e239145dd3cbebffbae80844575f9ebd238f884b392f5ad6d153547646a56",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        104,
+        1033
+      ],
+      "resourceId": 43,
+      "resourceSha256": "5a983511fe39c07d4615c4cfd41382c282b749d6b605e650f18da335138ccf1f",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 733
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-information-32.png",
+      "sha256": "bd760c9ee34dc42162973dd68aa28a6cdf12548374e9e185f22bf25b211dab6d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        104,
+        1033
+      ],
+      "resourceId": 42,
+      "resourceSha256": "ce78a9426e0934a4571bda5f62816adb55d5c5cb4460bd7652e37846a0926ddf",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2268
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-information-48.png",
+      "sha256": "14f0492c574d70b7eeb468353480fb3a3b278b7dd6b7e06562eff5e70e6f9a33",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        104,
+        1033
+      ],
+      "resourceId": 41,
+      "resourceSha256": "4645e495982c4e603ec4a652a3e35be78522995e57f24812439f4e0f2e166a92",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3804
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-warning-16.png",
+      "sha256": "78a40f315349be8156b83f59310f624a021ced62d0c4f765facfaac31a76bdb8",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        101,
+        1033
+      ],
+      "resourceId": 17,
+      "resourceSha256": "291a7dde980b13fba31b3fb54ad41b2d643c76a611d7eee190634bd54f45e7f0",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 604
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-warning-32.png",
+      "sha256": "55771ee67d6b34ed6fe1124caf7b9b5e6a19387204c53fe50f94baef617631f5",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        101,
+        1033
+      ],
+      "resourceId": 16,
+      "resourceSha256": "1289a391c4101154820f50feb73db24f9b48cda72f5b936d752425a4de1b8b9e",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 1726
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-warning-48.png",
+      "sha256": "15c15eb3e98612aa08ca9b1b7894190f66e21d39dce86437f84c5a2c23f3a403",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        101,
+        1033
+      ],
+      "resourceId": 15,
+      "resourceSha256": "bfc299f9c703c2f1cdac78046ae543919ec5533a67f565ed35aa289e7d4c07f7",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2874
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-question-16.png",
+      "sha256": "0c4792be53515ee2eaa6f3fd0a649891fffcb0afed7db42705385850f7442094",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        102,
+        1033
+      ],
+      "resourceId": 25,
+      "resourceSha256": "2758879cf554eda92c63f3a7efbe1d93dc461180d065d0e6996e2557f7ecf0c8",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 800
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-question-32.png",
+      "sha256": "8ca87eeb64707f150aa19b2a6c6c865d74d45a4b7698b85e4ad13d9081cca3dc",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        102,
+        1033
+      ],
+      "resourceId": 24,
+      "resourceSha256": "3cb22864fd2a7d9391d174786371b47f8bf19f16bd1e36aa34efdbd9742a06d3",
+      "width": 32,
+      "height": 32,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 2327
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/dialog-question-48.png",
+      "sha256": "4242ce10be8d08a5fb717c3f6a8cfd8a739ce9f4ee3396b7e4df75b600ceee82",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/user32-dl_/user32.dll",
+      "sourceSha256": "acd0ae7b4d5f871e148276c6cc4ae3a216e33f67fc78d827c16986e1f945438c",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        102,
+        1033
+      ],
+      "resourceId": 23,
+      "resourceSha256": "e2abb74ab4cf03fc4d10d5da06e938d05491d718f85a13524561597052a38a70",
+      "width": 48,
+      "height": 48,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 3959
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-head.png",
+      "sha256": "60d11b732173a795884bd7b6fe38ab383be8d9c928539d4e4d07eebda60bdff6",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPHEAD_BMP",
+        1033
+      ],
+      "resourceSha256": "5ef63d242db4aff8478ea53c7bb4361caa41c0bb5c2907fa7aeb6f9b3ed42ea9",
+      "crop": [
+        0,
+        0,
+        111,
+        21
+      ],
+      "width": 111,
+      "height": 21,
+      "derivation": "Decode original DIB, take native vertical state 0/1, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 223
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-body.png",
+      "sha256": "70dd34fe312188bac445a0542fc72cf2f3a75475a251e1ee73f46e65a39454f3",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPBACKGROUND_BMP",
+        1033
+      ],
+      "resourceSha256": "b2e8018e9db66f0e85a314ef1f622db9c38856dfb49e4885a71dbc0909a4eb06",
+      "crop": [
+        0,
+        0,
+        111,
+        10
+      ],
+      "width": 111,
+      "height": 10,
+      "derivation": "Decode original DIB, take native vertical state 0/1, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 141
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-collapse-0.png",
+      "sha256": "0b15ce10bf053f55beab884e6b56adfb758ebe9b521299172cb9c53de7181d8c",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPCOLLAPSE_BMP",
+        1033
+      ],
+      "resourceSha256": "15e90e3252ea88708384253339c70071d80c3d85fecbf67f032d3f9dc58088ed",
+      "crop": [
+        0,
+        0,
+        19,
+        19
+      ],
+      "width": 19,
+      "height": 19,
+      "derivation": "Decode original DIB, take native vertical state 0/3, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 624
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-collapse-1.png",
+      "sha256": "3b2f1cfc7a0bf38c6c3b8e9a3bfd4f0e4e0126917790acd07f7748d5b8a2d0c1",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPCOLLAPSE_BMP",
+        1033
+      ],
+      "resourceSha256": "15e90e3252ea88708384253339c70071d80c3d85fecbf67f032d3f9dc58088ed",
+      "crop": [
+        0,
+        19,
+        19,
+        38
+      ],
+      "width": 19,
+      "height": 19,
+      "derivation": "Decode original DIB, take native vertical state 1/3, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 873
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-collapse-2.png",
+      "sha256": "ccd70479039659ec53d7b374bbba70475d9adacde4fb967d978fabdb3f5f002e",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPCOLLAPSE_BMP",
+        1033
+      ],
+      "resourceSha256": "15e90e3252ea88708384253339c70071d80c3d85fecbf67f032d3f9dc58088ed",
+      "crop": [
+        0,
+        38,
+        19,
+        57
+      ],
+      "width": 19,
+      "height": 19,
+      "derivation": "Decode original DIB, take native vertical state 2/3, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 861
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-expand-0.png",
+      "sha256": "de0109c0ed89024e58503f77c0701f1920f7e06dc69d316b148a5e1c5d6329ba",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPEXPAND_BMP",
+        1033
+      ],
+      "resourceSha256": "187bc923c1fd9cca74ab0bf57d9c212117528e8e0212e91616208abe8ae988cc",
+      "crop": [
+        0,
+        0,
+        19,
+        19
+      ],
+      "width": 19,
+      "height": 19,
+      "derivation": "Decode original DIB, take native vertical state 0/3, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 616
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-expand-1.png",
+      "sha256": "eaf08c9caadeb68708edf9e6ed36a933e7ece018e9fae2aefca529477fe24fa2",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPEXPAND_BMP",
+        1033
+      ],
+      "resourceSha256": "187bc923c1fd9cca74ab0bf57d9c212117528e8e0212e91616208abe8ae988cc",
+      "crop": [
+        0,
+        19,
+        19,
+        38
+      ],
+      "width": 19,
+      "height": 19,
+      "derivation": "Decode original DIB, take native vertical state 1/3, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 881
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/task-expand-2.png",
+      "sha256": "ac4888515eef74ec73afd458417cf75138fa9a805c06a71d6b545979d804b0e2",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_NORMALGROUPEXPAND_BMP",
+        1033
+      ],
+      "resourceSha256": "187bc923c1fd9cca74ab0bf57d9c212117528e8e0212e91616208abe8ae988cc",
+      "crop": [
+        0,
+        38,
+        19,
+        57
+      ],
+      "width": 19,
+      "height": 19,
+      "derivation": "Decode original DIB, take native vertical state 2/3, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 865
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/list-header-0.png",
+      "sha256": "a68c851f4e7198b08d88621897c706d64fdc57a846e81833456f9be7dd514449",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_LISTVIEWHEADER_BMP",
+        1033
+      ],
+      "resourceSha256": "829c37ca77f7c221d018b374137d28a2480c6a659c1571bf6074bea9e5623dba",
+      "crop": [
+        0,
+        0,
+        18,
+        18
+      ],
+      "width": 18,
+      "height": 18,
+      "derivation": "Decode original DIB, take native vertical state 0/5, replace explicitly declared colour-key (255, 0, 0) with transparent; lossless PNG, no redrawing.",
+      "bytes": 125
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/list-header-1.png",
+      "sha256": "9a246ee33c188f6a2e2187f47c6c73b3664ff7fd3cafaec0a272fab9593e4484",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_LISTVIEWHEADER_BMP",
+        1033
+      ],
+      "resourceSha256": "829c37ca77f7c221d018b374137d28a2480c6a659c1571bf6074bea9e5623dba",
+      "crop": [
+        0,
+        18,
+        18,
+        36
+      ],
+      "width": 18,
+      "height": 18,
+      "derivation": "Decode original DIB, take native vertical state 1/5, replace explicitly declared colour-key (255, 0, 0) with transparent; lossless PNG, no redrawing.",
+      "bytes": 286
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/list-header-2.png",
+      "sha256": "ad78875e22ea44f701266ef8c8777f87f508147e2cad30d569021ab582841233",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_LISTVIEWHEADER_BMP",
+        1033
+      ],
+      "resourceSha256": "829c37ca77f7c221d018b374137d28a2480c6a659c1571bf6074bea9e5623dba",
+      "crop": [
+        0,
+        36,
+        18,
+        54
+      ],
+      "width": 18,
+      "height": 18,
+      "derivation": "Decode original DIB, take native vertical state 2/5, replace explicitly declared colour-key (255, 0, 0) with transparent; lossless PNG, no redrawing.",
+      "bytes": 227
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/list-header-3.png",
+      "sha256": "30ee96924218b5aa39ed9c0258c98fc35c610bcb658ff726e5de03aa352d17fe",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_LISTVIEWHEADER_BMP",
+        1033
+      ],
+      "resourceSha256": "829c37ca77f7c221d018b374137d28a2480c6a659c1571bf6074bea9e5623dba",
+      "crop": [
+        0,
+        54,
+        18,
+        72
+      ],
+      "width": 18,
+      "height": 18,
+      "derivation": "Decode original DIB, take native vertical state 3/5, replace explicitly declared colour-key (255, 0, 0) with transparent; lossless PNG, no redrawing.",
+      "bytes": 106
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/list-header-4.png",
+      "sha256": "30ee96924218b5aa39ed9c0258c98fc35c610bcb658ff726e5de03aa352d17fe",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_LISTVIEWHEADER_BMP",
+        1033
+      ],
+      "resourceSha256": "829c37ca77f7c221d018b374137d28a2480c6a659c1571bf6074bea9e5623dba",
+      "crop": [
+        0,
+        72,
+        18,
+        90
+      ],
+      "width": 18,
+      "height": 18,
+      "derivation": "Decode original DIB, take native vertical state 4/5, replace explicitly declared colour-key (255, 0, 0) with transparent; lossless PNG, no redrawing.",
+      "bytes": 106
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/list-header-background.png",
+      "sha256": "7b0e40443935f166c2ad6061d7ee039364b202705b050ac10424200818b97012",
+      "sourcePath": "artifacts/xp-authentic-assets/luna-original-source/luna.msstyles",
+      "sourceSha256": "dd8e86e5a7c19ea9fe0e34992babefe592055d68eb8659763c8300558ca5dcb4",
+      "sourceResource": [
+        2,
+        "BLUE_LISTVIEWHEADERBACKGROUND_BMP",
+        1033
+      ],
+      "resourceSha256": "29ab3733793b9bbffbb2d9eefd01fdafebcda1432b34b95982d7192420e21bea",
+      "crop": [
+        0,
+        0,
+        1,
+        17
+      ],
+      "width": 1,
+      "height": 17,
+      "derivation": "Decode original DIB, take native vertical state 0/1, replace explicitly declared colour-key (255, 0, 255) with transparent; lossless PNG, no redrawing.",
+      "bytes": 87
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/nav-back-16.png",
+      "sha256": "487c6d0cfba4bf22ceca631f2cfa6f98eac635135ec485a36387a5a3ad29731c",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 727
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/nav-forward-16.png",
+      "sha256": "cdcb840f28bd38221f59f752dc438db914378527481dd1cffb564a5c42b76fb7",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        16,
+        0,
+        32,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 716
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/cut-16.png",
+      "sha256": "231b05c99feda60f06a681f7fb40e6a5b6d9baf2111f4ea1a4d19b1634f7c9b5",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        80,
+        0,
+        96,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 506
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/copy-16.png",
+      "sha256": "545911162c9bb5cfa7d64cb171e0c5c6720740b4b3093bb5adff53ba56adf928",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        96,
+        0,
+        112,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 532
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/paste-16.png",
+      "sha256": "20f9df976df38aa7a09551e223ad4f030091dd50618713f59d84b041415ed6d0",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        112,
+        0,
+        128,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 514
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/undo-16.png",
+      "sha256": "c679720ef4c6fac9788f3909085e61b09f521703525381ae7c80f986d51079d2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        128,
+        0,
+        144,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 555
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/redo-16.png",
+      "sha256": "51d99f62bf4c338140830147e4685b0ae204ce02f80d691792f08a79e77b5b8e",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        144,
+        0,
+        160,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 529
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/delete-16.png",
+      "sha256": "a4cb7d77e0e740e6beaefb0d9b0c04c57b4a424026b0489fbbc9264b16912362",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        160,
+        0,
+        176,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 407
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/new-file-16.png",
+      "sha256": "072e9748c5d1e4f8b8f518b9cd88edff1a150f3d6742c92d8e070f2ac823c114",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        176,
+        0,
+        192,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 396
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-open-tool-16.png",
+      "sha256": "e0f04995810daddb751c5ad66f9e964b0cfdfa05122ddedc5b2a25fc817f87e2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        192,
+        0,
+        208,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 594
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/save-16.png",
+      "sha256": "1d2d4c358f85b5066a78a88b009d27745c14c1be2f631f7b1b01871fd765d32f",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        208,
+        0,
+        224,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 373
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/detail-view-16.png",
+      "sha256": "af81df4e7c3cc84f4a09d4189295c2b280141989aaeff0dbbbfc605cb7b79014",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        216,
+        1033
+      ],
+      "resourceSha256": "69710eca15b93a3c114738150746a3284d4066b241952c6d8857ff788bc107ef",
+      "crop": [
+        368,
+        0,
+        384,
+        16
+      ],
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 347
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/nav-back-24.png",
+      "sha256": "a6c9601a8520a8fa0c8e204970a4b80569500d8cbe3e1a59bc306488f314a708",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        0,
+        0,
+        24,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 1149
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/nav-forward-24.png",
+      "sha256": "3771147fd23161fa4cce3115310628665b5494854f6fa40377a51da35371ce8a",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        24,
+        0,
+        48,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 1147
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/cut-24.png",
+      "sha256": "f41a806707390a38a565b1015f6db60bafa48a6bf5614e465f06e7a349ceb17b",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        120,
+        0,
+        144,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 851
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/copy-24.png",
+      "sha256": "9c9547b3c4f1155ef6fcae764377a26144e81b5c3b89de60dd7595785cee97e3",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        144,
+        0,
+        168,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 737
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/paste-24.png",
+      "sha256": "dd04c712972327aff4ebf8a6b0e9e4c45c9aa302976ae77a104a62b598a0861f",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        168,
+        0,
+        192,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 792
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/undo-24.png",
+      "sha256": "4f88f0f02e172ddd5dff82b1bddc420216ae001a9328847cd3eef13c2a95a912",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        192,
+        0,
+        216,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 743
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/redo-24.png",
+      "sha256": "da81ff32817168dcbc26313aab600ba7911df15c48ee691fe984dc0492a065d2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        216,
+        0,
+        240,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 745
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/delete-24.png",
+      "sha256": "6bd7d60cea42d4cf2a2614c3de4531afb923e0a462d5580dae030be3e78193e2",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        240,
+        0,
+        264,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 626
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/new-file-24.png",
+      "sha256": "8d468da2227d870c15c065ec1820050c1ce493925edc8d6bbc1c4965a5db4f02",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        264,
+        0,
+        288,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 573
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/folder-open-tool-24.png",
+      "sha256": "557d098c7f9193a3e95716e26477e24bea2903b9505a26745f8209fc99c5551d",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        288,
+        0,
+        312,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 925
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/save-24.png",
+      "sha256": "0c568f67593506bb7ae98a192caaa830ef7b4f215902a64c608d918f99931bbb",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        312,
+        0,
+        336,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 551
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/detail-view-24.png",
+      "sha256": "0f03c3a56cba100d7a88da5a523690ba85b02ba9a7af63e9f81d33fccc7a95b1",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        2,
+        214,
+        1033
+      ],
+      "resourceSha256": "49b0a612813b2d62d55a7d00835fd08c35d1abf85d9942c65ace7b49a60769f2",
+      "crop": [
+        552,
+        0,
+        576,
+        24
+      ],
+      "width": 24,
+      "height": 24,
+      "derivation": "Decode original shell32 32-bit BGRA toolbar strip including original alpha; crop one native authored toolbar cell; lossless PNG, no scaling or redrawing.",
+      "bytes": 526
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/xp-flag.png",
+      "sha256": "0f6bc837107255711c5364c299411e9c62d9c9e9230da67ce61c29c29925b592",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/explorer-ex_/explorer.exe",
+      "sourceSha256": "1e675cb7df214172f7eb0497f7275556038a0d09c6e5a3e6862c5e26885ef455",
+      "sourceResource": [
+        2,
+        143,
+        1033
+      ],
+      "resourceSha256": "7d5b1d68c01f425a8e5fe85959c9a2ea4ae0f58946b0fa78681682fa81014fcb",
+      "width": 25,
+      "height": 20,
+      "derivation": "Decode the original explorer Start/toolbar flag bitmap at its authored size; preserve the original 32-bit BGRA alpha; lossless PNG, no crop, color key, scaling or redrawing.",
+      "bytes": 1262
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/xp-flag-16.png",
+      "sha256": "3d0b05b9a4ccc003ad7dc0fed068be4b804e6292c08a2ae306b7990c90c5cf59",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/explorer-ex_/explorer.exe",
+      "sourceSha256": "1e675cb7df214172f7eb0497f7275556038a0d09c6e5a3e6862c5e26885ef455",
+      "sourceResource": [
+        2,
+        176,
+        1033
+      ],
+      "resourceSha256": "ba2bc3a926c7feb5232e40ca65522669cf0cf7ad727a838fd0be2390f6eef2e1",
+      "width": 16,
+      "height": 16,
+      "derivation": "Decode the original explorer Start/toolbar flag bitmap at its authored size; preserve the original 32-bit BGRA alpha; lossless PNG, no crop, color key, scaling or redrawing.",
+      "bytes": 857
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/nav-up-16.png",
+      "sha256": "b71f0f01f969ba6d8e41d5b9d4329f163a0e842e30adae8107427325ba88a3fb",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        264,
+        1033
+      ],
+      "resourceId": 972,
+      "resourceSha256": "f0453a54eae6ee001978c8396668942d7491fdb6cf33e027a5efdf0905d24113",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 727
+    },
+    {
+      "runtimePath": "themes/xp/shell-original/nav-go-16.png",
+      "sha256": "ad70bf20031d83b7e51cad0e4a7da92ad02fd85104546930814ab29ae3689338",
+      "sourcePath": "artifacts/xp-authentic-assets/reference-sources/xp-sp3-iso/shell32-dl_/shell32.dll",
+      "sourceSha256": "7c201e812138e2b9cbc2aa94e41d5573775d893b8104833a997acc79486d9a3a",
+      "sourceResource": [
+        "RT_GROUP_ICON",
+        290,
+        1033
+      ],
+      "resourceId": 1066,
+      "resourceSha256": "9fd03b834dfb0860c7dfc560e1c625ad719c7173925a91c0158ba509d94b5579",
+      "width": 16,
+      "height": 16,
+      "bitsPerPixel": 32,
+      "derivation": "Decode the highest bit-depth native ICO frame at its authored size; preserve AND mask and alpha; lossless PNG, no scaling.",
+      "bytes": 589
+    }
+  ]
+}

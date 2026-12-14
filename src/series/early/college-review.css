@@ -1,0 +1,27 @@
+.early-archive .series-folder [data-file-id="connect-drive"]:not(.is-selected),
+.early-archive .series-folder__rail [title$="（未连接）"] { color:#626d78; }
+.early-archive .series-folder__rail [title$="（未连接）"] span { white-space:normal; overflow-wrap:anywhere; }
+.early-archive .series-folder__rail [title$="（未连接）"] { padding-right:2px; font-size:12px; }
+.early-archive [data-file-id="connect-drive"] .series-folder__glyph { filter:grayscale(1); opacity:.65; }
+.early-archive [data-file-id="connect-drive"] .series-folder__type { color:#285985; }
+
+/* Leave room for two lines so an incoming QQ reply never shifts the file buttons. */
+.e3-last-message {
+  height:70px; box-sizing:border-box; margin:-5px 1px 10px; padding:5px 9px;
+  border:1px solid #c3d7eb; background:#f2f8fe; color:#273b4d;
+  font:13px/1.45 'Microsoft YaHei',sans-serif; overflow-wrap:anywhere;
+}
+.e3-last-message>div { height:100%; overflow:auto; white-space:pre-wrap; }
+.e3-last-message header { color:#184aaa; font-size:12px; }
+.e3-last-message time { font-size:11px; }
+
+.e3-cover-note,.e3-auto-break { text-align:center; font:12px/1.6 'Segoe UI','Microsoft YaHei',sans-serif; }
+.e3-cover-note {
+  width:fit-content; margin:-7px auto 14px; padding:3px 8px; color:#654e2d;
+  background:#fff9e5; border-left:2px solid #d8b56d;
+}
+.e3-cover-note b { margin-right:8px; color:#865b1c; }
+.e3-auto-break { margin-top:16px; color:#52667b; }
+.e3-auto-break span { display:flex; align-items:center; gap:9px; margin-bottom:4px; }
+.e3-auto-break span::before,.e3-auto-break span::after { content:''; flex:1; border-top:1px dotted #8194a5; }
+.e3-sheet :is(.e3-cover-note,.e3-auto-break) button { padding:0 2px; color:#1a5293; text-decoration:underline; white-space:nowrap; }

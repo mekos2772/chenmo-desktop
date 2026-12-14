@@ -1,0 +1,293 @@
+@font-face {
+  font-family: "XP Tahoma";
+  src: url("/assets/themes/xp/fonts-original/tahoma.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "XP Tahoma";
+  src: url("/assets/themes/xp/fonts-original/tahomabd.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "XP SimSun";
+  src: url("/assets/themes/xp/fonts-original/simsun.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "XP Caption";
+  src: url("/assets/themes/xp/fonts-original/trebucbd.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "XP Caption";
+  src: url("/assets/themes/xp/fonts-original/trebucbi.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+:root {
+  font-family: "XP Tahoma", "XP SimSun", Tahoma, SimSun, sans-serif;
+  font-size: 12px;
+  font-synthesis: none;
+  color: #000;
+  background: #000;
+  --xp-font: "XP Tahoma", "XP SimSun", Tahoma, SimSun, sans-serif;
+  --xp-caption-font: "XP Caption", "XP SimSun", Tahoma, SimSun, sans-serif;
+  --xp-face: #ece9d8;
+  --xp-blue: #0054e3;
+  --xp-selection: #316ac5;
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { font-size: 12px; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: default; padding: 0; }
+button:disabled { color: #8b8878; text-shadow: 1px 1px #fff; }
+button:focus-visible { outline: 1px dotted currentColor; outline-offset: -4px; }
+input, textarea, select { border-radius: 0; }
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline: none; }
+a { color: #0000ff; }
+.xp-icon { flex-shrink: 0; display: inline-block; vertical-align: middle; object-fit: contain; pointer-events: none; user-select: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.xp-button, .dialog-actions button {
+  min-width: 73px; height: 23px; padding: 2px 11px;
+  border: 0 solid transparent; border-radius: 0; background: none;
+  border-image: url('/assets/themes/xp/luna-original/push-button-normal.png') 9 8 9 8 fill / 9px 8px 9px 8px stretch;
+  box-shadow: none; color: #000;
+}
+.xp-button:focus-visible, .xp-button:where(.broadband-default, .xst-default), .dialog-actions button:focus-visible { border-image-source: url('/assets/themes/xp/luna-original/push-button-default.png'); }
+.xp-button:hover:not(:disabled), .dialog-actions button:hover:not(:disabled) { border-image-source: url('/assets/themes/xp/luna-original/push-button-hover.png'); box-shadow: none; }
+.xp-button:active:not(:disabled), .dialog-actions button:active:not(:disabled) { border-image-source: url('/assets/themes/xp/luna-original/push-button-pressed.png'); box-shadow: none; }
+.xp-button:disabled, .dialog-actions button:disabled { border-image-source: url('/assets/themes/xp/luna-original/push-button-disabled.png'); color: #a1a192; text-shadow: none; }
+input[type="text"], input:not([type]), select { height: 22px; border: 1px solid #7f9db9; background: #fff; padding: 2px 4px; }
+/* XP draws edit/list borders and menu highlights with solid GDI colors. */
+select:not([multiple]):not([size]), select[size="1"] {
+  appearance: none; padding-right: 21px;
+  background: #fff url('/assets/themes/xp/luna-original/combo-button-normal.png') right 1px center / 17px calc(100% - 2px) no-repeat;
+}
+select:not([multiple]):not([size]):hover:not(:disabled), select[size="1"]:hover:not(:disabled) { background-image: url('/assets/themes/xp/luna-original/combo-button-hover.png'); }
+select:not([multiple]):not([size]):active:not(:disabled), select[size="1"]:active:not(:disabled) { background-image: url('/assets/themes/xp/luna-original/combo-button-pressed.png'); }
+select:not([multiple]):not([size]):disabled, select[size="1"]:disabled { color: #a1a192; border-color: #c9c7ba; background-color: #f5f4ea; background-image: url('/assets/themes/xp/luna-original/combo-button-disabled.png'); }
+input[type="checkbox"], input[type="radio"] { appearance: none; flex: none; width: 13px; height: 13px; border: 0; padding: 0; margin: 0 5px 0 0; border-radius: 0; background: var(--luna-check-normal) center / 13px 13px no-repeat; }
+input[type="checkbox"] {
+  --luna-check-normal: url('/assets/themes/xp/luna-original/checkbox-unchecked-normal.png');
+  --luna-check-hover: url('/assets/themes/xp/luna-original/checkbox-unchecked-hover.png');
+  --luna-check-pressed: url('/assets/themes/xp/luna-original/checkbox-unchecked-pressed.png');
+  --luna-check-disabled: url('/assets/themes/xp/luna-original/checkbox-unchecked-disabled.png');
+}
+input[type="checkbox"]:checked {
+  --luna-check-normal: url('/assets/themes/xp/luna-original/checkbox-checked-normal.png');
+  --luna-check-hover: url('/assets/themes/xp/luna-original/checkbox-checked-hover.png');
+  --luna-check-pressed: url('/assets/themes/xp/luna-original/checkbox-checked-pressed.png');
+  --luna-check-disabled: url('/assets/themes/xp/luna-original/checkbox-checked-disabled.png');
+}
+input[type="checkbox"]:indeterminate {
+  --luna-check-normal: url('/assets/themes/xp/luna-original/checkbox-mixed-normal.png');
+  --luna-check-hover: url('/assets/themes/xp/luna-original/checkbox-mixed-hover.png');
+  --luna-check-pressed: url('/assets/themes/xp/luna-original/checkbox-mixed-pressed.png');
+  --luna-check-disabled: url('/assets/themes/xp/luna-original/checkbox-mixed-disabled.png');
+}
+input[type="radio"] {
+  --luna-check-normal: url('/assets/themes/xp/luna-original/radio-unchecked-normal.png');
+  --luna-check-hover: url('/assets/themes/xp/luna-original/radio-unchecked-hover.png');
+  --luna-check-pressed: url('/assets/themes/xp/luna-original/radio-unchecked-pressed.png');
+  --luna-check-disabled: url('/assets/themes/xp/luna-original/radio-unchecked-disabled.png');
+}
+input[type="radio"]:checked {
+  --luna-check-normal: url('/assets/themes/xp/luna-original/radio-checked-normal.png');
+  --luna-check-hover: url('/assets/themes/xp/luna-original/radio-checked-hover.png');
+  --luna-check-pressed: url('/assets/themes/xp/luna-original/radio-checked-pressed.png');
+  --luna-check-disabled: url('/assets/themes/xp/luna-original/radio-checked-disabled.png');
+}
+input:is([type="checkbox"], [type="radio"]):hover:not(:disabled) { background-image: var(--luna-check-hover); }
+input:is([type="checkbox"], [type="radio"]):active:not(:disabled) { background-image: var(--luna-check-pressed); }
+input:is([type="checkbox"], [type="radio"]):disabled { background-image: var(--luna-check-disabled); opacity: 1; }
+input:is([type="checkbox"], [type="radio"]):focus-visible { outline: 1px dotted #000; outline-offset: 2px; }
+input[type="range"] {
+  appearance: none; height: 21px; padding: 0; border: 0; background: transparent;
+  --luna-slider-normal: url('/assets/themes/xp/luna-original/slider-horizontal-normal.png');
+  --luna-slider-hover: url('/assets/themes/xp/luna-original/slider-horizontal-hover.png');
+  --luna-slider-pressed: url('/assets/themes/xp/luna-original/slider-horizontal-pressed.png');
+  --luna-slider-focused: url('/assets/themes/xp/luna-original/slider-horizontal-focused.png');
+  --luna-slider-disabled: url('/assets/themes/xp/luna-original/slider-horizontal-disabled.png');
+}
+input[type="range"]::-webkit-slider-runnable-track { height: 4px; border: 0 solid transparent; background: none; border-image: url('/assets/themes/xp/luna-original/slider-track.png') 2 fill / 2px stretch; }
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 11px; height: 21px; margin-top: -8px; border: 0; border-radius: 0; background: var(--luna-slider-normal) center no-repeat; box-shadow: none; }
+input[type="range"]:hover:not(:disabled)::-webkit-slider-thumb { background-image: var(--luna-slider-hover); }
+input[type="range"]:focus-visible::-webkit-slider-thumb { background-image: var(--luna-slider-focused); }
+input[type="range"]:active:not(:disabled)::-webkit-slider-thumb { background-image: var(--luna-slider-pressed); }
+input[type="range"]:disabled::-webkit-slider-thumb { background-image: var(--luna-slider-disabled); }
+input[type="range"]::-moz-range-track { height: 4px; border: 0 solid transparent; background: none; border-image: url('/assets/themes/xp/luna-original/slider-track.png') 2 fill / 2px stretch; }
+input[type="range"]::-moz-range-thumb { width: 11px; height: 21px; border: 0; border-radius: 0; background: var(--luna-slider-normal) center no-repeat; box-shadow: none; }
+input[type="range"]:hover:not(:disabled)::-moz-range-thumb { background-image: var(--luna-slider-hover); }
+input[type="range"]:focus-visible::-moz-range-thumb { background-image: var(--luna-slider-focused); }
+input[type="range"]:active:not(:disabled)::-moz-range-thumb { background-image: var(--luna-slider-pressed); }
+input[type="range"]:disabled::-moz-range-thumb { background-image: var(--luna-slider-disabled); }
+.volume-popup input[type="range"], .xp-volume-control input[aria-label="主音量"] {
+  --luna-slider-normal: url('/assets/themes/xp/luna-original/slider-vertical-normal.png');
+  --luna-slider-hover: url('/assets/themes/xp/luna-original/slider-vertical-hover.png');
+  --luna-slider-pressed: url('/assets/themes/xp/luna-original/slider-vertical-pressed.png');
+  --luna-slider-focused: url('/assets/themes/xp/luna-original/slider-vertical-focused.png');
+  --luna-slider-disabled: url('/assets/themes/xp/luna-original/slider-vertical-disabled.png');
+}
+:is(.volume-popup, .xp-volume-control) input[aria-label="主音量"]::-webkit-slider-runnable-track, .volume-popup input[type="range"]::-webkit-slider-runnable-track { width: 4px; height: 100%; }
+:is(.volume-popup, .xp-volume-control) input[aria-label="主音量"]::-webkit-slider-thumb, .volume-popup input[type="range"]::-webkit-slider-thumb { width: 21px; height: 11px; margin-top: 0; margin-left: -8px; }
+:is(.volume-popup, .xp-volume-control) input[aria-label="主音量"]::-moz-range-track, .volume-popup input[type="range"]::-moz-range-track { width: 4px; height: 100%; }
+:is(.volume-popup, .xp-volume-control) input[aria-label="主音量"]::-moz-range-thumb, .volume-popup input[type="range"]::-moz-range-thumb { width: 21px; height: 11px; }
+fieldset { border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/group-box.png') 4 / 4px stretch; }
+
+/* Each application supplies content; this is the shared XP menu surface. */
+.app-menu-bar { position: relative; flex: 0 0 21px; min-height: 21px; display: flex; align-items: center; gap: 0; padding: 0 2px; background: var(--xp-face); z-index: 10; }
+.app-menu-bar > button { height: 19px; padding: 1px 6px; border: 1px solid transparent; background: transparent; white-space: nowrap; }
+.app-menu-bar > button:hover:not(:disabled), .app-menu-bar > button[aria-expanded="true"] { background: #316ac5; color: #fff; }
+.app-menu-dropdown { position: absolute; left: 2px; top: 20px; z-index: 100; min-width: 190px; background: #fff; border: 1px solid #aca899; box-shadow: 2px 2px 2px #0005; padding: 2px; }
+.app-menu-dropdown button { display: flex; align-items: center; width: 100%; height: 22px; padding: 2px 18px 2px 22px; border: 0; background: transparent; color: #000; text-align: left; white-space: nowrap; }
+.app-menu-dropdown button:hover:not(:disabled), .app-menu-dropdown button:focus-visible { background: #316ac5; color: #fff; outline: none; }
+.app-menu-dropdown button:disabled { color: #aca899; }
+.xp-throbber { margin-left: auto; width: 38px; height: 20px; display: grid; place-items: center; background: #fff; border-left: 1px solid #d4d0c8; }
+.context-menu { position: absolute; min-width: 166px; padding: 2px; color: #000; border: 1px solid #aca899; background: #fff; box-shadow: 2px 2px 2px #0005; z-index: 50; }
+.context-menu > button { display: flex; align-items: center; width: 100%; min-height: 22px; padding: 2px 22px; text-align: left; border: 0; background: transparent; white-space: nowrap; }
+.context-menu > button:hover:not(:disabled), .context-menu > button:focus-visible { background: #316ac5; color: #fff; outline: 0; }
+.context-menu hr { margin: 3px 2px; border: 0; border-top: 1px solid #d4d0c8; }
+
+/* Original SysMetrics specifies 17 logical pixels for both scrollbar axes. */
+::-webkit-scrollbar { width: 17px; height: 17px; }
+::-webkit-scrollbar-track {
+  --scroll-track-normal: url('/assets/themes/xp/luna-original/scroll-track-vertical-normal.png');
+  --scroll-track-hover: url('/assets/themes/xp/luna-original/scroll-track-vertical-hover.png');
+  --scroll-track-pressed: url('/assets/themes/xp/luna-original/scroll-track-vertical-pressed.png');
+  --scroll-track-disabled: url('/assets/themes/xp/luna-original/scroll-track-vertical-disabled.png');
+  background: var(--scroll-track-normal) center / 100% 100%; border: 0;
+}
+::-webkit-scrollbar-track:horizontal {
+  --scroll-track-normal: url('/assets/themes/xp/luna-original/scroll-track-horizontal-normal.png');
+  --scroll-track-hover: url('/assets/themes/xp/luna-original/scroll-track-horizontal-hover.png');
+  --scroll-track-pressed: url('/assets/themes/xp/luna-original/scroll-track-horizontal-pressed.png');
+  --scroll-track-disabled: url('/assets/themes/xp/luna-original/scroll-track-horizontal-disabled.png');
+}
+::-webkit-scrollbar-track:hover { background-image: var(--scroll-track-hover); }
+::-webkit-scrollbar-track:active { background-image: var(--scroll-track-pressed); }
+::-webkit-scrollbar-track:disabled { background-image: var(--scroll-track-disabled); }
+::-webkit-scrollbar-thumb {
+  --scroll-thumb-normal: url('/assets/themes/xp/luna-original/scroll-thumb-vertical-normal.png');
+  --scroll-thumb-hover: url('/assets/themes/xp/luna-original/scroll-thumb-vertical-hover.png');
+  --scroll-thumb-pressed: url('/assets/themes/xp/luna-original/scroll-thumb-vertical-pressed.png');
+  --scroll-thumb-disabled: url('/assets/themes/xp/luna-original/scroll-thumb-vertical-disabled.png');
+  --scroll-gripper-normal: url('/assets/themes/xp/luna-original/scroll-gripper-vertical-normal.png');
+  --scroll-gripper-hover: url('/assets/themes/xp/luna-original/scroll-gripper-vertical-hover.png');
+  --scroll-gripper-pressed: url('/assets/themes/xp/luna-original/scroll-gripper-vertical-pressed.png');
+  --scroll-gripper-disabled: url('/assets/themes/xp/luna-original/scroll-gripper-vertical-disabled.png');
+  --scroll-fill-normal: url('/assets/themes/xp/luna-original/scroll-thumb-fill-vertical-normal.png');
+  --scroll-fill-hover: url('/assets/themes/xp/luna-original/scroll-thumb-fill-vertical-hover.png');
+  --scroll-fill-pressed: url('/assets/themes/xp/luna-original/scroll-thumb-fill-vertical-pressed.png');
+  --scroll-fill-disabled: url('/assets/themes/xp/luna-original/scroll-thumb-fill-vertical-disabled.png');
+  border: 0 solid transparent; border-radius: 0; box-shadow: none;
+  border-image: var(--scroll-thumb-normal) 5 / 5px stretch;
+  background: var(--scroll-gripper-normal) center / 8px 8px no-repeat, var(--scroll-fill-normal) center / 100% 100% no-repeat;
+}
+::-webkit-scrollbar-thumb:horizontal {
+  --scroll-thumb-normal: url('/assets/themes/xp/luna-original/scroll-thumb-horizontal-normal.png');
+  --scroll-thumb-hover: url('/assets/themes/xp/luna-original/scroll-thumb-horizontal-hover.png');
+  --scroll-thumb-pressed: url('/assets/themes/xp/luna-original/scroll-thumb-horizontal-pressed.png');
+  --scroll-thumb-disabled: url('/assets/themes/xp/luna-original/scroll-thumb-horizontal-disabled.png');
+  --scroll-gripper-normal: url('/assets/themes/xp/luna-original/scroll-gripper-horizontal-normal.png');
+  --scroll-gripper-hover: url('/assets/themes/xp/luna-original/scroll-gripper-horizontal-hover.png');
+  --scroll-gripper-pressed: url('/assets/themes/xp/luna-original/scroll-gripper-horizontal-pressed.png');
+  --scroll-gripper-disabled: url('/assets/themes/xp/luna-original/scroll-gripper-horizontal-disabled.png');
+  --scroll-fill-normal: url('/assets/themes/xp/luna-original/scroll-thumb-fill-horizontal-normal.png');
+  --scroll-fill-hover: url('/assets/themes/xp/luna-original/scroll-thumb-fill-horizontal-hover.png');
+  --scroll-fill-pressed: url('/assets/themes/xp/luna-original/scroll-thumb-fill-horizontal-pressed.png');
+  --scroll-fill-disabled: url('/assets/themes/xp/luna-original/scroll-thumb-fill-horizontal-disabled.png');
+}
+::-webkit-scrollbar-thumb:hover { border-image-source: var(--scroll-thumb-hover); background-image: var(--scroll-gripper-hover), var(--scroll-fill-hover); }
+::-webkit-scrollbar-thumb:active { border-image-source: var(--scroll-thumb-pressed); background-image: var(--scroll-gripper-pressed), var(--scroll-fill-pressed); }
+::-webkit-scrollbar-thumb:disabled { border-image-source: var(--scroll-thumb-disabled); background-image: var(--scroll-gripper-disabled), var(--scroll-fill-disabled); }
+::-webkit-scrollbar-button {
+  display: block; width: 17px; height: 17px; border: 0 solid transparent;
+  border-image: var(--scroll-arrow-normal) 5 fill / 5px stretch;
+}
+::-webkit-scrollbar-button:vertical:decrement {
+  --scroll-arrow-normal: url('/assets/themes/xp/luna-original/scroll-arrow-up-normal.png');
+  --scroll-arrow-hover: url('/assets/themes/xp/luna-original/scroll-arrow-up-hover.png');
+  --scroll-arrow-pressed: url('/assets/themes/xp/luna-original/scroll-arrow-up-pressed.png');
+  --scroll-arrow-disabled: url('/assets/themes/xp/luna-original/scroll-arrow-up-disabled.png');
+}
+::-webkit-scrollbar-button:vertical:increment {
+  --scroll-arrow-normal: url('/assets/themes/xp/luna-original/scroll-arrow-down-normal.png');
+  --scroll-arrow-hover: url('/assets/themes/xp/luna-original/scroll-arrow-down-hover.png');
+  --scroll-arrow-pressed: url('/assets/themes/xp/luna-original/scroll-arrow-down-pressed.png');
+  --scroll-arrow-disabled: url('/assets/themes/xp/luna-original/scroll-arrow-down-disabled.png');
+}
+::-webkit-scrollbar-button:horizontal:decrement {
+  --scroll-arrow-normal: url('/assets/themes/xp/luna-original/scroll-arrow-left-normal.png');
+  --scroll-arrow-hover: url('/assets/themes/xp/luna-original/scroll-arrow-left-hover.png');
+  --scroll-arrow-pressed: url('/assets/themes/xp/luna-original/scroll-arrow-left-pressed.png');
+  --scroll-arrow-disabled: url('/assets/themes/xp/luna-original/scroll-arrow-left-disabled.png');
+}
+::-webkit-scrollbar-button:horizontal:increment {
+  --scroll-arrow-normal: url('/assets/themes/xp/luna-original/scroll-arrow-right-normal.png');
+  --scroll-arrow-hover: url('/assets/themes/xp/luna-original/scroll-arrow-right-hover.png');
+  --scroll-arrow-pressed: url('/assets/themes/xp/luna-original/scroll-arrow-right-pressed.png');
+  --scroll-arrow-disabled: url('/assets/themes/xp/luna-original/scroll-arrow-right-disabled.png');
+}
+::-webkit-scrollbar-button:hover { border-image-source: var(--scroll-arrow-hover); }
+::-webkit-scrollbar-button:active { border-image-source: var(--scroll-arrow-pressed); }
+::-webkit-scrollbar-button:disabled { border-image-source: var(--scroll-arrow-disabled); }
+::-webkit-scrollbar-button:start:increment, ::-webkit-scrollbar-button:end:decrement { display: none; }
+::-webkit-scrollbar-corner { background: #ece9d8; }
+::-webkit-resizer { background: #ece9d8 url('/assets/themes/xp/luna-original/resize-grip.png') right bottom no-repeat; }
+
+/* Modal layers sit outside the window stacking context. */
+.modal-shade { position: absolute; inset: 0; z-index: 600; display: grid; place-items: center; background: transparent; }
+.xp-dialog { position: relative; width: 390px; padding: 0 4px 4px; border: 0; border-radius: 7px 7px 0 0; background: url('/assets/themes/xp/luna-original/frame-left-active.png') left 29px / 5px calc(100% - 29px) no-repeat, url('/assets/themes/xp/luna-original/frame-right-active.png') right 29px / 5px calc(100% - 29px) no-repeat, url('/assets/themes/xp/luna-original/frame-bottom-active.png') left bottom / 100% 5px no-repeat; box-shadow: none; }
+.xp-dialog:not(.power-dialog)::before { content: ''; position: absolute; inset: 0 0 auto; height: 29px; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/frame-caption-active.png') 9 35 17 28 fill / 9px 35px 17px 28px stretch; pointer-events: none; }
+.xp-dialog > header { position: relative; height: 29px; display: flex; align-items: center; padding: 0 26px 2px 5px; color: white; font-family: var(--xp-caption-font, var(--xp-font)); font-weight: bold; text-shadow: 1px 1px #0a1883; }
+.dialog-body { padding: 16px 14px 13px; background: #ece9d8; }
+.dialog-message-row { display: flex; align-items: flex-start; gap: 14px; min-height: 60px; padding: 1px 4px; }
+.dialog-message-row > .xp-icon { margin-top: 4px; }
+.dialog-message-row p { line-height: 18px; margin: 0; padding-top: 3px; }
+.dialog-body label { display: flex; align-items: center; gap: 8px; margin: 8px 0; line-height: 18px; }
+.dialog-body label input[type="range"] { width: 150px; margin-left: auto; }
+.dialog-body input:not([type="checkbox"]):not([type="range"]) { height: 22px; border: 1px solid #7f9db9; background: #fff; padding: 2px 5px; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 13px; }
+.dialog-actions button:focus { outline: 1px dotted #000; outline-offset: -4px; }
+.dialog-close { position: absolute; right: 5px; top: 5px; width: 21px; height: 21px; border: 0; border-radius: 0; background: url('/assets/themes/xp/luna-original/caption-close-active.png') center no-repeat; box-shadow: none; font-size: 0; }
+.dialog-close:hover { background-image: url('/assets/themes/xp/luna-original/caption-close-hover.png'); }
+.dialog-close:active { background-image: url('/assets/themes/xp/luna-original/caption-close-pressed.png'); }
+.dialog-close:disabled { background-image: url('/assets/themes/xp/luna-original/caption-close-disabled.png'); }
+.pause-dialog { width: 360px; }
+.pause-dialog .dialog-body > p { margin: 0 0 14px; }
+.pause-dialog label { justify-content: flex-start; }
+.music-credits { margin-top: 14px; font-size: 12px; line-height: 16px; }
+.music-credits p { line-height: 16px; }
+.music-credits a { color: #164b9c; }
+.properties-dialog { width: 366px; }
+.properties-tabs { height: 25px; display: flex; align-items: flex-end; padding-left: 7px; background: #ece9d8; }
+.properties-tabs span { padding: 4px 12px 3px; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/tab-item-selected.png') 6 fill / 6px stretch; position: relative; top: 1px; background: none; }
+.properties-dialog .dialog-body { margin: 0 5px; padding: 14px 10px; border: 0 solid transparent; border-image: url('/assets/themes/xp/luna-original/tab-pane.png') 2 4 4 2 fill / 2px 4px 4px 2px stretch; background: url('/assets/themes/xp/luna-original/tab-body.png') left top repeat-x; }
+.properties-file { display: flex; align-items: center; gap: 12px; padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid #d4d0c8; }
+.properties-file span { padding: 3px; background: white; border: 1px solid #7f9db9; flex: 1; }
+.property-row { display: grid; grid-template-columns: 70px 1fr; gap: 8px; margin: 9px 0; line-height: 16px; overflow-wrap: anywhere; }
+.properties-footer { background: #ece9d8; padding: 10px 5px 5px; display: flex; justify-content: flex-end; gap: 7px; }
+.power-dialog { width: 313px; height: 198px; border: 0; border-radius: 0; padding: 0; background: url('/assets/themes/xp/luna-original/power-dialog-background.png') left top / 313px 198px no-repeat; box-shadow: none; }
+.power-dialog > header { height: 44px; display: flex; justify-content: space-between; padding: 0 11px; background: transparent; font-size: 18px; font-weight: normal; }
+.power-dialog > header .xp-icon { width: 48px !important; height: 40px !important; object-position: -9999px; background: url('/assets/themes/xp/luna-original/power-dialog-flag.png') center no-repeat; }
+.power-divider { height: 0; background: none; }
+.power-body { height: 111px; display: flex; align-items: center; padding: 12px 18px; background: none; }
+.power-options { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
+.power-options button { width: 82px; border: 0; padding: 0; color: #fff; background: transparent; display: flex; flex-direction: column; align-items: center; gap: 9px; text-shadow: 1px 1px #3455a7; }
+.power-options button > .xp-icon { display: none; }
+.power-options button::before { content: ''; width: 32px; height: 32px; background: var(--power-normal) center no-repeat; }
+.power-options button:nth-child(1) { --power-normal: url('/assets/themes/xp/luna-original/power-standby-normal.png'); --power-hover: url('/assets/themes/xp/luna-original/power-standby-hover.png'); --power-pressed: url('/assets/themes/xp/luna-original/power-standby-pressed.png'); }
+.power-options button:nth-child(2) { --power-normal: url('/assets/themes/xp/luna-original/power-shutdown-normal.png'); --power-hover: url('/assets/themes/xp/luna-original/power-shutdown-hover.png'); --power-pressed: url('/assets/themes/xp/luna-original/power-shutdown-pressed.png'); }
+.power-options button:nth-child(3) { --power-normal: url('/assets/themes/xp/luna-original/power-restart-normal.png'); --power-hover: url('/assets/themes/xp/luna-original/power-restart-hover.png'); --power-pressed: url('/assets/themes/xp/luna-original/power-restart-pressed.png'); }
+.power-options button:hover::before { background-image: var(--power-hover); }
+.power-options button:active::before { background-image: var(--power-pressed); }
+.power-options button:disabled::before { background-image: url('/assets/themes/xp/luna-original/power-disabled.png'); }
+.power-footer { height: 43px; background: none; padding: 10px; display: flex; justify-content: flex-end; }
+.power-footer .xp-button { min-width: 60px; }
+.empty-app { display: grid; place-items: center; flex: 1; color: #777; }

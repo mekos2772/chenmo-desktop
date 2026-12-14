@@ -1,0 +1,56 @@
+/* Game menu only. All in-world interfaces use the separate XP theme. */
+.evening-opening { position:relative; width:1024px; height:768px; overflow:hidden; color:#dedbc0; background:radial-gradient(ellipse at 18% 63%,#93714a66,transparent 44%),radial-gradient(ellipse at 80% 20%,#233e48,#111f25 55%,#0d1719 100%); font:14px/1.6 var(--xp-font); }
+.evening-opening::after { content:''; position:absolute; inset:0; pointer-events:none; box-shadow:inset 0 0 145px 26px #010409b5; background:repeating-linear-gradient(0deg,#0000 0 3px,#00000009 3px 4px); }
+.evening-room { position:absolute; inset:0; overflow:hidden; }
+.room-window { position:absolute; top:-85px; right:40px; width:360px; height:452px; transform:skewY(-4deg); border:16px ridge #1d3236; background:linear-gradient(#132e42,#385b6a 66%,#587579); box-shadow:0 0 40px #5784a222,14px 12px 24px #061418; overflow:hidden; }
+.room-window::before,.room-window::after { content:''; position:absolute; z-index:1; background:#0e2027; box-shadow:2px 2px 5px #0007,inset -2px 0 #475968; }
+.room-window::before { left:55%; inset-block:0; width:10px; }
+.room-window::after { top:50%; left:0; right:0; height:11px; }
+.room-window i { position:absolute; bottom:-16px; right:-5px; width:98px; height:166px; background:linear-gradient(90deg,#193038,#0d222c); box-shadow:-96px 37px #20363e,-170px -20px #233842; }
+.room-window i:nth-child(2) { right:118px; bottom:-54px; height:173px; width:78px; }
+.room-window i:nth-child(3) { bottom:100px; right:27px; width:12px; height:17px; background:#edc57999; box-shadow:-25px 0 #b4b7903a,-43px 41px #b2d6d944,0 41px #b2d6d933,-117px 38px #edb97188,-228px -20px #f8ce8566,0 0 8px #f3bd5333; }
+.room-light { position:absolute; inset:0; background:linear-gradient(98deg,#d4994030 0%,transparent 44%),radial-gradient(ellipse at 0 60%,#eab8582b,transparent 47%); }
+.room-desk { position:absolute; inset:487px -70px -50px; background:repeating-linear-gradient(178deg,#0000 0 4px,#5b371722 5px,#ffd2910a 6px 7px,#0000 9px 14px),radial-gradient(ellipse at 23% 50%,#98693b,#543e2c 37%,#182227 85%); transform:skewY(-2deg); border-top:5px ridge #63513a; box-shadow:0 -4px 15px #18120699; }
+.room-monitor { position:absolute; left:226px; top:89px; width:561px; height:449px; padding:25px 29px 61px; transform:perspective(1400px) rotateY(-5deg) rotateZ(-1.4deg); border-radius:23px 23px 26px 26px; background:linear-gradient(123deg,#d3ba8b,#948770 20%,#555c56 74%,#34474a 96%); border:2px solid #dac69855; box-shadow:24px 19px 0 -4px #273436,28px 30px 32px #07090be8,inset -9px -6px 10px #03101777,inset 4px 4px 4px #fff5c333; }
+.room-monitor::before { content:''; position:absolute; left:44%; bottom:26px; width:72px; height:10px; background:repeating-linear-gradient(90deg,#142121bb 0 2px,#c2baa744 2px 3px,transparent 3px 6px); }
+.room-monitor::after { content:''; position:absolute; width:354px; height:24px; left:98px; top:445px; background:linear-gradient(#2b2d26,#675f4c 70%,#3f3e38); border-radius:0 0 15% 15%; box-shadow:6px 9px 12px #0008; }
+.room-screen { display:flex; flex-direction:column; justify-content:center; align-items:center; height:354px; border:12px solid #192524; border-radius:11% / 8%; background:repeating-linear-gradient(0deg,#0000 0 3px,#0003 3px 4px),radial-gradient(ellipse at center,#223833,#0b1719 74%); box-shadow:inset 0 0 40px #000,0 -3px 5px #0d0d0b99,0 2px 1px #ddcfa85e; text-align:center; color:#e6ead6; text-shadow:0 0 8px #c1ffe434; }
+.room-screen p { margin:0; }
+.room-date { color:#a2bbae; font-size:13px; letter-spacing:2px; }
+.room-screen h1 { margin:13px 0 4px; font:normal 54px/1.25 Georgia,serif; letter-spacing:-2px; }
+.room-chapter { font-size:15px; letter-spacing:4px; }
+.room-screen .room-premise { margin-top:30px; font-size:15px; line-height:1.9; color:#c4cbb7; }
+.room-brand { position:absolute; left:36px; bottom:16px; color:#262a24aa; font:bold italic 16px/30px Georgia,serif; letter-spacing:1px; text-shadow:0 1px #eee6b849; }
+.room-power-key { position:absolute; right:20px; bottom:6px; display:flex; align-items:center; gap:12px; padding:7px 11px; height:55px; border:none; background:none; font:16px var(--xp-font); cursor:pointer; text-shadow:0 1px 3px #0b1414; color:#faf2cd; }
+.room-power-key span { position:relative; display:grid; place-items:center; width:39px; height:39px; border:2px outset #838b73; border-radius:50%; color:#d5ff9b; background:radial-gradient(circle,#314737 10%,#202a24 70%); box-shadow:inset 0 0 2px 2px #161e18,0 1px 3px #111a,0 0 14px #caf66944; }
+.room-power-key span::before { content:''; width:14px; height:14px; border:2px solid; border-top-color:transparent; border-radius:50%; }
+.room-power-key span::after { content:''; position:absolute; top:6px; width:2px; height:12px; background:currentColor; box-shadow:0 0 5px currentColor; }
+.room-power-key:hover span,.room-power-key:focus-visible span { color:#fff; background:#3b6541; box-shadow:0 0 20px #beff7677; }
+.room-power-key:active span { transform:translateY(2px); }
+.room-keyboard { position:absolute; left:240px; top:561px; width:444px; height:104px; background:repeating-linear-gradient(90deg,transparent 0 21px,#3b342b 21px 22px,#171d1c 22px 24px),repeating-linear-gradient(0deg,#413c31 0 3px,#837c69 3px 16px,#af9978 16px 17px,#2b312a 17px 20px); transform:perspective(380px) rotateX(45deg) rotateZ(-3deg); border:9px ridge #877c66; box-shadow:0 9px #2e302b,5px 19px 19px #0e120fb3; }
+.room-keyboard::after { content:''; position:absolute; left:92px; bottom:0; width:154px; height:16px; background:#918570; border:2px outset #746c60; }
+.room-mouse { position:absolute; left:735px; top:565px; height:68px; width:50px; border-radius:50% 50% 43% 42%; background:linear-gradient(90deg,#998a70,#65685a 65%,#39403c); transform:rotate(9deg); box-shadow:3px 9px 7px #121715ee; }
+.room-mouse::before { content:''; position:absolute; width:2px; left:24px; height:29px; background:#403a33; }
+.room-mouse::after { content:''; position:absolute; left:16px; top:-29px; width:118px; height:29px; border:2px solid #111c1e; border-right:0; border-bottom:0; border-radius:100% 0 0; transform:rotate(-18deg); transform-origin:left bottom; }
+.room-books { position:absolute; top:407px; left:10px; width:188px; transform:rotate(3deg); filter:drop-shadow(0 8px 7px #19130f88); }
+.room-books i { display:block; background:linear-gradient(#ac713c,#754133); color:#eee4bcbb; text-align:center; font:13px/26px var(--xp-font); border-block:2px solid #201e19aa; border-radius:6px; box-shadow:inset 0 2px 5px #ffcb7344; }
+.room-books i:nth-child(2) { margin-left:14px; width:190px; line-height:32px; background:linear-gradient(#52695d,#253d35); }
+.room-books i:last-child { width:199px; line-height:45px; background:linear-gradient(#966137,#703a23); font-weight:bold; letter-spacing:7px; }
+.room-clock { position:absolute; top:357px; left:65px; width:116px; font:28px/46px monospace; background:#271e16; color:#ffa454; border:5px ridge #7e6042; border-radius:8px; text-align:center; transform:rotate(3deg); text-shadow:0 0 10px #ffac47aa; box-shadow:3px 3px 12px #0006; }
+.room-notes { position:absolute; left:814px; top:548px; width:178px; padding:18px 8px 16px; color:#27251e; background:repeating-linear-gradient(0deg,#0000 0 23px,#6e684c59 23px 24px),linear-gradient(155deg,#cdb684,#908665); transform:rotate(6deg) skewX(-4deg); box-shadow:0 5px 9px #10100d; font:13px/24px var(--xp-font); text-align:center; }
+.room-notes strong,.room-notes span { display:block; }
+.evening-footer { position:absolute; z-index:2; left:45px; right:45px; bottom:24px; display:flex; align-items:center; justify-content:space-between; font-size:12px; color:#d4ccba; text-shadow:0 1px 3px #000; }
+.evening-restart,.evening-confirm button { padding:7px 16px; border:1px solid #bab49288; background:#101d1dbf; color:#ddd4b9; font:14px var(--xp-font); cursor:pointer; }
+.evening-restart:hover,.evening-confirm button:hover { color:white; border-color:#fff; }
+.evening-confirm { max-width:min(88vw,380px); color:#e5e0ca; padding:15px 26px 24px; border:1px solid #a79f82; background:#172324; font:16px/1.8 var(--xp-font); }
+.evening-confirm::backdrop { background:#020707b8; }
+.evening-confirm form { display:flex; justify-content:flex-end; gap:14px; }
+.room-error { position:absolute; z-index:2; bottom:74px; left:25%; width:50%; color:#fff2d6; background:#391e10; padding:8px; text-align:center; }
+.pause-dialog.evening-pause { width:488px; max-height:660px; }
+.evening-pause .dialog-body { overflow-y:auto; }
+.evening-pause .pause-settings { display:flex; flex-wrap:wrap; gap:12px 18px; margin:13px 0; }
+.evening-pause .pause-settings label { display:flex; align-items:center; gap:5px; }
+.room-camera { position:absolute; left:235px; top:-49px; width:72px; height:45px; border-radius:55% 45% 40% 55%; transform:rotate(-3deg); background:radial-gradient(ellipse at 35% 15%,#9e9c87,#4c5352 52%,#192025 85%); box-shadow:2px 3px 4px #090907aa,inset 1px 1px #d1c6aa; }
+.room-camera::before { content:''; position:absolute; left:13px; top:1px; width:40px; height:40px; border-radius:50%; background:radial-gradient(circle at 41% 37%,#87b4c1 0 3%,transparent 7%),radial-gradient(circle,#07131b 19%,#24353c 22%,#080d10 31%,#676957 34%,#252a2a 39%,#11171a 55%,#484c47 60%,#242b2a 70%); box-shadow:-2px 2px 2px #171714,1px -1px #b7b7a9; }
+.room-camera::after { content:''; position:absolute; width:45px; height:11px; top:43px; left:13px; border-radius:3px; background:linear-gradient(#3b3d37,#202520); box-shadow:1px 2px 3px #302a1c; }
+.room-camera i { position:absolute; width:94px; height:21px; border-top:3px solid #101616; top:28px; left:68px; border-radius:0 90% 0 0; transform:rotate(5deg); }

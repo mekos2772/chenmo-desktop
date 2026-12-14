@@ -1,0 +1,52 @@
+/* Keep the entire rotated sheet reachable, including its upper and left edges. */
+.image-viewer .image-canvas {
+  display: flex;
+  align-items: flex-start;
+  overscroll-behavior: contain;
+  outline: none;
+}
+.image-viewer .image-sheet {
+  position: relative;
+  flex: none;
+  margin: auto;
+  overflow: hidden;
+}
+.image-viewer .image-sheet .image-photo { inset: 50% auto auto 50%; }
+.image-viewer .missing-image { margin: auto; }
+.image-viewer .image-canvas[data-zoomed="true"] .image-sheet { cursor: grab; touch-action: none; }
+.image-viewer .image-canvas[data-zoomed="true"]:active .image-sheet { cursor: grabbing; }
+.image-viewer .image-toolbar button:disabled { opacity: .45; }
+.image-viewer .image-toolbar button:focus-visible { outline: 1px dotted #000; outline-offset: -3px; }
+.image-viewer .image-zoom-label { min-width: 36px; }
+
+/* Header and rows move in the same viewport in narrow Explorer windows. */
+.explorer-app .details-view { --columns: 62px 75px 114px; scroll-padding-top: 20px; }
+.explorer-app .details-view .details-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  grid-template-columns: minmax(145px, 1fr) var(--columns);
+  min-width: 396px;
+  background-color: #ece9d8;
+}
+.explorer-app .details-view .file-entry {
+  grid-template-columns: 19px minmax(122px, 1fr) var(--columns);
+  min-width: 396px;
+  height: auto;
+  flex-basis: auto;
+}
+.explorer-app .details-view .file-modified { padding-left: 5px; white-space: nowrap; }
+.explorer-app .details-view .file-entry.selected .file-name { white-space: normal; overflow-wrap: anywhere; }
+.explorer-app .explorer-pane { container-type: inline-size; }
+.explorer-app .explorer-body { container-type: inline-size; }
+@container (width < 585px) {
+  .explorer-app .explorer-body > .xp-taskpane { display: none; }
+}
+.explorer-app .explorer-list:focus, .recorder-app:focus { outline: none; }
+.explorer-app .explorer-status .selection-time { margin-left: auto; white-space: nowrap; }
+.explorer-app { container-name: explorer; container-type: inline-size; }
+@container explorer (width < 460px) {
+  .explorer-app .explorer-status .selection-time { display: none; }
+}
+.recorder-app .recorder-wave[data-ready="true"] { cursor: crosshair; touch-action: none; }
+.recorder-app .recorder-status .recorder-hint { white-space: nowrap; }
