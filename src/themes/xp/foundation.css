@@ -1,42 +1,11 @@
-@font-face {
-  font-family: "XP Tahoma";
-  src: url("/assets/themes/xp/fonts-original/tahoma.ttf") format("truetype");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "XP Tahoma";
-  src: url("/assets/themes/xp/fonts-original/tahomabd.ttf") format("truetype");
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "XP SimSun";
-  src: url("/assets/themes/xp/fonts-original/simsun.ttf") format("truetype");
-  font-weight: 400 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "XP Caption";
-  src: url("/assets/themes/xp/fonts-original/trebucbd.ttf") format("truetype");
-  font-weight: 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "XP Caption";
-  src: url("/assets/themes/xp/fonts-original/trebucbi.ttf") format("truetype");
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
 :root {
-  font-family: "XP Tahoma", "XP SimSun", Tahoma, SimSun, sans-serif;
+  font-family: Tahoma, "Microsoft YaHei", "PingFang SC", SimSun, sans-serif;
   font-size: 12px;
   font-synthesis: none;
   color: #000;
   background: #000;
-  --xp-font: "XP Tahoma", "XP SimSun", Tahoma, SimSun, sans-serif;
-  --xp-caption-font: "XP Caption", "XP SimSun", Tahoma, SimSun, sans-serif;
+  --xp-font: Tahoma, "Microsoft YaHei", "PingFang SC", SimSun, sans-serif;
+  --xp-caption-font: "Trebuchet MS", Tahoma, "Microsoft YaHei", "PingFang SC", sans-serif;
   --xp-face: #ece9d8;
   --xp-blue: #0054e3;
   --xp-selection: #316ac5;

@@ -3,7 +3,7 @@
 .chapter-room::after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 135px 28px #010409aa;background:repeating-linear-gradient(0deg,transparent 0 3px,#0000000b 3px 4px)}
 .chapter-room .evening-footer{color:#c5c9c8;letter-spacing:.06em}
 .chapter-room .series-restart{background:none;border:0;font:inherit;color:inherit;cursor:pointer;padding:7px 0 7px 12px}
-.chapter-room .desk-dateline{font:16px/1.7 'XP Tahoma','PingFang SC',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:1.4px;color:#f0ede1}
+.chapter-room .desk-dateline{font:16px/1.7 Tahoma,'PingFang SC',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:1.4px;color:#f0ede1}
 .chapter-room .desk-place{font-size:14px;color:#b2c7bf;letter-spacing:3px;margin-top:3px}
 .chapter-room .desk-ordinal{font-size:16px;letter-spacing:.24em;color:#ebd299;margin:28px 0 6px}
 .chapter-room .room-screen h1{color:#faf7ec;font:normal 36px/1.4 'Songti SC','SimSun',serif;letter-spacing:3px;margin:0}
